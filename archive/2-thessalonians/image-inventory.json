@@ -1,0 +1,56 @@
+{
+  "title": "帖撒羅尼迦後書 1–2 原始媒體來源清單",
+  "status": "unresolved_original_image_assets",
+  "note": "The original responses specify image queries rather than source URLs or asset IDs. The resolved original image bytes, precise output count per search query, and rendered source URLs were unavailable. No replacement image search or generation was performed. Each query below is preserved in original order, grouped by original position. A query is not a verified original image file.",
+  "chapters": [
+    {
+      "chapter": 1,
+      "groups": [
+        {"position":"開頭","queries":["ancient Thessalonica Roman city reconstruction Macedonia first century harbor","ancient biblical illustration Paul Silas preaching synagogue Thessalonica","Isaiah biblical prophecy day of the Lord fire glorious heavenly appearance illustration"]},
+        {"position":"一、歷史背景：地理與政治","queries":["Thessaloniki ancient Roman forum archaeological ruins Greece","Via Egnatia ancient Roman road Macedonia map","British Museum Thessalonica Vardar Gate politarch inscription Greek"]},
+        {"position":"三、主要彌賽亞猶太研讀參考","queries":["David H Stern Jewish New Testament Commentary book cover","JK McKee 1 and 2 Thessalonians for the Practical Messianic book cover","Dr Arnold G Fruchtenbaum Ariel Ministries portrait"]},
+        {"position":"1:2 祭司的祝福","queries":["Aaron high priest blessing Israelites Numbers 6 priestly blessing biblical illustration"]},
+        {"position":"1:4 為信仰而受苦","queries":["Daniel in lions den biblical painting","Maccabean martyrdom ancient Jewish persecution historical illustration"]},
+        {"position":"1:5 但以理書7章","queries":["Daniel chapter 7 Ancient of Days throne books opened holy ones receive kingdom biblical art"]},
+        {"position":"1:7 神顯現的圖像","queries":["Mount Sinai Exodus 19 fire smoke thunder Moses Israelites biblical illustration","Daniel 7 Ancient of Days fiery throne thousands angels biblical painting","Zechariah 14 Mount of Olives Lord comes biblical prophecy painting","Isaiah 66:15 Lord coming in fire chariots whirlwind biblical illustration"]},
+        {"position":"1:8 Shema","queries":["Shema Yisrael Hebrew Deuteronomy 6:4 Torah scroll Jewish prayer"]},
+        {"position":"1:9 以賽亞書2章","queries":["Isaiah chapter 2 people hiding in caves rocks from glory of Lord biblical illustration"]},
+        {"position":"七、五個神學主題","queries":["Ancient Jerusalem king David throne biblical illustration","Daniel 7 heavenly judgment throne open books biblical art","ancient Hebrew prophet Isaiah scroll biblical illustration","early Christian Jewish gentile believers praying together first century home illustration","Hebrew Torah scroll golden light open scripture"]},
+        {"position":"十、參考資料","queries":["David H Stern Jewish New Testament Commentary updated 2023 book cover","J K McKee 1 & 2 Thessalonians for the Practical Messianic commentary book cover","Arnold Fruchtenbaum Footsteps of the Messiah book cover Ariel Ministries"]}
+      ],
+      "map": {
+        "position":"一、帖撒羅尼迦的地理與政治背景",
+        "caption":"保羅第二次宣教旅程的部分地點示意；書信一般被認為是在哥林多期間寫成。",
+        "points":[{"name":"腓立比","address":"Philippi, Kavala, Greece","icon":"📍"},{"name":"暗妃波里","address":"Amphipolis, Greece","icon":"📍"},{"name":"亞波羅尼亞","address":"Apollonia, Thessaloniki, Greece","icon":"📍"},{"name":"帖撒羅尼迦","address":"Thessaloniki, Greece","icon":"📍"},{"name":"庇哩亞","address":"Veria, Greece","icon":"📍"},{"name":"雅典","address":"Athens, Greece","icon":"📍"},{"name":"哥林多","address":"Ancient Corinth, Greece","icon":"✉️"}],
+        "carousel":{"visibility":"hidden"},
+        "status":"Exact widget specification available; rendered original map image unavailable."
+      }
+    },
+    {
+      "chapter": 2,
+      "groups": [
+        {"position":"開頭","queries":["Herod second temple Jerusalem first century reconstruction","Daniel prophet four beasts vision ancient biblical art","Jesus Christ second coming heavenly glory biblical painting"]},
+        {"position":"二、主要 Messianic Jewish 研讀角度","queries":["David H Stern Jewish New Testament Commentary book cover","Arnold G Fruchtenbaum The Footsteps of the Messiah book cover","JK McKee 1 2 Thessalonians for the Practical Messianic book cover"]},
+        {"position":"2:1 Parousia","queries":["ancient Roman emperor adventus procession ceremonial arrival city relief Roman Empire"]},
+        {"position":"2:1 Episynagōgē","queries":["Isaiah prophecy gathering scattered Israel from four corners earth shofar Jerusalem biblical art"]},
+        {"position":"2:2 主的日子","queries":["Joel Day of the Lord darkened sun biblical prophecy illustration","Zechariah 14 Mount of Olives Jerusalem Messiah coming biblical art"]},
+        {"position":"2:4 安提阿古四世","queries":["Antiochus IV Epiphanes silver tetradrachm ancient Greek coin portrait","Antiochus Epiphanes desecration Jerusalem temple Maccabees illustration","Judas Maccabeus rededication second temple Hanukkah biblical historical painting"]},
+        {"position":"2:4 卡利古拉","queries":["Roman Emperor Caligula marble bust museum"]},
+        {"position":"2:4 神的殿","queries":["Herod Second Temple Jerusalem sanctuary holy place temple complex cutaway labeled reconstruction"]},
+        {"position":"2:7 攔阻者四種解釋","queries":["ancient Roman emperor Augustus statue Roman law authority","white dove Holy Spirit descending golden rays Christian biblical art","Archangel Michael angel sword Daniel biblical painting","Apostle Paul preaching gospel ancient Roman marketplace illustration"]},
+        {"position":"2:7 米迦勒背景","queries":["Daniel 10 angel Michael prince of Israel heavenly spiritual warfare biblical painting"]},
+        {"position":"2:8 彌賽亞預言","queries":["Isaiah 11 prophecy Messiah shoot from stump of Jesse righteous king biblical illustration"]},
+        {"position":"2:9 神蹟","queries":["Moses Aaron and Pharaoh Egyptian magicians rods serpents Exodus biblical painting","Deuteronomy false prophet speaking before ancient Israelites biblical illustration"]},
+        {"position":"2:11 法老心剛硬","queries":["Moses stands before Pharaoh hardened heart Exodus ancient Egypt biblical painting"]},
+        {"position":"2:11 謊言之靈","queries":["Prophet Micaiah before King Ahab heavenly council lying spirit 1 Kings 22 biblical illustration"]},
+        {"position":"2:13 初熟果子","queries":["ancient Israel first fruits wheat barley offering priest temple biblical illustration","Jewish Bikkurim first fruits basket Jerusalem temple pilgrimage illustration"]},
+        {"position":"2:14 榮耀","queries":["Glory of God cloud filling Tabernacle Exodus 40 biblical illustration","Isaiah 60 glory light rising upon Jerusalem biblical painting"]},
+        {"position":"2:15 猶太文化口傳與書寫","queries":["ancient Jewish rabbi teaching disciples Torah scroll illustration","Jewish Torah scribe writing Hebrew scroll ancient parchment"]},
+        {"position":"2:16 以賽亞書中的安慰","queries":["Isaiah 40 comfort my people prophet wilderness restoration Jerusalem shepherd biblical painting"]},
+        {"position":"四、不法之人、敵基督與獸","queries":["Daniel 7 fourth beast ten horns little horn biblical illustration","Paul second Thessalonians man of lawlessness seated temple biblical illustration","ancient apostle John writing epistle false teachers biblical illustration","Revelation 13 seven headed beast rising from sea biblical apocalyptic illustration"]},
+        {"position":"七、但以理書與帖後第二章","queries":["Daniel prophet ancient scroll statue four kingdoms biblical art"]},
+        {"position":"十、參考資料","queries":["David Stern Jewish New Testament Commentary updated book cover","Arnold Fruchtenbaum Footsteps of the Messiah 2020 book cover","JK McKee 1 and 2 Thessalonians for the Practical Messianic book cover"]}
+      ]
+    }
+  ]
+}
