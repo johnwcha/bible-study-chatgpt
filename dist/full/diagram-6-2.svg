@@ -1,0 +1,83 @@
+<svg width="216pt" height="241pt"
+ viewBox="0.00 0.00 215.60 240.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 229.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M128,-219C128,-219 66,-219 66,-219 60,-219 54,-213 54,-207 54,-207 54,-195 54,-195 54,-189 60,-183 66,-183 66,-183 128,-183 128,-183 134,-183 140,-189 140,-195 140,-195 140,-207 140,-207 140,-213 134,-219 128,-219"/>
+<text text-anchor="middle" x="97" y="-197.6" font-family="Noto Sans CJK TC" font-size="13.00">生命的方向</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M74,-158C74,-158 12,-158 12,-158 6,-158 0,-152 0,-146 0,-146 0,-134 0,-134 0,-128 6,-122 12,-122 12,-122 74,-122 74,-122 80,-122 86,-128 86,-134 86,-134 86,-146 86,-146 86,-152 80,-158 74,-158"/>
+<text text-anchor="middle" x="43" y="-136.6" font-family="Noto Sans CJK TC" font-size="13.00">向肉體撒種</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M81.38,-182.93C75.72,-176.75 69.25,-169.68 63.25,-163.12"/>
+<polygon fill="#507d68" stroke="#507d68" points="64.84,-161.49 58.77,-158.23 61.48,-164.56 64.84,-161.49"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M182,-158C182,-158 120,-158 120,-158 114,-158 108,-152 108,-146 108,-146 108,-134 108,-134 108,-128 114,-122 120,-122 120,-122 182,-122 182,-122 188,-122 194,-128 194,-134 194,-134 194,-146 194,-146 194,-152 188,-158 182,-158"/>
+<text text-anchor="middle" x="151" y="-136.6" font-family="Noto Sans CJK TC" font-size="13.00">向聖靈撒種</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M112.62,-182.93C118.28,-176.75 124.75,-169.68 130.75,-163.12"/>
+<polygon fill="#507d68" stroke="#507d68" points="132.52,-164.56 135.23,-158.23 129.16,-161.49 132.52,-164.56"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M74,-97C74,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 74,-61 74,-61 80,-61 86,-67 86,-73 86,-73 86,-85 86,-85 86,-91 80,-97 74,-97"/>
+<text text-anchor="middle" x="43" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">肉體的行為</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M43,-121.93C43,-116.36 43,-110.05 43,-104.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="45.28,-103.73 43,-97.23 40.73,-103.73 45.28,-103.73"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M182,-97C182,-97 120,-97 120,-97 114,-97 108,-91 108,-85 108,-85 108,-73 108,-73 108,-67 114,-61 120,-61 120,-61 182,-61 182,-61 188,-61 194,-67 194,-73 194,-73 194,-85 194,-85 194,-91 188,-97 182,-97"/>
+<text text-anchor="middle" x="151" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">聖靈的果子</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M151,-121.93C151,-116.36 151,-110.05 151,-104.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="153.28,-103.73 151,-97.23 148.73,-103.73 153.28,-103.73"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M58,-36C58,-36 28,-36 28,-36 22,-36 16,-30 16,-24 16,-24 16,-12 16,-12 16,-6 22,0 28,0 28,0 58,0 58,0 64,0 70,-6 70,-12 70,-12 70,-24 70,-24 70,-30 64,-36 58,-36"/>
+<text text-anchor="middle" x="43" y="-14.6" font-family="Noto Sans CJK TC" font-size="13.00">敗壞</text>
+</g>
+<!-- D&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M43,-60.93C43,-55.36 43,-49.05 43,-43.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="45.28,-42.73 43,-36.23 40.73,-42.73 45.28,-42.73"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf3ed" stroke="#507d68" d="M176,-36C176,-36 126,-36 126,-36 120,-36 114,-30 114,-24 114,-24 114,-12 114,-12 114,-6 120,0 126,0 126,0 176,0 176,0 182,0 188,-6 188,-12 188,-12 188,-24 188,-24 188,-30 182,-36 176,-36"/>
+<text text-anchor="middle" x="151" y="-14.6" font-family="Noto Sans CJK TC" font-size="13.00">永恆生命</text>
+</g>
+<!-- E&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M151,-60.93C151,-55.36 151,-49.05 151,-43.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="153.28,-42.73 151,-36.23 148.73,-42.73 153.28,-42.73"/>
+</g>
+</g>
+</svg>

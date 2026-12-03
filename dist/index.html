@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="聖經研讀：六十六卷書目錄、完整原始逐節研讀、希臘原文與彌賽亞猶太觀點"><title>聖經研讀 · Bible Study</title><link rel="stylesheet" href="reader.css"></head>
+<body><div class="app">
+<div id="scrim" class="scrim" hidden></div>
+<aside class="side" id="sidebar">
+ <div class="brand"><a href="#/library" class="mark">聖經研讀</a><div class="sub">Bible Study · Messianic Jewish Perspective</div></div>
+ <div class="side-tools"><button id="side-search" class="searchbtn"><span aria-hidden="true">⌕</span><span>搜尋全文</span><kbd>Ctrl K</kbd></button></div>
+ <div class="side-utils"><button id="theme" aria-label="切換明暗主題" title="切換明暗主題">◐</button><button id="small" aria-label="縮小字級">A−</button><button id="large" aria-label="放大字級">A+</button><a href="#/library">書卷總覽</a></div>
+ <div class="test-tabs" role="group" aria-label="選擇新舊約"><button data-test="ot">舊約 39</button><button data-test="nt">新約 27</button><button data-test="all">全部 66</button></div>
+ <div class="side-scroll" id="nav"></div>
+ <div class="side-foot"><span id="stats"></span><span>完整研讀版</span></div>
+</aside>
+<main class="main" id="main-scroll">
+ <div class="topbar"><button class="iconbtn" id="menu" aria-label="書卷選單">☰</button><button id="picker-trigger" class="picker-trigger" aria-haspopup="dialog"><span id="current-name">加拉太書</span><span id="current-chapter">1</span><span aria-hidden="true">▾</span></button><button id="toc-trigger" class="tool">目錄</button><button id="top-search" class="tool">⌕ 搜尋</button><div class="top-actions"><button id="prev" class="tool">上一章</button><button id="next" class="tool">下一章</button></div></div>
+ <div class="sheet" id="main"></div>
+</main>
+<aside class="rail" id="rail" aria-label="本章目錄"><div id="toc"></div></aside>
+</div>
+<dialog id="picker" class="dialog"><div class="dialog-head"><strong>選擇書卷與章節</strong><button data-close="picker" aria-label="關閉">關閉</button></div><div class="dialog-body"><label for="book-select">書卷</label><select id="book-select"></select><div id="picker-info"></div><div id="chapter-grid" class="chapter-grid"></div></div></dialog>
+<dialog id="search-dialog" class="dialog search-dialog"><div class="dialog-head"><strong>搜尋研讀全文</strong><button data-close="search-dialog">關閉</button></div><div class="dialog-body"><input id="search" placeholder="輸入經節、原文或主題，例如 6:16、律法"><div id="results"></div></div></dialog>
+<dialog id="toc-dialog" class="dialog"><div class="dialog-head"><strong>本章目錄</strong><button data-close="toc-dialog">關閉</button></div><div id="mobile-toc" class="dialog-body"></div></dialog>
+<script src="study.js"></script><script src="full/chapters.js"></script><script src="catalog.js"></script><script src="full-viewer.js"></script></body></html>

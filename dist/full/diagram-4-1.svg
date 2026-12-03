@@ -1,0 +1,71 @@
+<svg width="268pt" height="302pt"
+ viewBox="0.00 0.00 267.60 301.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 290.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M160.5,-280C160.5,-280 47.5,-280 47.5,-280 41.5,-280 35.5,-274 35.5,-268 35.5,-268 35.5,-256 35.5,-256 35.5,-250 41.5,-244 47.5,-244 47.5,-244 160.5,-244 160.5,-244 166.5,-244 172.5,-250 172.5,-256 172.5,-256 172.5,-268 172.5,-268 172.5,-274 166.5,-280 160.5,-280"/>
+<text text-anchor="middle" x="104" y="-258.6" font-family="Noto Sans CJK TC" font-size="13.00">原先的身分：受奴役</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M148,-219C148,-219 60,-219 60,-219 54,-219 48,-213 48,-207 48,-207 48,-195 48,-195 48,-189 54,-183 60,-183 60,-183 148,-183 148,-183 154,-183 160,-189 160,-195 160,-195 160,-207 160,-207 160,-213 154,-219 148,-219"/>
+<text text-anchor="middle" x="104" y="-197.6" font-family="Noto Sans CJK TC" font-size="13.00">神差遣祂的兒子</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M104,-243.93C104,-238.36 104,-232.05 104,-226.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="106.28,-225.73 104,-219.23 101.73,-225.73 106.28,-225.73"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M148,-158C148,-158 60,-158 60,-158 54,-158 48,-152 48,-146 48,-146 48,-134 48,-134 48,-128 54,-122 60,-122 60,-122 148,-122 148,-122 154,-122 160,-128 160,-134 160,-134 160,-146 160,-146 160,-152 154,-158 148,-158"/>
+<text text-anchor="middle" x="104" y="-136.6" font-family="Noto Sans CJK TC" font-size="13.00">彌賽亞施行救贖</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M104,-182.93C104,-177.36 104,-171.05 104,-165.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="106.28,-164.73 104,-158.23 101.73,-164.73 106.28,-164.73"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M148,-97C148,-97 60,-97 60,-97 54,-97 48,-91 48,-85 48,-85 48,-73 48,-73 48,-67 54,-61 60,-61 60,-61 148,-61 148,-61 154,-61 160,-67 160,-73 160,-73 160,-85 160,-85 160,-91 154,-97 148,-97"/>
+<text text-anchor="middle" x="104" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">得著兒子的身分</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M104,-121.93C104,-116.36 104,-110.05 104,-104.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="106.28,-103.73 104,-97.23 101.73,-103.73 106.28,-103.73"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M62,-36C62,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 62,0 62,0 68,0 74,-6 74,-12 74,-12 74,-24 74,-24 74,-30 68,-36 62,-36"/>
+<text text-anchor="middle" x="37" y="-14.6" font-family="Noto Sans CJK TC" font-size="13.00">領受聖靈</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M84.62,-60.93C77.46,-54.63 69.25,-47.4 61.68,-40.73"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.95,-38.82 56.57,-36.23 59.94,-42.23 62.95,-38.82"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M234,-36C234,-36 108,-36 108,-36 102,-36 96,-30 96,-24 96,-24 96,-12 96,-12 96,-6 102,0 108,0 108,0 234,0 234,0 240,0 246,-6 246,-12 246,-12 246,-24 246,-24 246,-30 240,-36 234,-36"/>
+<text text-anchor="middle" x="171" y="-14.6" font-family="Noto Sans CJK TC" font-size="13.00">成為承受應許的繼承人</text>
+</g>
+<!-- D&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M123.38,-60.93C130.54,-54.63 138.75,-47.4 146.32,-40.73"/>
+<polygon fill="#507d68" stroke="#507d68" points="148.06,-42.23 151.43,-36.23 145.05,-38.82 148.06,-42.23"/>
+</g>
+</g>
+</svg>

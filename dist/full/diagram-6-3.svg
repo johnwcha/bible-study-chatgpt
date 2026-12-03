@@ -1,0 +1,65 @@
+<svg width="331pt" height="241pt"
+ viewBox="0.00 0.00 331.10 240.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 229.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M221,-219C221,-219 82,-219 82,-219 76,-219 70,-213 70,-207 70,-207 70,-195 70,-195 70,-189 76,-183 82,-183 82,-183 221,-183 221,-183 227,-183 233,-189 233,-195 233,-195 233,-207 233,-207 233,-213 227,-219 221,-219"/>
+<text text-anchor="middle" x="151.5" y="-197.6" font-family="Noto Sans CJK TC" font-size="13.00">根：神向列祖所作的應許</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M170,-158C170,-158 133,-158 133,-158 127,-158 121,-152 121,-146 121,-146 121,-134 121,-134 121,-128 127,-122 133,-122 133,-122 170,-122 170,-122 176,-122 182,-128 182,-134 182,-134 182,-146 182,-146 182,-152 176,-158 170,-158"/>
+<text text-anchor="middle" x="151.5" y="-136.6" font-family="Noto Sans CJK TC" font-size="13.00">橄欖樹</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M151.5,-182.93C151.5,-177.36 151.5,-171.05 151.5,-165.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="153.78,-164.73 151.5,-158.23 149.23,-164.73 153.78,-164.73"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M125,-97C125,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 125,-61 125,-61 131,-61 137,-67 137,-73 137,-73 137,-85 137,-85 137,-91 131,-97 125,-97"/>
+<text text-anchor="middle" x="68.5" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">原來的枝子：以色列</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M127.49,-121.93C118.29,-115.39 107.68,-107.85 98.01,-100.98"/>
+<polygon fill="#507d68" stroke="#507d68" points="99.07,-98.94 92.45,-97.03 96.43,-102.65 99.07,-98.94"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M297.5,-97C297.5,-97 171.5,-97 171.5,-97 165.5,-97 159.5,-91 159.5,-85 159.5,-85 159.5,-73 159.5,-73 159.5,-67 165.5,-61 171.5,-61 171.5,-61 297.5,-61 297.5,-61 303.5,-61 309.5,-67 309.5,-73 309.5,-73 309.5,-85 309.5,-85 309.5,-91 303.5,-97 297.5,-97"/>
+<text text-anchor="middle" x="234.5" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">接入的枝子：外邦信徒</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M175.51,-121.93C184.71,-115.39 195.32,-107.85 204.99,-100.98"/>
+<polygon fill="#507d68" stroke="#507d68" points="206.57,-102.65 210.55,-97.03 203.93,-98.94 206.57,-102.65"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M202,-36C202,-36 101,-36 101,-36 95,-36 89,-30 89,-24 89,-24 89,-12 89,-12 89,-6 95,0 101,0 101,0 202,0 202,0 208,0 214,-6 214,-12 214,-12 214,-24 214,-24 214,-30 208,-36 202,-36"/>
+<text text-anchor="middle" x="151.5" y="-14.6" font-family="Noto Sans CJK TC" font-size="13.00">共同分享根的肥汁</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M92.51,-60.93C101.71,-54.39 112.32,-46.85 121.99,-39.98"/>
+<polygon fill="#507d68" stroke="#507d68" points="123.57,-41.65 127.55,-36.03 120.93,-37.94 123.57,-41.65"/>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge5" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M210.49,-60.93C201.29,-54.39 190.68,-46.85 181.01,-39.98"/>
+<polygon fill="#507d68" stroke="#507d68" points="182.07,-37.94 175.45,-36.03 179.43,-41.65 182.07,-37.94"/>
+</g>
+</g>
+</svg>

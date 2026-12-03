@@ -1,0 +1,59 @@
+<svg width="172pt" height="302pt"
+ viewBox="0.00 0.00 171.60 301.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 290.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M100,-280C100,-280 50,-280 50,-280 44,-280 38,-274 38,-268 38,-268 38,-256 38,-256 38,-250 44,-244 50,-244 50,-244 100,-244 100,-244 106,-244 112,-250 112,-256 112,-256 112,-268 112,-268 112,-274 106,-280 100,-280"/>
+<text text-anchor="middle" x="75" y="-258.6" font-family="Noto Sans CJK TC" font-size="13.00">神的律法</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M106,-219C106,-219 44,-219 44,-219 38,-219 32,-213 32,-207 32,-207 32,-195 32,-195 32,-189 38,-183 44,-183 44,-183 106,-183 106,-183 112,-183 118,-189 118,-195 118,-195 118,-207 118,-207 118,-213 112,-219 106,-219"/>
+<text text-anchor="middle" x="75" y="-197.6" font-family="Noto Sans CJK TC" font-size="13.00">人違犯律法</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M75,-243.93C75,-238.36 75,-232.05 75,-226.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.28,-225.73 75,-219.23 72.73,-225.73 77.28,-225.73"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M119,-158C119,-158 31,-158 31,-158 25,-158 19,-152 19,-146 19,-146 19,-134 19,-134 19,-128 25,-122 31,-122 31,-122 119,-122 119,-122 125,-122 131,-128 131,-134 131,-134 131,-146 131,-146 131,-152 125,-158 119,-158"/>
+<text text-anchor="middle" x="75" y="-136.6" font-family="Noto Sans CJK TC" font-size="13.00">面對咒詛與審判</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M75,-182.93C75,-177.36 75,-171.05 75,-165.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.28,-164.73 75,-158.23 72.73,-164.73 77.28,-164.73"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M138,-97C138,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 138,-61 138,-61 144,-61 150,-67 150,-73 150,-73 150,-85 150,-85 150,-91 144,-97 138,-97"/>
+<text text-anchor="middle" x="75" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">彌賽亞為我們承受咒詛</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M75,-121.93C75,-116.36 75,-110.05 75,-104.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.28,-103.73 75,-97.23 72.73,-103.73 77.28,-103.73"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M119,-36C119,-36 31,-36 31,-36 25,-36 19,-30 19,-24 19,-24 19,-12 19,-12 19,-6 25,0 31,0 31,0 119,0 119,0 125,0 131,-6 131,-12 131,-12 131,-24 131,-24 131,-30 125,-36 119,-36"/>
+<text text-anchor="middle" x="75" y="-14.6" font-family="Noto Sans CJK TC" font-size="13.00">人藉信領受救贖</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M75,-60.93C75,-55.36 75,-49.05 75,-43.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.28,-42.73 75,-36.23 72.73,-42.73 77.28,-42.73"/>
+</g>
+</g>
+</svg>

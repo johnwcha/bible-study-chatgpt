@@ -1,0 +1,47 @@
+<svg width="280pt" height="180pt"
+ viewBox="0.00 0.00 279.60 179.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 168.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M170,-158C170,-158 69,-158 69,-158 63,-158 57,-152 57,-146 57,-146 57,-134 57,-134 57,-128 63,-122 69,-122 69,-122 170,-122 170,-122 176,-122 182,-128 182,-134 182,-134 182,-146 182,-146 182,-152 176,-158 170,-158"/>
+<text text-anchor="middle" x="119.5" y="-136.6" font-family="Noto Sans CJK TC" font-size="13.00">倚靠彌賽亞的救贖</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M87,-97C87,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 87,-61 87,-61 93,-61 99,-67 99,-73 99,-73 99,-85 99,-85 99,-91 93,-97 87,-97"/>
+<text text-anchor="middle" x="49.5" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">以恩典為根基</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M99.25,-121.93C91.77,-115.63 83.19,-108.4 75.29,-101.73"/>
+<polygon fill="#507d68" stroke="#507d68" points="76.38,-99.68 69.94,-97.23 73.45,-103.16 76.38,-99.68"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M246,-97C246,-97 133,-97 133,-97 127,-97 121,-91 121,-85 121,-85 121,-73 121,-73 121,-67 127,-61 133,-61 133,-61 246,-61 246,-61 252,-61 258,-67 258,-73 258,-73 258,-85 258,-85 258,-91 252,-97 246,-97"/>
+<text text-anchor="middle" x="189.5" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">改以律法行為取得義</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M139.75,-121.93C147.23,-115.63 155.81,-108.4 163.71,-101.73"/>
+<polygon fill="#507d68" stroke="#507d68" points="165.55,-103.16 169.06,-97.23 162.62,-99.68 165.55,-103.16"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M246,-36C246,-36 133,-36 133,-36 127,-36 121,-30 121,-24 121,-24 121,-12 121,-12 121,-6 127,0 133,0 133,0 246,0 246,0 252,0 258,-6 258,-12 258,-12 258,-24 258,-24 258,-30 252,-36 246,-36"/>
+<text text-anchor="middle" x="189.5" y="-14.6" font-family="Noto Sans CJK TC" font-size="13.00">否定原來的恩典根基</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M189.5,-60.93C189.5,-55.36 189.5,-49.05 189.5,-43.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="191.78,-42.73 189.5,-36.23 187.23,-42.73 191.78,-42.73"/>
+</g>
+</g>
+</svg>

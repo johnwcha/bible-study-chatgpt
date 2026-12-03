@@ -1,0 +1,65 @@
+<svg width="192pt" height="241pt"
+ viewBox="0.00 0.00 191.60 240.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 229.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122.5,-219C122.5,-219 47.5,-219 47.5,-219 41.5,-219 35.5,-213 35.5,-207 35.5,-207 35.5,-195 35.5,-195 35.5,-189 41.5,-183 47.5,-183 47.5,-183 122.5,-183 122.5,-183 128.5,-183 134.5,-189 134.5,-195 134.5,-195 134.5,-207 134.5,-207 134.5,-213 128.5,-219 122.5,-219"/>
+<text text-anchor="middle" x="85" y="-197.6" font-family="Noto Sans CJK TC" font-size="13.00">亞伯拉罕之約</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M141.5,-158C141.5,-158 28.5,-158 28.5,-158 22.5,-158 16.5,-152 16.5,-146 16.5,-146 16.5,-134 16.5,-134 16.5,-128 22.5,-122 28.5,-122 28.5,-122 141.5,-122 141.5,-122 147.5,-122 153.5,-128 153.5,-134 153.5,-134 153.5,-146 153.5,-146 153.5,-152 147.5,-158 141.5,-158"/>
+<text text-anchor="middle" x="85" y="-136.6" font-family="Noto Sans CJK TC" font-size="13.00">應許的後裔：彌賽亞</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M85,-182.93C85,-177.36 85,-171.05 85,-165.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="87.28,-164.73 85,-158.23 82.73,-164.73 87.28,-164.73"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M62,-97C62,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 62,-61 62,-61 68,-61 74,-67 74,-73 74,-73 74,-85 74,-85 74,-91 68,-97 62,-97"/>
+<text text-anchor="middle" x="37" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">猶太信徒</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M71.12,-121.93C66.18,-115.87 60.55,-108.95 55.31,-102.51"/>
+<polygon fill="#507d68" stroke="#507d68" points="56.89,-100.84 51.02,-97.23 53.36,-103.71 56.89,-100.84"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M158,-97C158,-97 108,-97 108,-97 102,-97 96,-91 96,-85 96,-85 96,-73 96,-73 96,-67 102,-61 108,-61 108,-61 158,-61 158,-61 164,-61 170,-67 170,-73 170,-73 170,-85 170,-85 170,-91 164,-97 158,-97"/>
+<text text-anchor="middle" x="133" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">外邦信徒</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M98.88,-121.93C103.82,-115.87 109.45,-108.95 114.69,-102.51"/>
+<polygon fill="#507d68" stroke="#507d68" points="116.64,-103.71 118.98,-97.23 113.11,-100.84 116.64,-103.71"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122.5,-36C122.5,-36 47.5,-36 47.5,-36 41.5,-36 35.5,-30 35.5,-24 35.5,-24 35.5,-12 35.5,-12 35.5,-6 41.5,0 47.5,0 47.5,0 122.5,0 122.5,0 128.5,0 134.5,-6 134.5,-12 134.5,-12 134.5,-24 134.5,-24 134.5,-30 128.5,-36 122.5,-36"/>
+<text text-anchor="middle" x="85" y="-14.6" font-family="Noto Sans CJK TC" font-size="13.00">共同承受應許</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M50.88,-60.93C55.82,-54.87 61.45,-47.95 66.69,-41.51"/>
+<polygon fill="#507d68" stroke="#507d68" points="68.64,-42.71 70.98,-36.23 65.11,-39.84 68.64,-42.71"/>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge5" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M119.12,-60.93C114.18,-54.87 108.55,-47.95 103.31,-41.51"/>
+<polygon fill="#507d68" stroke="#507d68" points="104.89,-39.84 99.02,-36.23 101.36,-42.71 104.89,-39.84"/>
+</g>
+</g>
+</svg>

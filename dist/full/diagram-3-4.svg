@@ -1,0 +1,59 @@
+<svg width="172pt" height="302pt"
+ viewBox="0.00 0.00 171.60 301.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 290.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M125.5,-280C125.5,-280 24.5,-280 24.5,-280 18.5,-280 12.5,-274 12.5,-268 12.5,-268 12.5,-256 12.5,-256 12.5,-250 18.5,-244 24.5,-244 24.5,-244 125.5,-244 125.5,-244 131.5,-244 137.5,-250 137.5,-256 137.5,-256 137.5,-268 137.5,-268 137.5,-274 131.5,-280 125.5,-280"/>
+<text text-anchor="middle" x="75" y="-258.6" font-family="Noto Sans CJK TC" font-size="13.00">神向亞伯拉罕立約</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M112.5,-219C112.5,-219 37.5,-219 37.5,-219 31.5,-219 25.5,-213 25.5,-207 25.5,-207 25.5,-195 25.5,-195 25.5,-189 31.5,-183 37.5,-183 37.5,-183 112.5,-183 112.5,-183 118.5,-183 124.5,-189 124.5,-195 124.5,-195 124.5,-207 124.5,-207 124.5,-213 118.5,-219 112.5,-219"/>
+<text text-anchor="middle" x="75" y="-197.6" font-family="Noto Sans CJK TC" font-size="13.00">應許已經確立</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M75,-243.93C75,-238.36 75,-232.05 75,-226.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.28,-225.73 75,-219.23 72.73,-225.73 77.28,-225.73"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M138,-158C138,-158 12,-158 12,-158 6,-158 0,-152 0,-146 0,-146 0,-134 0,-134 0,-128 6,-122 12,-122 12,-122 138,-122 138,-122 144,-122 150,-128 150,-134 150,-134 150,-146 150,-146 150,-152 144,-158 138,-158"/>
+<text text-anchor="middle" x="75" y="-136.6" font-family="Noto Sans CJK TC" font-size="13.00">四百三十年後頒布律法</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M75,-182.93C75,-177.36 75,-171.05 75,-165.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.28,-164.73 75,-158.23 72.73,-164.73 77.28,-164.73"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M138,-97C138,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 138,-61 138,-61 144,-61 150,-67 150,-73 150,-73 150,-85 150,-85 150,-91 144,-97 138,-97"/>
+<text text-anchor="middle" x="75" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">律法不能取消先前應許</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M75,-121.93C75,-116.36 75,-110.05 75,-104.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.28,-103.73 75,-97.23 72.73,-103.73 77.28,-103.73"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M131.5,-36C131.5,-36 18.5,-36 18.5,-36 12.5,-36 6.5,-30 6.5,-24 6.5,-24 6.5,-12 6.5,-12 6.5,-6 12.5,0 18.5,0 18.5,0 131.5,0 131.5,0 137.5,0 143.5,-6 143.5,-12 143.5,-12 143.5,-24 143.5,-24 143.5,-30 137.5,-36 131.5,-36"/>
+<text text-anchor="middle" x="75" y="-14.6" font-family="Noto Sans CJK TC" font-size="13.00">應許在彌賽亞裡實現</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M75,-60.93C75,-55.36 75,-49.05 75,-43.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.28,-42.73 75,-36.23 72.73,-42.73 77.28,-42.73"/>
+</g>
+</g>
+</svg>

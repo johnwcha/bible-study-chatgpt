@@ -1,0 +1,59 @@
+<svg width="159pt" height="302pt"
+ viewBox="0.00 0.00 158.60 301.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 290.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M119,-280C119,-280 18,-280 18,-280 12,-280 6,-274 6,-268 6,-268 6,-256 6,-256 6,-250 12,-244 18,-244 18,-244 119,-244 119,-244 125,-244 131,-250 131,-256 131,-256 131,-268 131,-268 131,-274 125,-280 119,-280"/>
+<text text-anchor="middle" x="68.5" y="-258.6" font-family="Noto Sans CJK TC" font-size="13.00">從前的我：在罪中</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M106,-219C106,-219 31,-219 31,-219 25,-219 19,-213 19,-207 19,-207 19,-195 19,-195 19,-189 25,-183 31,-183 31,-183 106,-183 106,-183 112,-183 118,-189 118,-195 118,-195 118,-207 118,-207 118,-213 112,-219 106,-219"/>
+<text text-anchor="middle" x="68.5" y="-197.6" font-family="Noto Sans CJK TC" font-size="13.00">與彌賽亞同死</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M68.5,-243.93C68.5,-238.36 68.5,-232.05 68.5,-226.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="70.78,-225.73 68.5,-219.23 66.23,-225.73 70.78,-225.73"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M106,-158C106,-158 31,-158 31,-158 25,-158 19,-152 19,-146 19,-146 19,-134 19,-134 19,-128 25,-122 31,-122 31,-122 106,-122 106,-122 112,-122 118,-128 118,-134 118,-134 118,-146 118,-146 118,-152 112,-158 106,-158"/>
+<text text-anchor="middle" x="68.5" y="-136.6" font-family="Noto Sans CJK TC" font-size="13.00">新的生命身分</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M68.5,-182.93C68.5,-177.36 68.5,-171.05 68.5,-165.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="70.78,-164.73 68.5,-158.23 66.23,-164.73 70.78,-164.73"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M125,-97C125,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 125,-61 125,-61 131,-61 137,-67 137,-73 137,-73 137,-85 137,-85 137,-91 131,-97 125,-97"/>
+<text text-anchor="middle" x="68.5" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">彌賽亞在我裡面活著</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M68.5,-121.93C68.5,-116.36 68.5,-110.05 68.5,-104.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="70.78,-103.73 68.5,-97.23 66.23,-103.73 70.78,-103.73"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M93.5,-36C93.5,-36 43.5,-36 43.5,-36 37.5,-36 31.5,-30 31.5,-24 31.5,-24 31.5,-12 31.5,-12 31.5,-6 37.5,0 43.5,0 43.5,0 93.5,0 93.5,0 99.5,0 105.5,-6 105.5,-12 105.5,-12 105.5,-24 105.5,-24 105.5,-30 99.5,-36 93.5,-36"/>
+<text text-anchor="middle" x="68.5" y="-14.6" font-family="Noto Sans CJK TC" font-size="13.00">向神而活</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M68.5,-60.93C68.5,-55.36 68.5,-49.05 68.5,-43.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="70.78,-42.73 68.5,-36.23 66.23,-42.73 70.78,-42.73"/>
+</g>
+</g>
+</svg>

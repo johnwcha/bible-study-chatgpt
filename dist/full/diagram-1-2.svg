@@ -1,0 +1,59 @@
+<svg width="185pt" height="302pt"
+ viewBox="0.00 0.00 184.60 301.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 290.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M151,-280C151,-280 12,-280 12,-280 6,-280 0,-274 0,-268 0,-268 0,-256 0,-256 0,-250 6,-244 12,-244 12,-244 151,-244 151,-244 157,-244 163,-250 163,-256 163,-256 163,-268 163,-268 163,-274 157,-280 151,-280"/>
+<text text-anchor="middle" x="81.5" y="-258.6" font-family="Noto Sans CJK TC" font-size="13.00">大馬色：遇見復活的耶穌</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M100,-219C100,-219 63,-219 63,-219 57,-219 51,-213 51,-207 51,-207 51,-195 51,-195 51,-189 57,-183 63,-183 63,-183 100,-183 100,-183 106,-183 112,-189 112,-195 112,-195 112,-207 112,-207 112,-213 106,-219 100,-219"/>
+<text text-anchor="middle" x="81.5" y="-197.6" font-family="Noto Sans CJK TC" font-size="13.00">阿拉伯</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M81.5,-243.93C81.5,-238.36 81.5,-232.05 81.5,-226.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="83.78,-225.73 81.5,-219.23 79.23,-225.73 83.78,-225.73"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M112.5,-158C112.5,-158 50.5,-158 50.5,-158 44.5,-158 38.5,-152 38.5,-146 38.5,-146 38.5,-134 38.5,-134 38.5,-128 44.5,-122 50.5,-122 50.5,-122 112.5,-122 112.5,-122 118.5,-122 124.5,-128 124.5,-134 124.5,-134 124.5,-146 124.5,-146 124.5,-152 118.5,-158 112.5,-158"/>
+<text text-anchor="middle" x="81.5" y="-136.6" font-family="Noto Sans CJK TC" font-size="13.00">返回大馬色</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M81.5,-182.93C81.5,-177.36 81.5,-171.05 81.5,-165.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="83.78,-164.73 81.5,-158.23 79.23,-164.73 83.78,-164.73"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M132,-97C132,-97 31,-97 31,-97 25,-97 19,-91 19,-85 19,-85 19,-73 19,-73 19,-67 25,-61 31,-61 31,-61 132,-61 132,-61 138,-61 144,-67 144,-73 144,-73 144,-85 144,-85 144,-91 138,-97 132,-97"/>
+<text text-anchor="middle" x="81.5" y="-75.6" font-family="Noto Sans CJK TC" font-size="13.00">三年後：耶路撒冷</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M81.5,-121.93C81.5,-116.36 81.5,-110.05 81.5,-104.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="83.78,-103.73 81.5,-97.23 79.23,-103.73 83.78,-103.73"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M138,-36C138,-36 25,-36 25,-36 19,-36 13,-30 13,-24 13,-24 13,-12 13,-12 13,-6 19,0 25,0 25,0 138,0 138,0 144,0 150,-6 150,-12 150,-12 150,-24 150,-24 150,-30 144,-36 138,-36"/>
+<text text-anchor="middle" x="81.5" y="-14.6" font-family="Noto Sans CJK TC" font-size="13.00">敘利亞及基利家地區</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M81.5,-60.93C81.5,-55.36 81.5,-49.05 81.5,-43.06"/>
+<polygon fill="#507d68" stroke="#507d68" points="83.78,-42.73 81.5,-36.23 79.23,-42.73 83.78,-42.73"/>
+</g>
+</g>
+</svg>
