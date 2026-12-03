@@ -1,0 +1,102 @@
+{
+  "title": "帖撒羅尼迦前書 1–5 章",
+  "source": "ChatGPT 對話：帖前第一章研讀；各章由原始訊息 Copy 按鈕擷取至 UTF-8 檔案。",
+  "verification": "各章起訖文字、連續經節、表格分隔列、Mermaid 圖解及參考資料檢查；SHA-256 為擷取檔與整理檔的校驗碼，不是伺服器原始訊息的雜湊。",
+  "total": {
+    "verses": 89,
+    "headings": 463,
+    "tables": 186,
+    "diagrams": 22,
+    "images": 1,
+    "links": 78
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "verses": 10,
+      "headings": 65,
+      "tables": 22,
+      "diagrams": 4,
+      "images": 0,
+      "links": 17,
+      "raw_bytes": 22009,
+      "raw_sha256": "32923b8acb0c95bbc897f8cd36c8c8e1994ffbf5fbc81303edf2b88c61ae9ec3",
+      "markdown_bytes": 21473,
+      "markdown_sha256": "0a909c239096125b61f1358f5ebdfaf5c93d8eeaecbe2ffd96a2e0fa566cca77",
+      "first": "# 《帖撒羅尼迦前書》第一章逐節研讀",
+      "last": "**從偶像轉向神，藉著信心行動，因著愛心付出，憑著盼望忍耐，在等候彌賽亞再來的日子裡忠心服事神。**"
+    },
+    {
+      "chapter": 2,
+      "verses": 20,
+      "headings": 86,
+      "tables": 33,
+      "diagrams": 2,
+      "images": 0,
+      "links": 11,
+      "raw_bytes": 23359,
+      "raw_sha256": "3165c9b99eb4202c0bcdea5496221a0a00d7b9153c9c69b72397185412afb77f",
+      "markdown_bytes": 22812,
+      "markdown_sha256": "af3f81f1e16a8163921e914cda305348634b4c0caaf56830135a13c8d804e55c",
+      "first": "# 《帖撒羅尼迦前書》第二章逐節研讀",
+      "last": "**真正的服事不是建立自己的名聲，而是忠於神所託付的福音，以愛分享自己的生命，使信徒在彌賽亞再來時能夠成熟地站立在神面前。**"
+    },
+    {
+      "chapter": 3,
+      "verses": 13,
+      "headings": 74,
+      "tables": 30,
+      "diagrams": 4,
+      "images": 1,
+      "links": 10,
+      "raw_bytes": 20966,
+      "raw_sha256": "c954f0395671607ffe11f758eb58f0e2cb7868f78bed8b40b892e11adb18ec37",
+      "markdown_bytes": 20285,
+      "markdown_sha256": "0e28b2db89f11e1d8df11db583e6084a50e02330c2802dcdaae81db9f0ce9bfb",
+      "first": "# 《帖撒羅尼迦前書》第三章逐節研讀",
+      "last": "**信心使人在患難中站立得穩，愛心使生命不斷成長，聖潔使信徒預備好迎接彌賽亞的再來。**"
+    },
+    {
+      "chapter": 4,
+      "verses": 18,
+      "headings": 103,
+      "tables": 42,
+      "diagrams": 5,
+      "images": 0,
+      "links": 19,
+      "raw_bytes": 73470,
+      "raw_sha256": "78ebe8e701f866dfd5b145238693e402ed8a5a88bdd3d0afe29d31a36cf32ee0",
+      "markdown_bytes": 35190,
+      "markdown_sha256": "27946af1ef00d8d6bfeff8e1f35be40dfa62bb3104ac4ec30071673dbf6cb6b9",
+      "first": "# **《帖撒羅尼迦前書》第四章逐節研讀**",
+      "last": "**真正等候彌賽亞再來的人，不是逃避今天的生活責任，也不是沉迷於末世日期的推算，而是在聖潔、愛心及忠心中生活，帶著死人復活的盼望，預備迎接再來的主。**"
+    },
+    {
+      "chapter": 5,
+      "verses": 28,
+      "headings": 135,
+      "tables": 59,
+      "diagrams": 7,
+      "images": 0,
+      "links": 21,
+      "raw_bytes": 95256,
+      "raw_sha256": "ee62cb70c9bd5dab957af84cc6ea0485e9c2377bfcaf968e64cf4a4537d0d96f",
+      "markdown_bytes": 41986,
+      "markdown_sha256": "a4a3b8b734dfe2985d7b1f3f7923770b9f3da932525bf63ac5ba4c93cbdcc520",
+      "first": "# **《帖撒羅尼迦前書》第五章逐節研讀**",
+      "last": "**《帖撒羅尼迦前書》的核心，不是教導信徒如何逃避世界，而是如何在世界中忠心、聖潔、警醒地生活，確信無論面對患難甚至死亡，最終都將永遠與主同在。**"
+    }
+  ],
+  "adaptations": [
+    "raw-copy/ 保留原始複製的 UTF-8 內容（包括 ChatGPT 轉換的格式與網址）。",
+    "第4、5章 Copy 產生渲染後的 CSS/圖解節點文字，依本對話原始 Mermaid 區塊回填原始圖解，不改其位置。",
+    "將原對話有而複製功能漏掉的引用來源補回相同段落；第1、2章補足複數引用的第二來源。",
+    "第4、5章原回覆與 Copy 的 Markdown 標題粗體、分隔線與表格空白不同，故不聲稱原始 Markdown 位元組完全一致。"
+  ],
+  "image": {
+    "chapter": 3,
+    "alt": "古希臘地區地理位置說明",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Greece_relief_location_map.jpg/640px-Greece_relief_location_map.jpg",
+    "status": "原始網址保留；無法下載原圖位元組（網路權限阻止，搜尋服務也未能讀取）；未以其他圖片代替。"
+  }
+}

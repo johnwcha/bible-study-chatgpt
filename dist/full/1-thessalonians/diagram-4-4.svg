@@ -1,0 +1,47 @@
+<svg width="121pt" height="241pt"
+ viewBox="0.00 0.00 121.00 241.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 229.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M82.72,-219C82.72,-219 16.88,-219 16.88,-219 10.88,-219 4.88,-213 4.88,-207 4.88,-207 4.88,-195 4.88,-195 4.88,-189 10.88,-183 16.88,-183 16.88,-183 82.72,-183 82.72,-183 88.72,-183 94.72,-189 94.72,-195 94.72,-195 94.72,-207 94.72,-207 94.72,-213 88.72,-219 82.72,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-197.1" font-family="Noto Sans CJK TC" font-size="13.00">君王從遠方前來</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M87.6,-158C87.6,-158 12,-158 12,-158 6,-158 0,-152 0,-146 0,-146 0,-134 0,-134 0,-128 6,-122 12,-122 12,-122 87.6,-122 87.6,-122 93.6,-122 99.6,-128 99.6,-134 99.6,-134 99.6,-146 99.6,-146 99.6,-152 93.6,-158 87.6,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-136.1" font-family="Noto Sans CJK TC" font-size="13.00">居民出去迎接君王</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M49.8,-182.62C49.8,-177.5 49.8,-171.8 49.8,-166.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-166.48 49.8,-159.98 47.53,-166.48 52.08,-166.48"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M72.97,-97C72.97,-97 26.63,-97 26.63,-97 20.62,-97 14.62,-91 14.62,-85 14.62,-85 14.62,-73 14.62,-73 14.62,-67 20.62,-61 26.62,-61 26.62,-61 72.97,-61 72.97,-61 78.97,-61 84.97,-67 84.97,-73 84.97,-73 84.97,-85 84.97,-85 84.97,-91 78.97,-97 72.97,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-75.1" font-family="Noto Sans CJK TC" font-size="13.00">與君王相遇</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M49.8,-121.62C49.8,-116.5 49.8,-110.8 49.8,-105.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-105.48 49.8,-98.98 47.53,-105.48 52.08,-105.48"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M87.6,-36C87.6,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 87.6,0 87.6,0 93.6,0 99.6,-6 99.6,-12 99.6,-12 99.6,-24 99.6,-24 99.6,-30 93.6,-36 87.6,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-14.1" font-family="Noto Sans CJK TC" font-size="13.00">陪同君王進入城市</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M49.8,-60.62C49.8,-55.5 49.8,-49.8 49.8,-44.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-44.48 49.8,-37.98 47.53,-44.48 52.08,-44.48"/>
+</g>
+</g>
+</svg>

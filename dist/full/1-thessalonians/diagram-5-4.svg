@@ -1,0 +1,83 @@
+<svg width="165pt" height="302pt"
+ viewBox="0.00 0.00 165.00 302.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 290.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M123.72,-280C123.72,-280 18.88,-280 18.88,-280 12.88,-280 6.88,-274 6.88,-268 6.88,-268 6.88,-256 6.88,-256 6.88,-250 12.88,-244 18.88,-244 18.88,-244 123.72,-244 123.72,-244 129.72,-244 135.72,-250 135.72,-256 135.72,-256 135.72,-268 135.72,-268 135.72,-274 129.72,-280 123.72,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="71.3" y="-258.1" font-family="Noto Sans CJK TC" font-size="13.00">領受可能來自聖靈的信息</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M94.47,-219C94.47,-219 48.13,-219 48.13,-219 42.12,-219 36.12,-213 36.12,-207 36.12,-207 36.12,-195 36.12,-195 36.12,-189 42.12,-183 48.12,-183 48.12,-183 94.47,-183 94.47,-183 100.47,-183 106.47,-189 106.47,-195 106.47,-195 106.47,-207 106.47,-207 106.47,-213 100.47,-219 94.47,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="71.3" y="-197.1" font-family="Noto Sans CJK TC" font-size="13.00">不輕率拒絕</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M71.3,-243.62C71.3,-238.5 71.3,-232.8 71.3,-227.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.58,-227.48 71.3,-220.98 69.03,-227.48 73.58,-227.48"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M109.1,-158C109.1,-158 33.5,-158 33.5,-158 27.5,-158 21.5,-152 21.5,-146 21.5,-146 21.5,-134 21.5,-134 21.5,-128 27.5,-122 33.5,-122 33.5,-122 109.1,-122 109.1,-122 115.1,-122 121.1,-128 121.1,-134 121.1,-134 121.1,-146 121.1,-146 121.1,-152 115.1,-158 109.1,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="71.3" y="-136.1" font-family="Noto Sans CJK TC" font-size="13.00">依據真理加以察驗</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M71.3,-182.62C71.3,-177.5 71.3,-171.8 71.3,-166.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.58,-166.48 71.3,-159.98 69.03,-166.48 73.58,-166.48"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M48.6,-97C48.6,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 48.6,-61 48.6,-61 54.6,-61 60.6,-67 60.6,-73 60.6,-73 60.6,-85 60.6,-85 60.6,-91 54.6,-97 48.6,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="30.3" y="-75.1" font-family="Noto Sans CJK TC" font-size="13.00">良善真實</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M59.22,-121.62C55.33,-116.03 50.96,-109.73 46.81,-103.76"/>
+<polygon fill="#507d68" stroke="#507d68" points="48.88,-102.74 43.3,-98.71 45.14,-105.34 48.88,-102.74"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M131.6,-97C131.6,-97 95,-97 95,-97 89,-97 83,-91 83,-85 83,-85 83,-73 83,-73 83,-67 89,-61 95,-61 95,-61 131.6,-61 131.6,-61 137.6,-61 143.6,-67 143.6,-73 143.6,-73 143.6,-85 143.6,-85 143.6,-91 137.6,-97 131.6,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="113.3" y="-75.1" font-family="Noto Sans CJK TC" font-size="13.00">錯誤邪惡</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M83.67,-121.62C87.65,-116.03 92.14,-109.73 96.38,-103.76"/>
+<polygon fill="#507d68" stroke="#507d68" points="98.08,-105.31 99.99,-98.7 94.37,-102.67 98.08,-105.31"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M45.3,-36C45.3,-36 15.3,-36 15.3,-36 9.3,-36 3.3,-30 3.3,-24 3.3,-24 3.3,-12 3.3,-12 3.3,-6 9.3,0 15.3,0 15.3,0 45.3,0 45.3,0 51.3,0 57.3,-6 57.3,-12 57.3,-12 57.3,-24 57.3,-24 57.3,-30 51.3,-36 45.3,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="30.3" y="-14.1" font-family="Noto Sans CJK TC" font-size="13.00">持守</text>
+</g>
+<!-- D&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M30.3,-60.62C30.3,-55.5 30.3,-49.8 30.3,-44.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="32.58,-44.48 30.3,-37.98 28.03,-44.48 32.58,-44.48"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf3ed" stroke="#507d68" d="M128.3,-36C128.3,-36 98.3,-36 98.3,-36 92.3,-36 86.3,-30 86.3,-24 86.3,-24 86.3,-12 86.3,-12 86.3,-6 92.3,0 98.3,0 98.3,0 128.3,0 128.3,0 134.3,0 140.3,-6 140.3,-12 140.3,-12 140.3,-24 140.3,-24 140.3,-30 134.3,-36 128.3,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="113.3" y="-14.1" font-family="Noto Sans CJK TC" font-size="13.00">遠離</text>
+</g>
+<!-- E&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M113.3,-60.62C113.3,-55.5 113.3,-49.8 113.3,-44.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="115.58,-44.48 113.3,-37.98 111.03,-44.48 115.58,-44.48"/>
+</g>
+</g>
+</svg>

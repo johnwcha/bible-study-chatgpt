@@ -1,0 +1,59 @@
+<svg width="204pt" height="241pt"
+ viewBox="0.00 0.00 204.00 241.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 229.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M119.1,-219C119.1,-219 63,-219 63,-219 57,-219 51,-213 51,-207 51,-207 51,-195 51,-195 51,-189 57,-183 63,-183 63,-183 119.1,-183 119.1,-183 125.1,-183 131.1,-189 131.1,-195 131.1,-195 131.1,-207 131.1,-207 131.1,-213 125.1,-219 119.1,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="91.05" y="-197.1" font-family="Noto Sans CJK TC" font-size="13.00">主耶穌彌賽亞</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M123.97,-158C123.97,-158 58.12,-158 58.12,-158 52.12,-158 46.12,-152 46.12,-146 46.12,-146 46.12,-134 46.12,-134 46.12,-128 52.12,-122 58.12,-122 58.12,-122 123.97,-122 123.97,-122 129.97,-122 135.97,-128 135.97,-134 135.97,-134 135.97,-146 135.97,-146 135.97,-152 129.97,-158 123.97,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="91.05" y="-136.1" font-family="Noto Sans CJK TC" font-size="13.00">保羅及宣教同工</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M91.05,-182.62C91.05,-177.5 91.05,-171.8 91.05,-166.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="93.33,-166.48 91.05,-159.98 88.78,-166.48 93.33,-166.48"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M123.97,-97C123.97,-97 58.12,-97 58.12,-97 52.12,-97 46.12,-91 46.12,-85 46.12,-85 46.12,-73 46.12,-73 46.12,-67 52.12,-61 58.12,-61 58.12,-61 123.97,-61 123.97,-61 129.97,-61 135.97,-67 135.97,-73 135.97,-73 135.97,-85 135.97,-85 135.97,-91 129.97,-97 123.97,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="91.05" y="-75.1" font-family="Noto Sans CJK TC" font-size="13.00">帖撒羅尼迦信徒</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M91.05,-121.62C91.05,-116.5 91.05,-110.8 91.05,-105.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="93.33,-105.48 91.05,-98.98 88.78,-105.48 93.33,-105.48"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M68.1,-36C68.1,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 68.1,0 68.1,0 74.1,0 80.1,-6 80.1,-12 80.1,-12 80.1,-24 80.1,-24 80.1,-30 74.1,-36 68.1,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="40.05" y="-14.1" font-family="Noto Sans CJK TC" font-size="13.00">馬其頓的信徒</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M76.02,-60.62C71.09,-54.91 65.52,-48.46 60.26,-42.38"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.11,-41.04 56.13,-37.61 58.66,-44.01 62.11,-41.04"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M170.1,-36C170.1,-36 114,-36 114,-36 108,-36 102,-30 102,-24 102,-24 102,-12 102,-12 102,-6 108,0 114,0 114,0 170.1,0 170.1,0 176.1,0 182.1,-6 182.1,-12 182.1,-12 182.1,-24 182.1,-24 182.1,-30 176.1,-36 170.1,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="142.05" y="-14.1" font-family="Noto Sans CJK TC" font-size="13.00">亞該亞的信徒</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M106.08,-60.62C111.01,-54.91 116.58,-48.46 121.84,-42.38"/>
+<polygon fill="#507d68" stroke="#507d68" points="123.44,-44.01 125.97,-37.61 119.99,-41.04 123.44,-44.01"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,59 @@
+<svg width="121pt" height="302pt"
+ viewBox="0.00 0.00 121.00 302.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 290.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M82.72,-280C82.72,-280 16.88,-280 16.88,-280 10.88,-280 4.88,-274 4.88,-268 4.88,-268 4.88,-256 4.88,-256 4.88,-250 10.88,-244 16.88,-244 16.88,-244 82.72,-244 82.72,-244 88.72,-244 94.72,-250 94.72,-256 94.72,-256 94.72,-268 94.72,-268 94.72,-274 88.72,-280 82.72,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-258.1" font-family="Noto Sans CJK TC" font-size="13.00">原來的宗教生活</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M82.72,-219C82.72,-219 16.88,-219 16.88,-219 10.88,-219 4.88,-213 4.88,-207 4.88,-207 4.88,-195 4.88,-195 4.88,-189 10.88,-183 16.88,-183 16.88,-183 82.72,-183 82.72,-183 88.72,-183 94.72,-189 94.72,-195 94.72,-195 94.72,-207 94.72,-207 94.72,-213 88.72,-219 82.72,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-197.1" font-family="Noto Sans CJK TC" font-size="13.00">轉向以色列的神</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M49.8,-243.62C49.8,-238.5 49.8,-232.8 49.8,-227.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-227.48 49.8,-220.98 47.53,-227.48 52.08,-227.48"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M68.1,-158C68.1,-158 31.5,-158 31.5,-158 25.5,-158 19.5,-152 19.5,-146 19.5,-146 19.5,-134 19.5,-134 19.5,-128 25.5,-122 31.5,-122 31.5,-122 68.1,-122 68.1,-122 74.1,-122 80.1,-128 80.1,-134 80.1,-134 80.1,-146 80.1,-146 80.1,-152 74.1,-158 68.1,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-136.1" font-family="Noto Sans CJK TC" font-size="13.00">離棄偶像</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M49.8,-182.62C49.8,-177.5 49.8,-171.8 49.8,-166.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-166.48 49.8,-159.98 47.53,-166.48 52.08,-166.48"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M87.6,-97C87.6,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 87.6,-61 87.6,-61 93.6,-61 99.6,-67 99.6,-73 99.6,-73 99.6,-85 99.6,-85 99.6,-91 93.6,-97 87.6,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-75.1" font-family="Noto Sans CJK TC" font-size="13.00">服事又真又活的神</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M49.8,-121.62C49.8,-116.5 49.8,-110.8 49.8,-105.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-105.48 49.8,-98.98 47.53,-105.48 52.08,-105.48"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M77.85,-36C77.85,-36 21.75,-36 21.75,-36 15.75,-36 9.75,-30 9.75,-24 9.75,-24 9.75,-12 9.75,-12 9.75,-6 15.75,0 21.75,0 21.75,0 77.85,0 77.85,0 83.85,0 89.85,-6 89.85,-12 89.85,-12 89.85,-24 89.85,-24 89.85,-30 83.85,-36 77.85,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-14.1" font-family="Noto Sans CJK TC" font-size="13.00">等候祂的兒子</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M49.8,-60.62C49.8,-55.5 49.8,-49.8 49.8,-44.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-44.48 49.8,-37.98 47.53,-44.48 52.08,-44.48"/>
+</g>
+</g>
+</svg>

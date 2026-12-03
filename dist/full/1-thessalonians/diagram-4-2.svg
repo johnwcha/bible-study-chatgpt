@@ -1,0 +1,59 @@
+<svg width="233pt" height="241pt"
+ viewBox="0.00 0.00 233.00 241.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 229.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M126.1,-219C126.1,-219 89.5,-219 89.5,-219 83.5,-219 77.5,-213 77.5,-207 77.5,-207 77.5,-195 77.5,-195 77.5,-189 83.5,-183 89.5,-183 89.5,-183 126.1,-183 126.1,-183 132.1,-183 138.1,-189 138.1,-195 138.1,-195 138.1,-207 138.1,-207 138.1,-213 132.1,-219 126.1,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="107.8" y="-197.1" font-family="Noto Sans CJK TC" font-size="13.00">神的呼召</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M126.1,-158C126.1,-158 89.5,-158 89.5,-158 83.5,-158 77.5,-152 77.5,-146 77.5,-146 77.5,-134 77.5,-134 77.5,-128 83.5,-122 89.5,-122 89.5,-122 126.1,-122 126.1,-122 132.1,-122 138.1,-128 138.1,-134 138.1,-134 138.1,-146 138.1,-146 138.1,-152 132.1,-158 126.1,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="107.8" y="-136.1" font-family="Noto Sans CJK TC" font-size="13.00">歸神為聖</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M107.8,-182.62C107.8,-177.5 107.8,-171.8 107.8,-166.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="110.08,-166.48 107.8,-159.98 105.53,-166.48 110.08,-166.48"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M150.47,-97C150.47,-97 65.12,-97 65.12,-97 59.12,-97 53.12,-91 53.12,-85 53.12,-85 53.12,-73 53.12,-73 53.12,-67 59.12,-61 65.12,-61 65.12,-61 150.47,-61 150.47,-61 156.47,-61 162.47,-67 162.47,-73 162.47,-73 162.47,-85 162.47,-85 162.47,-91 156.47,-97 150.47,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="107.8" y="-75.1" font-family="Noto Sans CJK TC" font-size="13.00">建立聖潔的生活方式</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M107.8,-121.62C107.8,-116.5 107.8,-110.8 107.8,-105.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="110.08,-105.48 107.8,-98.98 105.53,-105.48 110.08,-105.48"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M87.6,-36C87.6,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 87.6,0 87.6,0 93.6,0 99.6,-6 99.6,-12 99.6,-12 99.6,-24 99.6,-24 99.6,-30 93.6,-36 87.6,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-14.1" font-family="Noto Sans CJK TC" font-size="13.00">拒絕道德上的污穢</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M90.71,-60.62C84.98,-54.79 78.5,-48.19 72.41,-42"/>
+<polygon fill="#507d68" stroke="#507d68" points="74.21,-40.58 68.03,-37.54 70.96,-43.77 74.21,-40.58"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M199.73,-36C199.73,-36 133.88,-36 133.88,-36 127.88,-36 121.88,-30 121.88,-24 121.88,-24 121.88,-12 121.88,-12 121.88,-6 127.88,0 133.88,0 133.88,0 199.73,0 199.73,0 205.73,0 211.73,-6 211.73,-12 211.73,-12 211.73,-24 211.73,-24 211.73,-30 205.73,-36 199.73,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="166.8" y="-14.1" font-family="Noto Sans CJK TC" font-size="13.00">尊重自己與他人</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M125.18,-60.62C131.01,-54.79 137.61,-48.19 143.8,-42"/>
+<polygon fill="#507d68" stroke="#507d68" points="145.28,-43.74 148.27,-37.53 142.06,-40.52 145.28,-43.74"/>
+</g>
+</g>
+</svg>

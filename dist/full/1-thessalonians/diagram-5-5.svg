@@ -1,0 +1,47 @@
+<svg width="214pt" height="180pt"
+ viewBox="0.00 0.00 214.00 180.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 168.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M58.35,-158C58.35,-158 12,-158 12,-158 6,-158 0,-152 0,-146 0,-146 0,-134 0,-134 0,-128 6,-122 12,-122 12,-122 58.35,-122 58.35,-122 64.35,-122 70.35,-128 70.35,-134 70.35,-134 70.35,-146 70.35,-146 70.35,-152 64.35,-158 58.35,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="35.17" y="-136.1" font-family="Noto Sans CJK TC" font-size="13.00">地上的塵土</text>
+</g>
+<!-- C -->
+<g id="node2" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M121.1,-97C121.1,-97 55.25,-97 55.25,-97 49.25,-97 43.25,-91 43.25,-85 43.25,-85 43.25,-73 43.25,-73 43.25,-67 49.25,-61 55.25,-61 55.25,-61 121.1,-61 121.1,-61 127.1,-61 133.1,-67 133.1,-73 133.1,-73 133.1,-85 133.1,-85 133.1,-91 127.1,-97 121.1,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="88.17" y="-75.1" font-family="Noto Sans CJK TC" font-size="13.00">人成為活的生命</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M50.79,-121.62C55.92,-115.91 61.71,-109.46 67.17,-103.38"/>
+<polygon fill="#507d68" stroke="#507d68" points="68.83,-104.94 71.48,-98.59 65.44,-101.9 68.83,-104.94"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M116.22,-36C116.22,-36 60.12,-36 60.12,-36 54.12,-36 48.12,-30 48.12,-24 48.12,-24 48.12,-12 48.12,-12 48.12,-6 54.12,0 60.12,0 60.12,0 116.22,0 116.22,0 122.22,0 128.22,-6 128.22,-12 128.22,-12 128.22,-24 128.22,-24 128.22,-30 122.22,-36 116.22,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="88.17" y="-14.1" font-family="Noto Sans CJK TC" font-size="13.00">整個人屬於神</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M88.17,-60.62C88.17,-55.5 88.17,-49.8 88.17,-44.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="90.45,-44.48 88.18,-37.98 85.9,-44.48 90.45,-44.48"/>
+</g>
+<!-- B -->
+<g id="node3" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M179.98,-158C179.98,-158 104.38,-158 104.38,-158 98.38,-158 92.38,-152 92.38,-146 92.38,-146 92.38,-134 92.38,-134 92.38,-128 98.38,-122 104.38,-122 104.38,-122 179.98,-122 179.98,-122 185.98,-122 191.98,-128 191.98,-134 191.98,-134 191.98,-146 191.98,-146 191.98,-152 185.98,-158 179.98,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="142.18" y="-136.1" font-family="Noto Sans CJK TC" font-size="13.00">神所賜的生命氣息</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M126.27,-121.62C120.93,-115.79 114.89,-109.19 109.23,-103"/>
+<polygon fill="#507d68" stroke="#507d68" points="111.25,-101.84 105.18,-98.58 107.89,-104.91 111.25,-101.84"/>
+</g>
+</g>
+</svg>

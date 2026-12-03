@@ -1,0 +1,71 @@
+<svg width="121pt" height="363pt"
+ viewBox="0.00 0.00 121.00 363.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 351.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M72.97,-341C72.97,-341 26.63,-341 26.63,-341 20.62,-341 14.62,-335 14.62,-329 14.62,-329 14.62,-317 14.62,-317 14.62,-311 20.62,-305 26.62,-305 26.62,-305 72.97,-305 72.97,-305 78.97,-305 84.97,-311 84.97,-317 84.97,-317 84.97,-329 84.97,-329 84.97,-335 78.97,-341 72.97,-341"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-319.1" font-family="Noto Sans CJK TC" font-size="13.00">神呼召信徒</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M72.97,-280C72.97,-280 26.63,-280 26.63,-280 20.62,-280 14.62,-274 14.62,-268 14.62,-268 14.62,-256 14.62,-256 14.62,-250 20.62,-244 26.62,-244 26.62,-244 72.97,-244 72.97,-244 78.97,-244 84.97,-250 84.97,-256 84.97,-256 84.97,-268 84.97,-268 84.97,-274 78.97,-280 72.97,-280"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-258.1" font-family="Noto Sans CJK TC" font-size="13.00">神賜下聖靈</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M49.8,-304.62C49.8,-299.5 49.8,-293.8 49.8,-288.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-288.48 49.8,-281.98 47.53,-288.48 52.08,-288.48"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M87.6,-219C87.6,-219 12,-219 12,-219 6,-219 0,-213 0,-207 0,-207 0,-195 0,-195 0,-189 6,-183 12,-183 12,-183 87.6,-183 87.6,-183 93.6,-183 99.6,-189 99.6,-195 99.6,-195 99.6,-207 99.6,-207 99.6,-213 93.6,-219 87.6,-219"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-197.1" font-family="Noto Sans CJK TC" font-size="13.00">信徒在生活中回應</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M49.8,-243.62C49.8,-238.5 49.8,-232.8 49.8,-227.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-227.48 49.8,-220.98 47.53,-227.48 52.08,-227.48"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M87.6,-158C87.6,-158 12,-158 12,-158 6,-158 0,-152 0,-146 0,-146 0,-134 0,-134 0,-128 6,-122 12,-122 12,-122 87.6,-122 87.6,-122 93.6,-122 99.6,-128 99.6,-134 99.6,-134 99.6,-146 99.6,-146 99.6,-152 93.6,-158 87.6,-158"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-136.1" font-family="Noto Sans CJK TC" font-size="13.00">信、愛、望與聖潔</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M49.8,-182.62C49.8,-177.5 49.8,-171.8 49.8,-166.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-166.48 49.8,-159.98 47.53,-166.48 52.08,-166.48"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M87.6,-97C87.6,-97 12,-97 12,-97 6,-97 0,-91 0,-85 0,-85 0,-73 0,-73 0,-67 6,-61 12,-61 12,-61 87.6,-61 87.6,-61 93.6,-61 99.6,-67 99.6,-73 99.6,-73 99.6,-85 99.6,-85 99.6,-91 93.6,-97 87.6,-97"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-75.1" font-family="Noto Sans CJK TC" font-size="13.00">神持續保守、成全</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M49.8,-121.62C49.8,-116.5 49.8,-110.8 49.8,-105.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-105.48 49.8,-98.98 47.53,-105.48 52.08,-105.48"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M82.72,-36C82.72,-36 16.88,-36 16.88,-36 10.88,-36 4.88,-30 4.88,-24 4.88,-24 4.88,-12 4.88,-12 4.88,-6 10.88,0 16.88,0 16.88,0 82.72,0 82.72,0 88.72,0 94.72,-6 94.72,-12 94.72,-12 94.72,-24 94.72,-24 94.72,-30 88.72,-36 82.72,-36"/>
+<text xml:space="preserve" text-anchor="middle" x="49.8" y="-14.1" font-family="Noto Sans CJK TC" font-size="13.00">迎接彌賽亞再來</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M49.8,-60.62C49.8,-55.5 49.8,-49.8 49.8,-44.29"/>
+<polygon fill="#507d68" stroke="#507d68" points="52.08,-44.48 49.8,-37.98 47.53,-44.48 52.08,-44.48"/>
+</g>
+</g>
+</svg>

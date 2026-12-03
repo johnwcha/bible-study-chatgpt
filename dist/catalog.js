@@ -21,5 +21,6 @@ const bookGroups = [
 ];
 const books=bookGroups.flatMap(g=>g.books.map(([id,zh,en,chapterCount])=>({id,zh,en,chapterCount,group:g.id,testament:g.testament})));
 const studyBooks={
- galatians: {chapters: fullChapters.map((c,i)=>({...c,n:i+1,markdown:'full/chapter'+(i+1)+'.md',summary:chapters[i]?.summary||''})), scholars,terms}
+ galatians: {chapters: fullChapters.map((c,i)=>({...c,n:i+1,markdown:'full/chapter'+(i+1)+'.md',summary:chapters[i]?.summary||''})), scholars,terms},
+ '1-thessalonians': {chapters:thessaloniansChapters}
 };
