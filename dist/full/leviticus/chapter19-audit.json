@@ -1,0 +1,29 @@
+{
+  "status": "partial_archive_not_validated_for_viewer",
+  "source": "Current conversation UI capture; first response interrupted at 猶太; second response copied with Copy button. First response includes display-only image titles; no original image bytes acquired.",
+  "files": [
+    {
+      "path": "chapter19-interrupted.capture.txt",
+      "characters": 17468,
+      "verse_headings": 37
+    },
+    {
+      "path": "chapter19-interrupted.md",
+      "characters": 19301,
+      "restored_markdown_tables": 36,
+      "restored_headerless_table": 1
+    },
+    {
+      "path": "chapter19-resume.md",
+      "characters": 15514,
+      "markdown_tables": 12,
+      "image_url_references": 8
+    }
+  ],
+  "limitations": [
+    "First response text was copied from rendered UI rather than original Markdown; formatting reconstructed, not byte-for-byte verified.",
+    "Original picture bytes unavailable; first response image titles retained in place; resume retains original copied URLs but not bundled image files.",
+    "SVG diagrams missing original rendered geometry in copied text; card layouts and interactive checklist flattened. No replacements invented.",
+    "No reader/catalog integration or deployment performed; partial archive only."
+  ]
+}
