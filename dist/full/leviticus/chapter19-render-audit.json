@@ -1,0 +1,16 @@
+{
+  "chapter": 19,
+  "sourceFiles": [
+    "chapter19-interrupted.md",
+    "chapter19-resume.md"
+  ],
+  "verseAnchors": 37,
+  "diagrams": 22,
+  "imagePlaceholders": 47,
+  "renderedTables": 49,
+  "limitations": [
+    "Original photos were not recoverable; placeholders preserve source titles and locations.",
+    "SVG diagrams reconstructed from original visible labels and original diagram instructions where available, not original binary files.",
+    "Original captured text and resumed Markdown remain unchanged; reader presentation adapted."
+  ]
+}
