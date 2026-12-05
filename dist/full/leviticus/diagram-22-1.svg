@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 248" width="100%">
+    <rect x="110" y="34" width="108" height="78" rx="7" fill="#D9EBDC"></rect>
+    <rect x="224" y="34" width="108" height="78" rx="7" fill="#FCE2DB"></rect>
+    <rect x="110" y="118" width="108" height="78" rx="7" fill="#DFE9F5"></rect>
+    <rect x="224" y="118" width="108" height="78" rx="7" fill="#E8E7E4"></rect>
+    <g fill="currentColor" font-size="12" text-anchor="middle">
+      <text x="164" y="14" font-weight="bold">潔淨 Tahor</text>
+      <text x="278" y="14" font-weight="bold">不潔淨 Tamei</text>
+      <text x="52" y="67" font-weight="bold">聖的身分</text>
+      <text x="52" y="85">Kadosh</text>
+      <text x="52" y="150" font-weight="bold">普通身分</text>
+      <text x="52" y="168">Chol</text>
+    </g>
+    <g fill="#294735" font-size="12" text-anchor="middle">
+      <text x="164" y="61" font-weight="bold">潔淨的祭司</text>
+      <text x="164" y="82">可按資格事奉</text>
+    </g>
+    <g fill="#873A2C" font-size="12" text-anchor="middle">
+      <text x="278" y="61" font-weight="bold">不潔淨的祭司</text>
+      <text x="278" y="82">暫停相關事奉</text>
+    </g>
+    <g fill="#29455F" font-size="12" text-anchor="middle">
+      <text x="164" y="147" font-weight="bold">潔淨的百姓</text>
+      <text x="164" y="168">普通生活</text>
+    </g>
+    <g fill="#57534E" font-size="12" text-anchor="middle">
+      <text x="278" y="147" font-weight="bold">不潔淨的百姓</text>
+      <text x="278" y="168">按律法潔淨</text>
+    </g>
+    <text x="170" y="224" fill="currentColor" text-anchor="middle" font-size="12">祭司暫時不潔淨，不等於失去祭司身分</text>
+  </svg>

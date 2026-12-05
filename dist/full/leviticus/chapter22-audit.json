@@ -1,0 +1,141 @@
+{
+  "passed": true,
+  "source_method": "Manual transcription from visible conversation. Continuation responses retained separately, including duplicates. No independent export byte comparison.",
+  "responses": [
+    {
+      "response": 1,
+      "file": "chapter22-response01.md",
+      "bytes": 20782,
+      "characters": 12698,
+      "sha256": "5c05a0a79facb88ec316804555c6ae509a3cac10c248331b27c1b93a1d9c4d61",
+      "first_line": "# 《利未記》第22章逐節研讀",
+      "last_line": "Bradford 屬於希伯來根源取向的聖經教師，這裡將他的觀點作為補充，而不將他與彌賽亞猶太拉比的身分混為一談。",
+      "tables": 7,
+      "rendered_tables": 7,
+      "images": 8,
+      "svg": 2,
+      "layout_cards": 7,
+      "citations": 4
+    },
+    {
+      "response": 2,
+      "file": "chapter22-response02.md",
+      "bytes": 27707,
+      "characters": 15654,
+      "sha256": "e8f7d73ce76d50943a71e72854a711a891a1187c8d7861f588d671d6c4d325ab",
+      "first_line": "---",
+      "last_line": "這與耶穌在馬可福音11:17引用的經文相呼應。",
+      "tables": 14,
+      "rendered_tables": 14,
+      "images": 14,
+      "svg": 0,
+      "layout_cards": 5,
+      "citations": 6
+    },
+    {
+      "response": 3,
+      "file": "chapter22-response03.md",
+      "bytes": 24695,
+      "characters": 16481,
+      "sha256": "818be25fe203f9d103240b50e178d485435b9c49d8bc430702574a79b976922e",
+      "first_line": "---",
+      "last_line": "這是神學上的結構比較，不表示西奈盟約與新約在所有方面都完全相同。",
+      "tables": 7,
+      "rendered_tables": 7,
+      "images": 11,
+      "svg": 2,
+      "layout_cards": 10,
+      "citations": 2
+    },
+    {
+      "response": 4,
+      "file": "chapter22-response04.md",
+      "bytes": 18862,
+      "characters": 12570,
+      "sha256": "6e89fe893911f551f61b35e4d03e9d2b0511d06d9440c766849f6f222e06a923",
+      "first_line": "---",
+      "last_line": "神不僅分別人、祭司、地點和物品為聖，也分別特定的時間為聖，藉著安息日、逾越節、除酵節、初熟節、七七節、吹角日、贖罪日及住棚節，使以色列人的生活節奏都與祂的救贖、供應及同在相聯繫。",
+      "tables": 4,
+      "rendered_tables": 4,
+      "images": 9,
+      "svg": 0,
+      "layout_cards": 4,
+      "citations": 5
+    },
+    {
+      "response": 5,
+      "file": "chapter22-response05.md",
+      "bytes": 12255,
+      "characters": 8361,
+      "sha256": "f9f8caae3fdf8ee84734ae6c9b73f3a903c0759b6407f832067058300839b78f",
+      "first_line": "# 八、22:31–33　尊神的名為聖（續）",
+      "last_line": "這是神學上的結構比較，不表示西奈盟約與新約在所有方面都完全相同。",
+      "tables": 3,
+      "rendered_tables": 3,
+      "images": 2,
+      "svg": 1,
+      "layout_cards": 7,
+      "citations": 0
+    },
+    {
+      "response": 6,
+      "file": "chapter22-response06.md",
+      "bytes": 19964,
+      "characters": 13460,
+      "sha256": "6af9ad10047120a769012999f4b33825c67040599150cb3b1cd3c2c69bafcbd6",
+      "first_line": "---",
+      "last_line": "</box>",
+      "tables": 4,
+      "rendered_tables": 4,
+      "images": 11,
+      "svg": 0,
+      "layout_cards": 5,
+      "citations": 0
+    }
+  ],
+  "verses": 33,
+  "tables": 39,
+  "svg_diagrams": [
+    {
+      "response": 1,
+      "file": "diagram-22-1.svg",
+      "sha256": "699052274531991122cdcb9998236f16f10260343a75dc0c48afe553847d2f72"
+    },
+    {
+      "response": 1,
+      "file": "diagram-22-2.svg",
+      "sha256": "1c5a2d2459f6a4de79139f255061572ed8fcbfb6140dd82d90673bd4872dd660"
+    },
+    {
+      "response": 3,
+      "file": "diagram-22-3.svg",
+      "sha256": "7f487e9f733b6000729f19abfec80539b9498f02f5c714ed462abecfe0194607"
+    },
+    {
+      "response": 3,
+      "file": "diagram-22-4.svg",
+      "sha256": "d400ef41b11d57e753277bf488a024cd29b5084eaf1a92aed5067b54f31ab8a7"
+    },
+    {
+      "response": 5,
+      "file": "diagram-22-5.svg",
+      "sha256": "d400ef41b11d57e753277bf488a024cd29b5084eaf1a92aed5067b54f31ab8a7"
+    }
+  ],
+  "layout_cards": 38,
+  "image_slots": 55,
+  "bundled_original_images": 0,
+  "citation_widgets": 17,
+  "source_sha256": "a11b3f6704584490ff9d80152bca043cea48f90493bf5e30ad251872ff3aecbb",
+  "retained_chapters": [
+    19,
+    20,
+    21
+  ],
+  "browser_preview": "not_performed",
+  "limitations": [
+    "Original search-widget image bytes and resolved URLs are unavailable; placeholders retain every original query.",
+    "No independent source-export byte comparison.",
+    "Browser preview not performed."
+  ]
+}

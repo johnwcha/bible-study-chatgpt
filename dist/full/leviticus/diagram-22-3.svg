@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 112" width="100%">
+          <rect x="6" y="10" width="63" height="85" rx="5" fill="#E4EBF2" stroke="#7892AC"></rect>
+          <rect x="81" y="10" width="63" height="85" rx="5" fill="#E0EFE3" stroke="#79A584"></rect>
+          <g font-size="12" text-anchor="middle" fill="#334155">
+            <text x="37" y="31">第一天</text><text x="112" y="31">另一天</text>
+            <text x="37" y="78">母獸</text><text x="112" y="78">幼獸</text>
+          </g>
+          <g fill="#7892AC">
+            <ellipse cx="36" cy="50" rx="17" ry="10"></ellipse><circle cx="53" cy="44" r="6"></circle>
+            <rect x="24" y="55" width="4" height="10"></rect><rect x="44" y="55" width="4" height="10"></rect>
+          </g>
+          <g fill="#79A584">
+            <ellipse cx="111" cy="53" rx="13" ry="8"></ellipse><circle cx="124" cy="47" r="5"></circle>
+            <rect x="104" y="58" width="3" height="8"></rect><rect x="118" y="58" width="3" height="8"></rect>
+          </g>
+        </svg>

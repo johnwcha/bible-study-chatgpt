@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 240" width="100%">
+    <defs>
+      <marker id="lv22down" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#B78C49"></path></marker>
+      <marker id="lv22up" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#478368"></path></marker>
+    </defs>
+    <rect x="100" y="8" width="140" height="64" rx="11" fill="#EBDDC1" stroke="#B78C49"></rect>
+    <text x="170" y="34" text-anchor="middle" fill="#654B2A" font-weight="bold" font-size="19">יהוה</text>
+    <text x="170" y="55" text-anchor="middle" fill="#654B2A" font-size="13">耶和華</text>
+    <path d="M125 78 L125 157" stroke="#B78C49" stroke-width="3" fill="none" marker-end="url(#lv22down)"></path>
+    <path d="M215 157 L215 78" stroke="#478368" stroke-width="3" fill="none" marker-end="url(#lv22up)"></path>
+    <g font-size="12" fill="currentColor">
+      <text x="113" y="107" text-anchor="end">神使祂的</text>
+      <text x="113" y="125" text-anchor="end">子民成聖</text>
+      <text x="228" y="107">子民尊神</text>
+      <text x="228" y="125">的名為聖</text>
+    </g>
+    <rect x="100" y="167" width="140" height="58" rx="11" fill="#DCEDE1" stroke="#478368"></rect>
+    <text x="170" y="190" text-anchor="middle" fill="#2E5943" font-weight="bold" font-size="15">以色列子民</text>
+    <text x="170" y="209" text-anchor="middle" fill="#2E5943" font-size="12">בני ישראל</text>
+  </svg>

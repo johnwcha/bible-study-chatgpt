@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 139" width="100%">
+    <line x1="42" y1="62" x2="298" y2="62" stroke="#A3A3A3" stroke-width="3"></line>
+    <circle cx="42" cy="62" r="17" fill="#C16B54"></circle>
+    <circle cx="170" cy="62" r="17" fill="#5686AA"></circle>
+    <circle cx="298" cy="62" r="17" fill="#4D9266"></circle>
+    <g fill="white" font-size="15" text-anchor="middle" font-weight="bold">
+      <text x="42" y="67">1</text><text x="170" y="67">2</text><text x="298" y="67">3</text>
+    </g>
+    <g fill="currentColor" font-size="12" text-anchor="middle">
+      <text x="42" y="98">成為不潔淨</text>
+      <text x="170" y="98">用水洗身</text>
+      <text x="298" y="98">日落</text>
+      <text x="170" y="119" font-size="10">尚須等候</text>
+      <text x="298" y="119" font-size="10">恢復相應資格</text>
+    </g>
+  </svg>

@@ -1,0 +1,552 @@
+[
+  {
+    "id": "r1-image1",
+    "response": 1,
+    "query": "biblical Aaron high priest tabernacle bronze altar ancient Israel illustration",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r1-image1.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image2",
+    "response": 1,
+    "query": "ancient Israel tabernacle sacrificial lamb priest biblical illustration",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r1-image2.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image3",
+    "response": 1,
+    "query": "Second Temple Jerusalem priests sacrificial altar reconstruction",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r1-image3.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image4",
+    "response": 1,
+    "query": "biblical priest examining skin condition tzaraat Leviticus historical illustration",
+    "aspectRatio": "4:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r1-image4.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image5",
+    "response": 1,
+    "query": "Second Temple period ancient Jewish ritual bath mikveh Jerusalem stone steps archaeology",
+    "aspectRatio": "4:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r1-image5.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image6",
+    "response": 1,
+    "query": "ancient mikveh ritual immersion bath Masada archaeology",
+    "aspectRatio": "4:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r1-image6.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image7",
+    "response": 1,
+    "query": "Jerusalem temple mount southern steps ritual purification mikvaot",
+    "aspectRatio": "4:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r1-image7.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image8",
+    "response": 1,
+    "query": "sunset Jerusalem old city silhouette golden sky",
+    "aspectRatio": "16:7",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r1-image8.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image9",
+    "response": 2,
+    "query": "ancient Israel priestly family eating bread biblical illustration",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image9.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image10",
+    "response": 2,
+    "query": "ancient Israel wheat barley olive oil first fruits offering basket",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image10.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image11",
+    "response": 2,
+    "query": "ancient Hebrew tabernacle priest receiving agricultural offering illustration",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image11.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image12",
+    "response": 2,
+    "query": "sons of Eli Hophni Phinehas taking sacrificial meat three pronged fork biblical illustration",
+    "aspectRatio": "16:9",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image12.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image13",
+    "response": 2,
+    "query": "ancient Israel sacrificial animals sheep goats cattle tabernacle biblical illustration",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image13.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image14",
+    "response": 2,
+    "query": "biblical shepherd selecting spotless lamb from flock ancient Israel",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image14.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image15",
+    "response": 2,
+    "query": "Leviticus tabernacle bronze burnt offering altar reconstruction",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image15.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image16",
+    "response": 2,
+    "query": "young healthy male cattle bull standing pasture full body",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image16.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image17",
+    "response": 2,
+    "query": "healthy white ram sheep full body pasture",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image17.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image18",
+    "response": 2,
+    "query": "healthy male goat standing pasture biblical farmland",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image18.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image19",
+    "response": 2,
+    "query": "biblical Aaron high priest white robes breastplate tabernacle illustration",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image19.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image20",
+    "response": 2,
+    "query": "spotless white lamb biblical symbolism green pasture",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image20.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image21",
+    "response": 2,
+    "query": "biblical tabernacle bronze altar sacrificial fire illustration",
+    "aspectRatio": "4:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image21.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image22",
+    "response": 2,
+    "query": "ancient Jerusalem Second Temple treasury donation coins illustration",
+    "aspectRatio": "4:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r2-image22.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image23",
+    "response": 3,
+    "query": "newborn lamb feeding from mother ewe spring pasture",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r3-image23.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image24",
+    "response": 3,
+    "query": "newborn calf resting beside mother cow field",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r3-image24.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image25",
+    "response": 3,
+    "query": "mother goat nursing newborn baby goat",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r3-image25.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image26",
+    "response": 3,
+    "query": "newborn white lamb lying safely beside mother sheep warm pastoral sunlight",
+    "aspectRatio": "16:8",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r3-image26.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image27",
+    "response": 3,
+    "query": "mother ewe and young lamb together standing pasture",
+    "aspectRatio": "4:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r3-image27.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image28",
+    "response": 3,
+    "query": "healthy sheep lamb biblical sacrifice ancient Israel pastoral field",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r3-image28.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image29",
+    "response": 3,
+    "query": "ancient Hebrew unleavened flat bread cakes olive oil biblical food",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r3-image29.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image30",
+    "response": 3,
+    "query": "rustic ancient Israel leavened bread round loaf clay oven bread",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r3-image30.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image31",
+    "response": 3,
+    "query": "ancient biblical Israel family communal thanksgiving meal outdoor table illustration",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r3-image31.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image32",
+    "response": 3,
+    "query": "Israelites crossing Red Sea Exodus Moses biblical historical painting",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r3-image32.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image33",
+    "response": 3,
+    "query": "Mount Sinai Israelites encampment tabernacle wilderness biblical illustration",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r3-image33.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image34",
+    "response": 4,
+    "query": "Rabbi Russ Resnik Union of Messianic Jewish Congregations portrait",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r4-image34.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image35",
+    "response": 4,
+    "query": "Rabbi Mark S Kinzer Messianic Jewish theologian portrait",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r4-image35.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image36",
+    "response": 4,
+    "query": "Tim Hegg TorahResource Bible teacher author portrait",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r4-image36.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image37",
+    "response": 4,
+    "query": "Tom Bradford Torah Class teacher portrait",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r4-image37.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image38",
+    "response": 4,
+    "query": "Jacob Milgrom Leviticus 17-22 Anchor Bible commentary book cover",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r4-image38.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image39",
+    "response": 4,
+    "query": "Baruch Levine Leviticus JPS Torah Commentary book cover",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r4-image39.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image40",
+    "response": 4,
+    "query": "Matthew Thiessen Jesus and the Forces of Death book cover",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r4-image40.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image41",
+    "response": 4,
+    "query": "Gordon J Wenham The Book of Leviticus NICOT book cover",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r4-image41.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image42",
+    "response": 4,
+    "query": "biblical tabernacle wilderness Mount Sinai glowing warm light peaceful sacred atmosphere ancient Israel illustration",
+    "aspectRatio": "16:8",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r4-image42.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r5-image43",
+    "response": 5,
+    "query": "Israelites crossing Red Sea Exodus Moses biblical historical painting",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r5-image43.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r5-image44",
+    "response": 5,
+    "query": "Mount Sinai Israelites encampment tabernacle wilderness biblical illustration",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r5-image44.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image45",
+    "response": 6,
+    "query": "Rabbi Russ Resnik Union of Messianic Jewish Congregations portrait",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r6-image45.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image46",
+    "response": 6,
+    "query": "Rabbi Mark S Kinzer Messianic Jewish theologian portrait",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r6-image46.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image47",
+    "response": 6,
+    "query": "Tim Hegg TorahResource Bible teacher author portrait",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r6-image47.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image48",
+    "response": 6,
+    "query": "Tom Bradford Torah Class teacher portrait",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r6-image48.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image49",
+    "response": 6,
+    "query": "Aaron biblical high priest breastplate tabernacle sacred vestments illustration",
+    "aspectRatio": "4:5",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r6-image49.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image50",
+    "response": 6,
+    "query": "spotless white sacrificial lamb pastoral biblical setting",
+    "aspectRatio": "4:5",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r6-image50.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image51",
+    "response": 6,
+    "query": "Jacob Milgrom Leviticus 17-22 Anchor Bible commentary book cover",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r6-image51.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image52",
+    "response": 6,
+    "query": "Baruch Levine Leviticus JPS Torah Commentary book cover",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r6-image52.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image53",
+    "response": 6,
+    "query": "Matthew Thiessen Jesus and the Forces of Death book cover",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r6-image53.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image54",
+    "response": 6,
+    "query": "Gordon J Wenham The Book of Leviticus NICOT book cover",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r6-image54.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image55",
+    "response": 6,
+    "query": "biblical tabernacle wilderness Mount Sinai glowing warm light peaceful sacred atmosphere ancient Israel illustration",
+    "aspectRatio": "16:8",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter22/r6-image55.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  }
+]

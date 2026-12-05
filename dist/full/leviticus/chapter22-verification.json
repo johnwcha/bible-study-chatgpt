@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "responses": 6,
+  "verses": 33,
+  "tables": 39,
+  "svg_diagrams": 5,
+  "image_placeholders": 55,
+  "discussion_questions_with_answers": 20,
+  "verified_prose_lines": 888,
+  "unique_heading_ids": 189,
+  "source_sha256": "a11b3f6704584490ff9d80152bca043cea48f90493bf5e30ad251872ff3aecbb",
+  "browser_preview": "not_performed"
+}
