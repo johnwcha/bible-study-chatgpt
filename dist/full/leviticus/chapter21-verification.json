@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "source_to_render_text_blocks_checked": 212,
+  "source_sha256": "1494c44280a169cfdccddf91ed24c741111387565eb204d09aad91235726cef5",
+  "image_sha256": "0142bd82169b9c04ab5a8b62d1b521c34b1809dd9147c24cd76a7475af1ab66a",
+  "image_dimensions": [
+    387,
+    503
+  ],
+  "source_method": "manual capture; no independent source-export byte comparison",
+  "structural": {
+    "verses": 24,
+    "tables": 15,
+    "rows": 77,
+    "mermaid": 1,
+    "svg": 1,
+    "original_images": 1
+  },
+  "browser_observations": {
+    "desktop": {
+      "viewport_width": 1280,
+      "images_loaded": true,
+      "page_horizontal_overflow": false
+    },
+    "mobile": {
+      "viewport_width": 390,
+      "viewport_height": 844,
+      "page_horizontal_overflow": false,
+      "scrollable_table_wrappers": 15
+    },
+    "search": {
+      "query": "腎子",
+      "results": 2,
+      "selected_result_anchor": "v20",
+      "dialog_closed_after_selection": true
+    },
+    "navigation": {
+      "previous_chapter": 20,
+      "return_chapter": 21,
+      "markdown_download": "full/leviticus/chapter21.md"
+    },
+    "diagram": {
+      "minimum_width_px": 1100,
+      "horizontal_scroll_available": true,
+      "enlarge_link": true
+    },
+    "print": "print control present and bound to existing reader print behavior; print dialog not invoked"
+  }
+}

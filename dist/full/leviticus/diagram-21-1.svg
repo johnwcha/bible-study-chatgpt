@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 700" role="img" aria-labelledby="title desc"><title id="title">聖／俗、潔淨／不潔淨：原始 Mermaid 圖解</title><desc id="desc">flowchart TD
+    A[&quot;亞倫後裔的祭司身分&quot;] --&gt; B{&quot;需要辨別的情況&quot;}
+    B --&gt; C[&quot;死屍不潔&quot;]
+    B --&gt; D[&quot;違反聖職規定&quot;]
+    B --&gt; E[&quot;身體缺陷&quot;]
+    C --&gt; F[&quot;按親屬範圍與職分判斷 並遵守潔淨程序&quot;]
+    D --&gt; G[&quot;涉及順服與褻瀆&quot;]
+    E --&gt; H[&quot;限制特定獻祭職務&quot;]
+    E --&gt; I[&quot;仍保留規定的聖物供應&quot;]</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#49645b"/></marker></defs><rect width="2000" height="700" fill="#fffdf7"/>
+<path d="M950 103 V129 H950 V155" fill="none" stroke="#49645b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M950 265 V298.5 H310 V332" fill="none" stroke="#49645b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M950 265 V298.5 H890 V332" fill="none" stroke="#49645b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M950 265 V298.5 H1500 V332" fill="none" stroke="#49645b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M310 408 V471.5 H310 V535" fill="none" stroke="#49645b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M890 408 V476.5 H890 V545" fill="none" stroke="#49645b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1500 408 V476.5 H1350 V545" fill="none" stroke="#49645b" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M1500 408 V476.5 H1770 V545" fill="none" stroke="#49645b" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="735" y="27" width="430" height="76" rx="14" fill="#f4f0e4" stroke="#49645b" stroke-width="2"/>
+<text x="950" y="65" fill="#1e332b" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif" font-size="27"><tspan x="950" dy="0">亞倫後裔的祭司身分</tspan></text>
+<polygon points="950,155 1165,210 950,265 735,210" fill="#e6eee1" stroke="#49645b" stroke-width="2"/>
+<text x="950" y="210" fill="#1e332b" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif" font-size="27"><tspan x="950" dy="0">需要辨別的情況</tspan></text>
+<rect x="125" y="332" width="370" height="76" rx="14" fill="#f4f0e4" stroke="#49645b" stroke-width="2"/>
+<text x="310" y="370" fill="#1e332b" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif" font-size="27"><tspan x="310" dy="0">死屍不潔</tspan></text>
+<rect x="705" y="332" width="370" height="76" rx="14" fill="#f4f0e4" stroke="#49645b" stroke-width="2"/>
+<text x="890" y="370" fill="#1e332b" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif" font-size="27"><tspan x="890" dy="0">違反聖職規定</tspan></text>
+<rect x="1315" y="332" width="370" height="76" rx="14" fill="#f4f0e4" stroke="#49645b" stroke-width="2"/>
+<text x="1500" y="370" fill="#1e332b" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif" font-size="27"><tspan x="1500" dy="0">身體缺陷</tspan></text>
+<rect x="40" y="535" width="540" height="110" rx="14" fill="#f4f0e4" stroke="#49645b" stroke-width="2"/>
+<text x="310" y="572" fill="#1e332b" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif" font-size="27"><tspan x="310" dy="0">按親屬範圍與職分判斷</tspan><tspan x="310" dy="36">並遵守潔淨程序</tspan></text>
+<rect x="685" y="545" width="410" height="90" rx="14" fill="#f4f0e4" stroke="#49645b" stroke-width="2"/>
+<text x="890" y="590" fill="#1e332b" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif" font-size="27"><tspan x="890" dy="0">涉及順服與褻瀆</tspan></text>
+<rect x="1160" y="545" width="380" height="90" rx="14" fill="#f4f0e4" stroke="#49645b" stroke-width="2"/>
+<text x="1350" y="590" fill="#1e332b" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif" font-size="27"><tspan x="1350" dy="0">限制特定獻祭職務</tspan></text>
+<rect x="1570" y="545" width="400" height="90" rx="14" fill="#f4f0e4" stroke="#49645b" stroke-width="2"/>
+<text x="1770" y="590" fill="#1e332b" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft JhengHei, Noto Sans CJK TC, sans-serif" font-size="27"><tspan x="1770" dy="0">仍保留規定的聖物供應</tspan></text>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "source_method": "manual transcription of the complete visible current-conversation study reply; not a programmatic export or independent byte-match",
+  "responses": 1,
+  "verses": 24,
+  "source_bytes": 29187,
+  "source_characters": 13290,
+  "source_sha256": "1494c44280a169cfdccddf91ed24c741111387565eb204d09aad91235726cef5",
+  "first_line": "《利未記》第21章把焦點從「全體以色列人的聖潔生活」，轉到「在聖所事奉之祭司的責任」。本章最需要掌握的一點是：**禮儀上的不潔淨、身體上的缺陷、道德上的犯罪，是三種不同的情況，不能混為一談。**",
+  "last_line": "- **新約對讀：**約9:1–3；林前10:16–21；來7:13–28；來9:11–14；彼前2:5、9。",
+  "section_headings": 9,
+  "tables": 15,
+  "table_rows": 77,
+  "mermaid_blocks": 1,
+  "svg_diagrams": 1,
+  "mermaid_nodes": 9,
+  "mermaid_edges": 8,
+  "mermaid_sha256": "a1b58ef32fd8ea578fdc9c4b2a157d17c3fd158bd2fbd715949c33d0dbc09ee4",
+  "svg_sha256": "797b5129e5876e48a3becf7351a8cb21d1fd7c1970e253415b15be18970b4f7a",
+  "original_images": 1,
+  "bundled_original_images": 1,
+  "images_with_preserved_urls": 1,
+  "citation_widgets": 16,
+  "citation_links": 23,
+  "citation_ref_mappings": 9,
+  "ordinary_links": 6,
+  "discussion_questions": 8,
+  "rendered_raw_citation_tokens": 0,
+  "retained_previous_chapters": [
+    19,
+    20
+  ],
+  "browser_preview": "desktop_1280_and_mobile_390_verified",
+  "limitations": [
+    "No independent source-export byte comparison.",
+    "Print control checked; print dialog not invoked."
+  ],
+  "browser_evidence": "chapter21-verification.json"
+}
