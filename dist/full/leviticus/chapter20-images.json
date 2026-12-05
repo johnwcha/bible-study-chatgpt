@@ -1,0 +1,708 @@
+[
+  {
+    "id": "image-20-1",
+    "response": 1,
+    "widget": "AsyncImageGroup",
+    "query": "ancient Israelite tabernacle wilderness encampment biblical illustration",
+    "query_index": 0,
+    "original_props": {
+      "query": [
+        "ancient Israelite tabernacle wilderness encampment biblical illustration",
+        "ancient Hebrew Torah scroll Leviticus parchment",
+        "ancient Canaanite archaeological ruins bronze age Israel"
+      ],
+      "aspectRatio": "5:3",
+      "layout": "bento"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-2",
+    "response": 1,
+    "widget": "AsyncImageGroup",
+    "query": "ancient Hebrew Torah scroll Leviticus parchment",
+    "query_index": 1,
+    "original_props": {
+      "query": [
+        "ancient Israelite tabernacle wilderness encampment biblical illustration",
+        "ancient Hebrew Torah scroll Leviticus parchment",
+        "ancient Canaanite archaeological ruins bronze age Israel"
+      ],
+      "aspectRatio": "5:3",
+      "layout": "bento"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-3",
+    "response": 1,
+    "widget": "AsyncImageGroup",
+    "query": "ancient Canaanite archaeological ruins bronze age Israel",
+    "query_index": 2,
+    "original_props": {
+      "query": [
+        "ancient Israelite tabernacle wilderness encampment biblical illustration",
+        "ancient Hebrew Torah scroll Leviticus parchment",
+        "ancient Canaanite archaeological ruins bronze age Israel"
+      ],
+      "aspectRatio": "5:3",
+      "layout": "bento"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-4",
+    "response": 1,
+    "widget": "AsyncImage",
+    "query": "Jewish synagogue rabbi reading open Torah scroll yad pointer",
+    "query_index": 0,
+    "original_props": {
+      "query": "Jewish synagogue rabbi reading open Torah scroll yad pointer",
+      "aspectRatio": "4:5",
+      "maxWidth": "124px"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-5",
+    "response": 1,
+    "widget": "AsyncImageGroup",
+    "query": "ancient biblical Moloch idol historical nineteenth century illustration",
+    "query_index": 0,
+    "original_props": {
+      "query": [
+        "ancient biblical Moloch idol historical nineteenth century illustration",
+        "Carthage Tophet archaeological site votive stone stelae",
+        "Jerusalem Hinnom Valley historical landscape"
+      ],
+      "aspectRatio": "5:4",
+      "layout": "carousel"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-6",
+    "response": 1,
+    "widget": "AsyncImageGroup",
+    "query": "Carthage Tophet archaeological site votive stone stelae",
+    "query_index": 1,
+    "original_props": {
+      "query": [
+        "ancient biblical Moloch idol historical nineteenth century illustration",
+        "Carthage Tophet archaeological site votive stone stelae",
+        "Jerusalem Hinnom Valley historical landscape"
+      ],
+      "aspectRatio": "5:4",
+      "layout": "carousel"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-7",
+    "response": 1,
+    "widget": "AsyncImageGroup",
+    "query": "Jerusalem Hinnom Valley historical landscape",
+    "query_index": 2,
+    "original_props": {
+      "query": [
+        "ancient biblical Moloch idol historical nineteenth century illustration",
+        "Carthage Tophet archaeological site votive stone stelae",
+        "Jerusalem Hinnom Valley historical landscape"
+      ],
+      "aspectRatio": "5:4",
+      "layout": "carousel"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-8",
+    "response": 2,
+    "widget": "AsyncImageGroup",
+    "query": "Saul and the Witch of Endor biblical painting William Blake",
+    "query_index": 0,
+    "original_props": {
+      "query": [
+        "Saul and the Witch of Endor biblical painting William Blake",
+        "Saul and the witch of Endor painting Washington Allston"
+      ],
+      "aspectRatio": "5:4"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-9",
+    "response": 2,
+    "widget": "AsyncImageGroup",
+    "query": "Saul and the witch of Endor painting Washington Allston",
+    "query_index": 1,
+    "original_props": {
+      "query": [
+        "Saul and the Witch of Endor biblical painting William Blake",
+        "Saul and the witch of Endor painting Washington Allston"
+      ],
+      "aspectRatio": "5:4"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-10",
+    "response": 2,
+    "widget": "AsyncImage",
+    "query": "ancient Israelite biblical family grandparents parents children sitting courtyard traditional illustration",
+    "query_index": 0,
+    "original_props": {
+      "query": "ancient Israelite biblical family grandparents parents children sitting courtyard traditional illustration",
+      "aspectRatio": "16:9"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-11",
+    "response": 2,
+    "widget": "AsyncImage",
+    "query": "Christ and the woman taken in adultery Rembrandt biblical painting",
+    "query_index": 0,
+    "original_props": {
+      "query": "Christ and the woman taken in adultery Rembrandt biblical painting",
+      "aspectRatio": "4:5",
+      "maxWidth": "140px"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-12",
+    "response": 2,
+    "widget": "AsyncImage",
+    "query": "Louvre Code of Hammurabi basalt stele cuneiform inscription",
+    "query_index": 0,
+    "original_props": {
+      "query": "Louvre Code of Hammurabi basalt stele cuneiform inscription",
+      "aspectRatio": "3:4",
+      "maxWidth": "120px"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-13",
+    "response": 2,
+    "widget": "AsyncImage",
+    "query": "Judah and Tamar biblical painting Genesis 38",
+    "query_index": 0,
+    "original_props": {
+      "query": "Judah and Tamar biblical painting Genesis 38",
+      "aspectRatio": "4:5",
+      "maxWidth": "130px"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-14",
+    "response": 3,
+    "widget": "AsyncImage",
+    "query": "Jewish ritual bath mikveh Jerusalem ancient stone pool archaeological site",
+    "query_index": 0,
+    "original_props": {
+      "query": "Jewish ritual bath mikveh Jerusalem ancient stone pool archaeological site",
+      "aspectRatio": "16:9"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-15",
+    "response": 3,
+    "widget": "AsyncImage",
+    "query": "ancient Israel family olive trees agricultural inheritance biblical illustration",
+    "query_index": 0,
+    "original_props": {
+      "query": "ancient Israel family olive trees agricultural inheritance biblical illustration",
+      "aspectRatio": "16:9"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-16",
+    "response": 3,
+    "widget": "AsyncImage",
+    "query": "Rahab biblical illustration Jericho scarlet cord window",
+    "query_index": 0,
+    "original_props": {
+      "query": "Rahab biblical illustration Jericho scarlet cord window",
+      "aspectRatio": "3:4"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-17",
+    "response": 3,
+    "widget": "AsyncImage",
+    "query": "Ruth gleaning wheat field biblical art",
+    "query_index": 0,
+    "original_props": {
+      "query": "Ruth gleaning wheat field biblical art",
+      "aspectRatio": "3:4"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-18",
+    "response": 3,
+    "widget": "AsyncImage",
+    "query": "Naaman prophet Elisha biblical painting Jordan river",
+    "query_index": 0,
+    "original_props": {
+      "query": "Naaman prophet Elisha biblical painting Jordan river",
+      "aspectRatio": "3:4"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-19",
+    "response": 3,
+    "widget": "AsyncImageGroup",
+    "query": "Israel Galilee green hills agricultural fields spring",
+    "query_index": 0,
+    "original_props": {
+      "query": [
+        "Israel Galilee green hills agricultural fields spring",
+        "goat herd grazing ancient Israel pastoral landscape",
+        "date palm clusters date honey syrup Israel",
+        "Tel Rehov ancient beehives archaeological excavation Israel"
+      ],
+      "aspectRatio": "5:4",
+      "layout": "bento-four"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-20",
+    "response": 3,
+    "widget": "AsyncImageGroup",
+    "query": "goat herd grazing ancient Israel pastoral landscape",
+    "query_index": 1,
+    "original_props": {
+      "query": [
+        "Israel Galilee green hills agricultural fields spring",
+        "goat herd grazing ancient Israel pastoral landscape",
+        "date palm clusters date honey syrup Israel",
+        "Tel Rehov ancient beehives archaeological excavation Israel"
+      ],
+      "aspectRatio": "5:4",
+      "layout": "bento-four"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-21",
+    "response": 3,
+    "widget": "AsyncImageGroup",
+    "query": "date palm clusters date honey syrup Israel",
+    "query_index": 2,
+    "original_props": {
+      "query": [
+        "Israel Galilee green hills agricultural fields spring",
+        "goat herd grazing ancient Israel pastoral landscape",
+        "date palm clusters date honey syrup Israel",
+        "Tel Rehov ancient beehives archaeological excavation Israel"
+      ],
+      "aspectRatio": "5:4",
+      "layout": "bento-four"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-22",
+    "response": 3,
+    "widget": "AsyncImageGroup",
+    "query": "Tel Rehov ancient beehives archaeological excavation Israel",
+    "query_index": 3,
+    "original_props": {
+      "query": [
+        "Israel Galilee green hills agricultural fields spring",
+        "goat herd grazing ancient Israel pastoral landscape",
+        "date palm clusters date honey syrup Israel",
+        "Tel Rehov ancient beehives archaeological excavation Israel"
+      ],
+      "aspectRatio": "5:4",
+      "layout": "bento-four"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-23",
+    "response": 3,
+    "widget": "AsyncImage",
+    "query": "sheep green pasture side view",
+    "query_index": 0,
+    "original_props": {
+      "query": "sheep green pasture side view",
+      "aspectRatio": "5:3"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-24",
+    "response": 3,
+    "widget": "AsyncImage",
+    "query": "domestic pig standing farm",
+    "query_index": 0,
+    "original_props": {
+      "query": "domestic pig standing farm",
+      "aspectRatio": "5:3"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-25",
+    "response": 3,
+    "widget": "AsyncImage",
+    "query": "carp fish scales fins freshwater fish",
+    "query_index": 0,
+    "original_props": {
+      "query": "carp fish scales fins freshwater fish",
+      "aspectRatio": "5:3"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-26",
+    "response": 3,
+    "widget": "AsyncImage",
+    "query": "eel freshwater aquatic animal",
+    "query_index": 0,
+    "original_props": {
+      "query": "eel freshwater aquatic animal",
+      "aspectRatio": "5:3"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-27",
+    "response": 4,
+    "widget": "AsyncImage",
+    "query": "Jewish Mishnah Talmud Hebrew printed folio books",
+    "query_index": 0,
+    "original_props": {
+      "query": "Jewish Mishnah Talmud Hebrew printed folio books",
+      "aspectRatio": "3:4",
+      "maxWidth": "122px"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-28",
+    "response": 6,
+    "widget": "AsyncImage",
+    "query": "Biblia Hebraica Stuttgartensia Hebrew Bible scholarly edition cover",
+    "query_index": 0,
+    "original_props": {
+      "query": "Biblia Hebraica Stuttgartensia Hebrew Bible scholarly edition cover",
+      "aspectRatio": "3:4",
+      "maxWidth": "73px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-29",
+    "response": 6,
+    "widget": "AsyncImage",
+    "query": "Sifra Torat Kohanim Hebrew Jewish midrash book cover",
+    "query_index": 0,
+    "original_props": {
+      "query": "Sifra Torat Kohanim Hebrew Jewish midrash book cover",
+      "aspectRatio": "3:4",
+      "maxWidth": "73px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-30",
+    "response": 6,
+    "widget": "AsyncImage",
+    "query": "Rashi Torah commentary Hebrew Chumash vintage book cover",
+    "query_index": 0,
+    "original_props": {
+      "query": "Rashi Torah commentary Hebrew Chumash vintage book cover",
+      "aspectRatio": "3:4",
+      "maxWidth": "73px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-31",
+    "response": 6,
+    "widget": "AsyncImage",
+    "query": "Targum Onkelos Aramaic Torah book cover Hebrew",
+    "query_index": 0,
+    "original_props": {
+      "query": "Targum Onkelos Aramaic Torah book cover Hebrew",
+      "aspectRatio": "3:4",
+      "maxWidth": "73px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-32",
+    "response": 6,
+    "widget": "AsyncImage",
+    "query": "Mishnah Sanhedrin Koren Hebrew English Jewish law book cover",
+    "query_index": 0,
+    "original_props": {
+      "query": "Mishnah Sanhedrin Koren Hebrew English Jewish law book cover",
+      "aspectRatio": "3:4",
+      "maxWidth": "73px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-33",
+    "response": 6,
+    "widget": "AsyncImage",
+    "query": "Jacob Milgrom Leviticus 17-22 Anchor Bible commentary book cover",
+    "query_index": 0,
+    "original_props": {
+      "query": "Jacob Milgrom Leviticus 17-22 Anchor Bible commentary book cover",
+      "aspectRatio": "3:4",
+      "maxWidth": "80px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-34",
+    "response": 6,
+    "widget": "AsyncImage",
+    "query": "Baruch A Levine Leviticus JPS Torah Commentary book cover",
+    "query_index": 0,
+    "original_props": {
+      "query": "Baruch A Levine Leviticus JPS Torah Commentary book cover",
+      "aspectRatio": "3:4",
+      "maxWidth": "80px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-35",
+    "response": 6,
+    "widget": "AsyncImage",
+    "query": "Etz Hayim Torah and Commentary book cover",
+    "query_index": 0,
+    "original_props": {
+      "query": "Etz Hayim Torah and Commentary book cover",
+      "aspectRatio": "3:4",
+      "maxWidth": "80px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-36",
+    "response": 6,
+    "widget": "AsyncImage",
+    "query": "David H Stern Complete Jewish Bible Jewish New Testament Commentary book covers",
+    "query_index": 0,
+    "original_props": {
+      "query": "David H Stern Complete Jewish Bible Jewish New Testament Commentary book covers",
+      "aspectRatio": "3:4",
+      "maxWidth": "105px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-37",
+    "response": 7,
+    "widget": "AsyncImage",
+    "query": "sheep standing in green field side view",
+    "query_index": 0,
+    "original_props": {
+      "query": "sheep standing in green field side view",
+      "aspectRatio": "5:3"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-38",
+    "response": 7,
+    "widget": "AsyncImage",
+    "query": "domestic pig standing on farm side view",
+    "query_index": 0,
+    "original_props": {
+      "query": "domestic pig standing on farm side view",
+      "aspectRatio": "5:3"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-39",
+    "response": 7,
+    "widget": "AsyncImage",
+    "query": "common carp fish visible scales and fins",
+    "query_index": 0,
+    "original_props": {
+      "query": "common carp fish visible scales and fins",
+      "aspectRatio": "5:3"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-40",
+    "response": 7,
+    "widget": "AsyncImage",
+    "query": "freshwater eel underwater",
+    "query_index": 0,
+    "original_props": {
+      "query": "freshwater eel underwater",
+      "aspectRatio": "5:3"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-41",
+    "response": 7,
+    "widget": "AsyncImage",
+    "query": "biblical King Saul consulting medium of Endor painting",
+    "query_index": 0,
+    "original_props": {
+      "query": "biblical King Saul consulting medium of Endor painting",
+      "aspectRatio": "5:4"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-42",
+    "response": 7,
+    "widget": "AsyncImage",
+    "query": "Witch of Endor biblical historical painting solitary woman ancient setting",
+    "query_index": 0,
+    "original_props": {
+      "query": "Witch of Endor biblical historical painting solitary woman ancient setting",
+      "aspectRatio": "5:4"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-43",
+    "response": 7,
+    "widget": "AsyncImageGroup",
+    "query": "Paul and Silas slave girl spirit of divination Acts 16 biblical illustration",
+    "query_index": 0,
+    "original_props": {
+      "query": [
+        "Paul and Silas slave girl spirit of divination Acts 16 biblical illustration",
+        "Acts 19 Ephesus burning magic books biblical engraving"
+      ],
+      "aspectRatio": "5:4"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-44",
+    "response": 7,
+    "widget": "AsyncImageGroup",
+    "query": "Acts 19 Ephesus burning magic books biblical engraving",
+    "query_index": 1,
+    "original_props": {
+      "query": [
+        "Paul and Silas slave girl spirit of divination Acts 16 biblical illustration",
+        "Acts 19 Ephesus burning magic books biblical engraving"
+      ],
+      "aspectRatio": "5:4"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-45",
+    "response": 8,
+    "widget": "AsyncImage",
+    "query": "Jacob Milgrom Leviticus 17-22 Anchor Bible commentary cover",
+    "query_index": 0,
+    "original_props": {
+      "query": "Jacob Milgrom Leviticus 17-22 Anchor Bible commentary cover",
+      "aspectRatio": "3:4",
+      "maxWidth": "82px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-46",
+    "response": 8,
+    "widget": "AsyncImage",
+    "query": "Baruch A Levine Leviticus JPS Torah Commentary book cover",
+    "query_index": 0,
+    "original_props": {
+      "query": "Baruch A Levine Leviticus JPS Torah Commentary book cover",
+      "aspectRatio": "3:4",
+      "maxWidth": "82px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  },
+  {
+    "id": "image-20-47",
+    "response": 8,
+    "widget": "AsyncImage",
+    "query": "David H Stern Jewish New Testament Commentary book cover",
+    "query_index": 0,
+    "original_props": {
+      "query": "David H Stern Jewish New Testament Commentary book cover",
+      "aspectRatio": "3:4",
+      "maxWidth": "82px",
+      "fit": "contain"
+    },
+    "status": "original_asset_unavailable",
+    "asset": null
+  }
+]

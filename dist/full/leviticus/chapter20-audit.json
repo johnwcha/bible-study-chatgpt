@@ -1,0 +1,215 @@
+{
+  "status": "text_and_diagrams_archived_original_images_pending",
+  "capture_method": "Manual transcription from complete current conversation source visible to the assistant; not a programmatic conversation export. No byte-for-byte comparison with an independently exported original was possible.",
+  "order": [
+    "chapter20-response01.md",
+    "chapter20-response02.md",
+    "chapter20-response03.md",
+    "chapter20-response04.md",
+    "chapter20-response05.md",
+    "chapter20-response06.md",
+    "chapter20-response07.md",
+    "chapter20-response08.md"
+  ],
+  "responses": [
+    {
+      "file": "chapter20-response01.md",
+      "characters": 9894,
+      "bytes": 16335,
+      "sha256": "9ec30d7a9d7d0a50e544e26c602789ea4e8ecb505d3f8a77958a86c6d304f91e",
+      "first_line": "# 《利未記》第20章逐節研讀",
+      "last_line": "這也解釋了為甚麼利未記20章將偶像崇拜和性倫理放在同一章中：兩者都涉及對神所設立的關係及界線失去忠誠。",
+      "headings": 31,
+      "tables": 9,
+      "rendered_tables": 9,
+      "svg_sources": 1
+    },
+    {
+      "file": "chapter20-response02.md",
+      "characters": 11099,
+      "bytes": 20436,
+      "sha256": "87b38334182c4774211e8e84d9a6c36efad2f4b75f54950cdccfb40d1477bdd4",
+      "first_line": "---",
+      "last_line": "這兩節與第13節、第14節共同說明，妥拉對性行為的規範涉及婚姻、親屬關係及人與其他生物之間的界線，而非只處理生育問題。",
+      "headings": 48,
+      "tables": 12,
+      "rendered_tables": 12,
+      "svg_sources": 1
+    },
+    {
+      "file": "chapter20-response03.md",
+      "characters": 21068,
+      "bytes": 33368,
+      "sha256": "4c177edd0faf6a8e8db502164f60acccd9b5b5b96615b5907f17cb4c7f008e3c",
+      "first_line": "---",
+      "last_line": "---",
+      "headings": 58,
+      "tables": 15,
+      "rendered_tables": 15,
+      "svg_sources": 5
+    },
+    {
+      "file": "chapter20-response04.md",
+      "characters": 6612,
+      "bytes": 10253,
+      "sha256": "cac2e6386bb623612352a135dfb6b108eecce4178cc9996757c3a95d853b32d1",
+      "first_line": "# 三、全章刑罰的分類及猶太司法背景",
+      "last_line": "---",
+      "headings": 9,
+      "tables": 6,
+      "rendered_tables": 6,
+      "svg_sources": 0
+    },
+    {
+      "file": "chapter20-response05.md",
+      "characters": 4893,
+      "bytes": 7606,
+      "sha256": "86ac9d087380b0eab60ce02ac5e4a1e4844ff15e8bff380cf95cd598d9ada174",
+      "first_line": "# 六、Messianic Jewish 學者及教師的研讀觀點",
+      "last_line": "---",
+      "headings": 12,
+      "tables": 3,
+      "rendered_tables": 3,
+      "svg_sources": 0
+    },
+    {
+      "file": "chapter20-response06.md",
+      "characters": 9297,
+      "bytes": 12959,
+      "sha256": "5cf9677ebcc171f3fa65b812f106e9414b675ab3f3b01906c85a68ce462c032f",
+      "first_line": "# 九、小組查經討論問題",
+      "last_line": "接下來的《利未記》第21章，將從全體以色列百姓的聖潔，進一步轉向祭司及大祭司特殊的聖潔要求，說明親近神、事奉神的人為甚麼需要承擔更嚴格的責任。",
+      "headings": 9,
+      "tables": 2,
+      "rendered_tables": 2,
+      "svg_sources": 1
+    },
+    {
+      "file": "chapter20-response07.md",
+      "characters": 9758,
+      "bytes": 14803,
+      "sha256": "c216ba0eaada4de1478344b760185a7a94283c2cad3191c8f57c8495656ac32e",
+      "first_line": "## 利未記 20:25（續）",
+      "last_line": "---",
+      "headings": 17,
+      "tables": 8,
+      "rendered_tables": 8,
+      "svg_sources": 1
+    },
+    {
+      "file": "chapter20-response08.md",
+      "characters": 7878,
+      "bytes": 11676,
+      "sha256": "e820f4381e0e8f01801204dc30c3ad952022551e805d5092d581f878de65a127",
+      "first_line": "# 三、利未記第20章刑罰總整理",
+      "last_line": "至此，《利未記》第20章全部27節研讀完成。接下來第21章將從全體百姓的聖潔，轉向普通祭司及大祭司特殊的聖潔要求。",
+      "headings": 14,
+      "tables": 3,
+      "rendered_tables": 3,
+      "svg_sources": 1
+    }
+  ],
+  "verse_headings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "total_tables": 58,
+  "svg_diagrams": [
+    {
+      "response": 1,
+      "file": "diagram-20-1.svg",
+      "sha256": "7b358cea2d29db9aff7ceff8acae987804d120c235fb3dda5dfdaf671a6544b4",
+      "source_preserved": true
+    },
+    {
+      "response": 2,
+      "file": "diagram-20-2.svg",
+      "sha256": "63507c343c844b407efbc0724a346808d2cba9546fcd317ec23b42b9a3a8877f",
+      "source_preserved": true
+    },
+    {
+      "response": 3,
+      "file": "diagram-20-3.svg",
+      "sha256": "6cdf0c5d63af87dd474c427d3b6c98948adb8a872d3570d977357a31ed0689ef",
+      "source_preserved": true
+    },
+    {
+      "response": 3,
+      "file": "diagram-20-4.svg",
+      "sha256": "359d175c9cbeb08a6de54982f1c2f2c91a5d5eba09acb4a226d9725d8c16c85f",
+      "source_preserved": true
+    },
+    {
+      "response": 3,
+      "file": "diagram-20-5.svg",
+      "sha256": "87fb89ced7ce4fff52a1100cb340a81cd058f6ef197155aa734bcb84e562643a",
+      "source_preserved": true
+    },
+    {
+      "response": 3,
+      "file": "diagram-20-6.svg",
+      "sha256": "ab0b1deb4fb071341da6372ce0e4fb5184a1b0e39b79d9ea39ede77e6c28bb7f",
+      "source_preserved": true
+    },
+    {
+      "response": 3,
+      "file": "diagram-20-7.svg",
+      "sha256": "177bd395317bbc6a738c3d09706f91ac299bb133402f7ca7ca76d98855681c46",
+      "source_preserved": true
+    },
+    {
+      "response": 6,
+      "file": "diagram-20-8.svg",
+      "sha256": "a3a0264b168f11f502339c651016e5cc96bf42d12bdf38225d6550ed0ece87ae",
+      "source_preserved": true
+    },
+    {
+      "response": 7,
+      "file": "diagram-20-9.svg",
+      "sha256": "57cf10cacb79ac5afe91281aaa395a0c31b43a4358d3af571329718a4efa9b9b",
+      "source_preserved": true
+    },
+    {
+      "response": 8,
+      "file": "diagram-20-10.svg",
+      "sha256": "b969ae617553a8e04e846c961ca6e510b2c7807b181f7b328f02b2d103880efa",
+      "source_preserved": true
+    }
+  ],
+  "image_query_slots": 47,
+  "original_image_files": 0,
+  "discussion_questions": 28,
+  "citation_mapping": 11,
+  "combined_sha256": "6d0658c9bba22b7aab4e1fef4c7cbfe5a1d7fdebc4f234d216c79c5058b8993d",
+  "limitations": [
+    "Original photographic/image-widget bytes unavailable; every query retained with an in-place placeholder. Image widget results may have contained more than one image per query; exact resolved image count is unverified.",
+    "Original SVG geometry and labels retained from source; custom cards and flows adapted to HTML/CSS.",
+    "Text capture was manual; hashes identify captured files, not a verified byte-for-byte source export.",
+    "Desktop browser preview unavailable because the native window could not be activated."
+  ]
+}

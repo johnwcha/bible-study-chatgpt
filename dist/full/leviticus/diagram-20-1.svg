@@ -1,0 +1,38 @@
+<svg viewBox="0 0 340 230" width="100%" xmlns="http://www.w3.org/2000/svg" style="color:#202020;background:transparent;max-width:100%;height:auto">
+    <rect x="10" y="10" width="320" height="208" rx="14" fill="#9e9073" fill-opacity=".09" stroke="#9e9073" stroke-dasharray="5 4"></rect>
+    <text x="170" y="30" text-anchor="middle" font-size="12" fill="currentColor">以色列立約群體</text>
+    
+      <path d="M32 59 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+      <path d="M32 185 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+    
+      <path d="M67 59 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+      <path d="M67 185 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+    
+      <path d="M102 59 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+      <path d="M102 185 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+    
+      <path d="M137 59 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+      <path d="M137 185 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+    
+      <path d="M172 59 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+      <path d="M172 185 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+    
+      <path d="M207 59 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+      <path d="M207 185 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+    
+      <path d="M242 59 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+      <path d="M242 185 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+    
+      <path d="M277 59 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+      <path d="M277 185 l13 -16 l13 16 Z" fill="#C2A375" stroke="#8B6B45" stroke-width="1"></path>
+    
+    <rect x="106" y="81" width="128" height="78" rx="4" fill="#C1A15A" fill-opacity=".15" stroke="#A48646"></rect>
+    <path d="M122 111 L153 87 L214 87 L214 141 L122 141 Z" fill="#C5A477" stroke="#8B6B45"></path>
+    <path d="M122 111 L153 87 L179 111 Z" fill="#E0C69F" stroke="#8B6B45"></path>
+    <text x="170" y="128" text-anchor="middle" font-size="12" fill="#372C1D">神的聖所</text>
+    <circle cx="56" cy="122" r="20" fill="#B45353" fill-opacity=".2" stroke="#B45353"></circle>
+    <text x="56" y="126" text-anchor="middle" font-size="11" fill="currentColor">犯罪</text>
+    <path d="M77 122 H104" stroke="#B45353" stroke-width="2" stroke-dasharray="4 3"></path>
+    <path d="M96 117 L104 122 L96 127" stroke="#B45353" fill="none" stroke-width="2"></path>
+    <text x="170" y="206" text-anchor="middle" font-size="11" fill="currentColor">個人的罪影響整個群體與神同在的關係</text>
+  </svg>

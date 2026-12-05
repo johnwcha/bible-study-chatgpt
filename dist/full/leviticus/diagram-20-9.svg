@@ -1,0 +1,36 @@
+<svg viewBox="0 0 340 255" width="100%" xmlns="http://www.w3.org/2000/svg" style="color:#202020;background:transparent;max-width:100%;height:auto">
+    <rect x="8" y="8" width="324" height="204" rx="18" fill="#94A3B8" fill-opacity=".08" stroke="#94A3B8" stroke-dasharray="5 4"></rect>
+    <text x="170" y="30" text-anchor="middle" font-size="13" fill="currentColor">眾民</text>
+    
+      <circle cx="35" cy="59" r="6" fill="#94A3B8"></circle>
+      <path d="M26 80 Q26 67 35 67 Q44 67 44 80 Z" fill="#94A3B8"></path>
+    
+      <circle cx="65" cy="91" r="6" fill="#94A3B8"></circle>
+      <path d="M56 112 Q56 99 65 99 Q74 99 74 112 Z" fill="#94A3B8"></path>
+    
+      <circle cx="30" cy="142" r="6" fill="#94A3B8"></circle>
+      <path d="M21 163 Q21 150 30 150 Q39 150 39 163 Z" fill="#94A3B8"></path>
+    
+      <circle cx="65" cy="178" r="6" fill="#94A3B8"></circle>
+      <path d="M56 199 Q56 186 65 186 Q74 186 74 199 Z" fill="#94A3B8"></path>
+    
+      <circle cx="290" cy="59" r="6" fill="#94A3B8"></circle>
+      <path d="M281 80 Q281 67 290 67 Q299 67 299 80 Z" fill="#94A3B8"></path>
+    
+      <circle cx="275" cy="112" r="6" fill="#94A3B8"></circle>
+      <path d="M266 133 Q266 120 275 120 Q284 120 284 133 Z" fill="#94A3B8"></path>
+    
+      <circle cx="302" cy="153" r="6" fill="#94A3B8"></circle>
+      <path d="M293 174 Q293 161 302 161 Q311 161 311 174 Z" fill="#94A3B8"></path>
+    
+      <circle cx="262" cy="181" r="6" fill="#94A3B8"></circle>
+      <path d="M253 202 Q253 189 262 189 Q271 189 271 202 Z" fill="#94A3B8"></path>
+    
+    <ellipse cx="170" cy="128" rx="84" ry="70" fill="#609470" fill-opacity=".12" stroke="#609470" stroke-width="2"></ellipse>
+    <circle cx="170" cy="86" r="26" fill="#C4A153" fill-opacity=".22" stroke="#C4A153" stroke-width="1.5"></circle>
+    <text x="170" y="91" text-anchor="middle" font-size="16" font-weight="bold" fill="currentColor">神</text>
+    <path d="M170 139 V114 M164 122 L170 114 L176 122" fill="none" stroke="#B7974C" stroke-width="2"></path>
+    <text x="170" y="159" text-anchor="middle" font-size="15" font-weight="bold" fill="currentColor">以色列</text>
+    <text x="170" y="177" text-anchor="middle" font-size="11" fill="currentColor">分別歸神</text>
+    <text x="170" y="239" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Separation unto God</text>
+  </svg>

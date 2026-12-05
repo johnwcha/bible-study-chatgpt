@@ -1,0 +1,23 @@
+.archive-response{overflow-wrap:anywhere}
+.archive-response .archive-box,.archive-response .archive-card{display:flex;flex-direction:column;gap:.45rem;min-width:0;margin:.65rem 0;padding:.8rem;border-radius:12px}
+.archive-response .archive-card,.archive-response .archive-bordered{border:1px solid var(--line,#cbd2d9)}
+.archive-response .archive-row{display:flex;align-items:flex-start;gap:.65rem;flex-wrap:wrap;min-width:0}
+.archive-response .archive-row>.archive-box{flex:1;min-width:150px}
+.archive-response .archive-grid{display:grid;grid-template-columns:repeat(var(--columns,2),minmax(0,1fr));gap:.75rem;margin:.75rem 0}
+.archive-response .archive-grid-item{min-width:0}
+.archive-response .archive-title{font-weight:700;font-size:1.15em;line-height:1.5}
+.archive-response .archive-caption{font-size:.87em;opacity:.8}
+.archive-response .archive-badge{display:inline-block;border:1px solid currentColor;border-radius:20px;padding:.1rem .5rem;font-size:.8em;margin:.25rem}
+.archive-response .archive-icon{font-size:1.35em;line-height:1.2}
+.archive-response p{margin:.55rem 0}
+.archive-response figure.diagram{text-align:center;margin:1rem 0}
+.archive-response figure.diagram img{display:block;width:100%;max-width:520px;height:auto;margin:auto;background:#fff;border-radius:8px}
+.archive-response .image-placeholder{display:flex;min-height:110px;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;padding:1rem;margin:.6rem 0;border:1px dashed #8994a1;border-radius:10px;background:transparent}
+.archive-response .image-placeholder figcaption{font-size:.75em;overflow-wrap:anywhere;text-align:center;opacity:.8}
+.archive-note{border:1px solid #a5a9ae;padding:1rem;border-radius:10px;margin:0 0 1.5rem;font-size:.85em;line-height:1.7}
+.archive-quiz details{padding:.75rem;border:1px solid var(--line,#b8c0ca);border-radius:8px;margin:.5rem 0}
+.archive-quiz summary{cursor:pointer;font-weight:600}
+.archive-quiz button{font:inherit;padding:.5rem .8rem;cursor:pointer;border:1px solid #8c96a3;border-radius:8px;background:transparent;color:inherit}
+.archive-citations{font-size:.8em;white-space:normal}
+@media(max-width:520px){.archive-response .archive-grid{grid-template-columns:1fr}.archive-response .archive-row{flex-direction:column}.archive-response .archive-row>.archive-box{min-width:0;width:100%}}
+@media print{.archive-quiz button{display:none}.archive-response .archive-box,.archive-response .archive-card{break-inside:avoid}.archive-response .table-wrap{overflow:visible}}

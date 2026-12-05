@@ -1,0 +1,22 @@
+<svg viewBox="0 0 340 244" width="100%" xmlns="http://www.w3.org/2000/svg" style="color:#202020;background:transparent;max-width:100%;height:auto">
+    
+      <rect x="15" y="12" width="95" height="36" rx="7" fill="#C39580" fill-opacity=".18" stroke="#BF917B"></rect>
+      <text x="62.5" y="34" font-size="13" text-anchor="middle" fill="currentColor">母親 A</text>
+    
+      <rect x="230" y="12" width="95" height="36" rx="7" fill="#C39580" fill-opacity=".18" stroke="#BF917B"></rect>
+      <text x="277.5" y="34" font-size="13" text-anchor="middle" fill="currentColor">母親 B</text>
+    
+    <rect x="122" y="12" width="95" height="36" rx="7" fill="#668AB5" fill-opacity=".18" stroke="#668AB5"></rect>
+    <text x="169.5" y="34" font-size="13" text-anchor="middle" fill="currentColor">共同父親</text>
+    <path d="M110 30 H122 M217 30 H230 M116 30 V70 H72 V94 M223 30 V70 H268 V94" stroke="currentColor" stroke-width="1.5" opacity=".6" fill="none"></path>
+    <rect x="24" y="94" width="96" height="43" rx="7" fill="#668AB5" fill-opacity=".14" stroke="#668AB5"></rect>
+    <rect x="220" y="94" width="96" height="43" rx="7" fill="#C39580" fill-opacity=".15" stroke="#BF917B"></rect>
+    <text x="72" y="121" font-size="14" text-anchor="middle" fill="currentColor">兄弟</text>
+    <text x="268" y="121" font-size="14" text-anchor="middle" fill="currentColor">姊妹</text>
+    <path d="M120 116 H220" stroke="#B45353" stroke-dasharray="5 4" stroke-width="2"></path>
+    <path d="M161 107 L179 125 M179 107 L161 125" stroke="#B45353" stroke-width="3"></path>
+    <text x="170" y="163" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">異母同父也屬禁止範圍</text>
+    <rect x="27" y="183" width="286" height="43" rx="8" fill="#B45353" fill-opacity=".09"></rect>
+    <text x="170" y="201" font-size="12" text-anchor="middle" fill="currentColor">同父同母、異母同父、異父同母</text>
+    <text x="170" y="217" font-size="12" text-anchor="middle" fill="currentColor">均涉及本節的親屬關係禁令</text>
+  </svg>

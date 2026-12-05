@@ -1,0 +1,33 @@
+<svg viewBox="0 0 340 334" width="100%" xmlns="http://www.w3.org/2000/svg" style="color:#202020;background:transparent;max-width:100%;height:auto">
+    
+      <line x1="170" y1="157" x2="170" y2="35" stroke="#B28B4D" stroke-width="2" opacity=".65"></line>
+      <rect x="113" y="10" width="114" height="50" rx="9" fill="#B28B4D" fill-opacity=".14" stroke="#B28B4D"></rect>
+      <text x="170" y="33" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">專一敬拜</text>
+      <text x="170" y="50" text-anchor="middle" font-size="11" fill="currentColor">1–6、27節</text>
+    
+      <line x1="170" y1="157" x2="276" y2="121" stroke="#6086B5" stroke-width="2" opacity=".65"></line>
+      <rect x="219" y="96" width="114" height="50" rx="9" fill="#6086B5" fill-opacity=".14" stroke="#6086B5"></rect>
+      <text x="276" y="119" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">家庭界線</text>
+      <text x="276" y="136" text-anchor="middle" font-size="11" fill="currentColor">9–21節</text>
+    
+      <line x1="170" y1="157" x2="245" y2="260" stroke="#AD725E" stroke-width="2" opacity=".65"></line>
+      <rect x="188" y="235" width="114" height="50" rx="9" fill="#AD725E" fill-opacity=".14" stroke="#AD725E"></rect>
+      <text x="245" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">土地責任</text>
+      <text x="245" y="275" text-anchor="middle" font-size="11" fill="currentColor">22–24節</text>
+    
+      <line x1="170" y1="157" x2="95" y2="260" stroke="#8D79B3" stroke-width="2" opacity=".65"></line>
+      <rect x="38" y="235" width="114" height="50" rx="9" fill="#8D79B3" fill-opacity=".14" stroke="#8D79B3"></rect>
+      <text x="95" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">潔淨分辨</text>
+      <text x="95" y="275" text-anchor="middle" font-size="11" fill="currentColor">25節</text>
+    
+      <line x1="170" y1="157" x2="64" y2="121" stroke="#649876" stroke-width="2" opacity=".65"></line>
+      <rect x="7" y="96" width="114" height="50" rx="9" fill="#649876" fill-opacity=".14" stroke="#649876"></rect>
+      <text x="64" y="119" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">神使人成聖</text>
+      <text x="64" y="136" text-anchor="middle" font-size="11" fill="currentColor">7–8節</text>
+    
+    <circle cx="170" cy="157" r="49" fill="#BE9B4D" stroke="#AD873C" stroke-width="2"></circle>
+    <text x="170" y="147" font-size="16" font-weight="bold" fill="white" text-anchor="middle">分別歸神</text>
+    <text x="170" y="166" font-size="13" fill="white" text-anchor="middle">לִהְיוֹת לִי</text>
+    <text x="170" y="183" font-size="11" fill="white" text-anchor="middle">20:26</text>
+    <text x="170" y="320" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">成為屬神的百姓</text>
+  </svg>

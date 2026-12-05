@@ -1,0 +1,55 @@
+<svg viewBox="0 0 340 264" width="100%" xmlns="http://www.w3.org/2000/svg" style="color:#202020;background:transparent;max-width:100%;height:auto">
+    <ellipse cx="170" cy="123" rx="157" ry="110" fill="#8D9BAC" fill-opacity=".07" stroke="#8D9BAC" stroke-dasharray="5 4"></ellipse>
+    <text x="170" y="32" font-size="12" fill="currentColor" text-anchor="middle">眾民</text>
+    
+      <circle cx="31" cy="70" r="5" fill="#8D9BAC" opacity=".7"></circle>
+      <path d="M24 86 Q24 73 31 73 Q38 73 38 86 Z" fill="#8D9BAC" opacity=".7"></path>
+    
+      <circle cx="53" cy="117" r="5" fill="#8D9BAC" opacity=".7"></circle>
+      <path d="M46 133 Q46 120 53 120 Q60 120 60 133 Z" fill="#8D9BAC" opacity=".7"></path>
+    
+      <circle cx="39" cy="168" r="5" fill="#8D9BAC" opacity=".7"></circle>
+      <path d="M32 184 Q32 171 39 171 Q46 171 46 184 Z" fill="#8D9BAC" opacity=".7"></path>
+    
+      <circle cx="95" cy="204" r="5" fill="#8D9BAC" opacity=".7"></circle>
+      <path d="M88 220 Q88 207 95 207 Q102 207 102 220 Z" fill="#8D9BAC" opacity=".7"></path>
+    
+      <circle cx="292" cy="77" r="5" fill="#8D9BAC" opacity=".7"></circle>
+      <path d="M285 93 Q285 80 292 80 Q299 80 299 93 Z" fill="#8D9BAC" opacity=".7"></path>
+    
+      <circle cx="285" cy="128" r="5" fill="#8D9BAC" opacity=".7"></circle>
+      <path d="M278 144 Q278 131 285 131 Q292 131 292 144 Z" fill="#8D9BAC" opacity=".7"></path>
+    
+      <circle cx="296" cy="170" r="5" fill="#8D9BAC" opacity=".7"></circle>
+      <path d="M289 186 Q289 173 296 173 Q303 173 303 186 Z" fill="#8D9BAC" opacity=".7"></path>
+    
+      <circle cx="245" cy="208" r="5" fill="#8D9BAC" opacity=".7"></circle>
+      <path d="M238 224 Q238 211 245 211 Q252 211 252 224 Z" fill="#8D9BAC" opacity=".7"></path>
+    
+    <circle cx="170" cy="99" r="37" fill="#D4AF56" fill-opacity=".16"></circle>
+    <circle cx="170" cy="99" r="23" stroke="#B99746" stroke-width="1.6" fill="none"></circle>
+    
+      <line x1="170" y1="68" x2="170" y2="60" transform="rotate(0 170 99)" stroke="#B99746" stroke-width="2"></line>
+    
+      <line x1="170" y1="68" x2="170" y2="60" transform="rotate(45 170 99)" stroke="#B99746" stroke-width="2"></line>
+    
+      <line x1="170" y1="68" x2="170" y2="60" transform="rotate(90 170 99)" stroke="#B99746" stroke-width="2"></line>
+    
+      <line x1="170" y1="68" x2="170" y2="60" transform="rotate(135 170 99)" stroke="#B99746" stroke-width="2"></line>
+    
+      <line x1="170" y1="68" x2="170" y2="60" transform="rotate(180 170 99)" stroke="#B99746" stroke-width="2"></line>
+    
+      <line x1="170" y1="68" x2="170" y2="60" transform="rotate(225 170 99)" stroke="#B99746" stroke-width="2"></line>
+    
+      <line x1="170" y1="68" x2="170" y2="60" transform="rotate(270 170 99)" stroke="#B99746" stroke-width="2"></line>
+    
+      <line x1="170" y1="68" x2="170" y2="60" transform="rotate(315 170 99)" stroke="#B99746" stroke-width="2"></line>
+    
+    <text x="170" y="104" font-size="16" font-weight="bold" text-anchor="middle" fill="currentColor">神</text>
+    <rect x="109" y="143" width="122" height="55" rx="10" fill="#669E74" fill-opacity=".16" stroke="#669E74"></rect>
+    <text x="170" y="164" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">以色列</text>
+    <text x="170" y="181" font-size="11" text-anchor="middle" fill="currentColor">分別歸神的群體</text>
+    <path d="M170 143 V123" stroke="#B99746" stroke-width="2"></path>
+    <path d="M164 131 L170 123 L176 131" stroke="#B99746" stroke-width="2" fill="none"></path>
+    <text x="170" y="247" font-size="14" font-weight="bold" text-anchor="middle" fill="currentColor">分別的最終目的：歸屬神</text>
+  </svg>
