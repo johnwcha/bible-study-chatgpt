@@ -1,0 +1,84 @@
+[
+  {
+    "component": "<AsyncImageGroup query={[\"Yom Kippur biblical tabernacle high priest white linen garments two goats historical realistic illustration\",\"biblical high priest entering holy of holies incense cloud ark covenant illustration\",\"biblical scapegoat led into wilderness ancient Israel historical painting\"]} aspectRatio=\"5:4\" layout=\"carousel\"/>",
+    "queries": [
+      "Yom Kippur biblical tabernacle high priest white linen garments two goats historical realistic illustration",
+      "biblical high priest entering holy of holies incense cloud ark covenant illustration",
+      "biblical scapegoat led into wilderness ancient Israel historical painting"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"Moses tabernacle cutaway diagram holy place holy of holies ark of covenant golden incense altar lampstand table showbread biblical historical reconstruction\" aspectRatio=\"16:9\"/>",
+    "queries": [
+      "Moses tabernacle cutaway diagram holy place holy of holies ark of covenant golden incense altar lampstand table showbread biblical historical reconstruction"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"biblical high priest Aaron elaborate blue robe ephod jeweled breastplate golden headpiece full body historical illustration\" aspectRatio=\"3:4\"/>",
+    "queries": [
+      "biblical high priest Aaron elaborate blue robe ephod jeweled breastplate golden headpiece full body historical illustration"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"ancient Israelite high priest dressed simple all white linen tunic linen sash white turban Yom Kippur historically accurate full body illustration\" aspectRatio=\"3:4\"/>",
+    "queries": [
+      "ancient Israelite high priest dressed simple all white linen tunic linen sash white turban Yom Kippur historically accurate full body illustration"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"domestic white male goat standing natural rocky field full body photograph\" aspectRatio=\"5:4\"/>",
+    "queries": [
+      "domestic white male goat standing natural rocky field full body photograph"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"domestic brown male goat standing rocky desert wilderness photograph full body\" aspectRatio=\"5:4\"/>",
+    "queries": [
+      "domestic brown male goat standing rocky desert wilderness photograph full body"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"Ark of covenant golden mercy seat cherubim inside biblical tabernacle holy of holies incense smoke reverent realistic historical reconstruction\" aspectRatio=\"16:9\"/>",
+    "queries": [
+      "Ark of covenant golden mercy seat cherubim inside biblical tabernacle holy of holies incense smoke reverent realistic historical reconstruction"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"ancient biblical Israelite high priest both hands resting on head of live goat in tabernacle courtyard confession Yom Kippur reverent oil painting\" aspectRatio=\"16:9\"/>",
+    "queries": [
+      "ancient biblical Israelite high priest both hands resting on head of live goat in tabernacle courtyard confession Yom Kippur reverent oil painting"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"ancient Israelite high priest Yom Kippur plain white linen robes holding two small lots wooden lottery box two goats standing beside him historical biblical illustration\" aspectRatio=\"16:9\"/>",
+    "queries": [
+      "ancient Israelite high priest Yom Kippur plain white linen robes holding two small lots wooden lottery box two goats standing beside him historical biblical illustration"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"biblical scapegoat goat red crimson wool thread tied between horns wilderness rocky cliff historical illustration non graphic\" aspectRatio=\"16:9\"/>",
+    "queries": [
+      "biblical scapegoat goat red crimson wool thread tied between horns wilderness rocky cliff historical illustration non graphic"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  }
+]

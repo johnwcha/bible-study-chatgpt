@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "21cff107-5a1f-4952-a824-0e83530ddb15",
+  "chapter": 7,
+  "responses": 1,
+  "source_bytes": 27157,
+  "source_characters": 15360,
+  "source_sha256": "d4d7c3135bafed80bb40d1a7d24d7538e6fc813aeca33ebe6da76d129d7ea2ce",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第7章：獻祭的完成——感謝、團契與聖潔的筵席",
+  "last_line": "- <Link url=\"https://www.sefaria.org/Targum_Jonathan_on_Leviticus.7\" title=\"Targum Pseudo-Jonathan：利未記第7章\"/>",
+  "headings": 33,
+  "tables": 8,
+  "table_rows": 45,
+  "rendered_tables": 8,
+  "citation_widgets": 7,
+  "citation_references": 9,
+  "original_image_components": 7,
+  "image_queries": 7,
+  "bundled_original_images": 0,
+  "svg_diagrams": [
+    {
+      "file": "diagram-7-1.svg",
+      "source_sha256": "f3d33d5de109c7c4b7e8293c0b6d08a2123b16f7ade192aa2964a842b0955971",
+      "svg_sha256": "426f42e0837426e7816afccf0884a68ffa7a29e229d9f7bac40c00587d0397b2",
+      "paths": 6
+    },
+    {
+      "file": "diagram-7-2.svg",
+      "source_sha256": "74be3c9a6817236fbaa077fe520764e014a6048a2a3164f9528abd6f17f7f570",
+      "svg_sha256": "6c390de720b866adb03b222235e2ac8049b58d44af83d4f82d902bc71a4a2540",
+      "paths": 5
+    }
+  ],
+  "ordinary_links": 8,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

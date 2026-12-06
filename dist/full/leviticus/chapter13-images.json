@@ -1,0 +1,42 @@
+[
+  {
+    "component": "<AsyncImage query=\"ancient biblical Israelite priest examining seated man's arm skin respectfully simple linen garments historical realistic oil painting Leviticus 13\" aspectRatio=\"16:9\" shop_eligible={false}/>",
+    "queries": [
+      "ancient biblical Israelite priest examining seated man's arm skin respectfully simple linen garments historical realistic oil painting Leviticus 13"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"biblical Israelite man in plain torn robe seated outside wilderness encampment at a distance tabernacle tents background respectful historical illustration solitude\" aspectRatio=\"16:9\" shop_eligible={false}/>",
+    "queries": [
+      "biblical Israelite man in plain torn robe seated outside wilderness encampment at a distance tabernacle tents background respectful historical illustration solitude"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"ancient Levant Israelite wool linen woven textile fabric natural fibers loom historical reconstruction\" aspectRatio=\"5:4\" shop_eligible={false}/>",
+    "queries": [
+      "ancient Levant Israelite wool linen woven textile fabric natural fibers loom historical reconstruction"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"green dark mold spotting on old natural textile fabric closeup museum conservation textile\" aspectRatio=\"5:4\" shop_eligible={false}/>",
+    "queries": [
+      "green dark mold spotting on old natural textile fabric closeup museum conservation textile"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"Jesus compassionately touching and healing a man with biblical leprosy simple robes ancient Galilean village realistic classical biblical painting reverent\" aspectRatio=\"16:9\" shop_eligible={false}/>",
+    "queries": [
+      "Jesus compassionately touching and healing a man with biblical leprosy simple robes ancient Galilean village realistic classical biblical painting reverent"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  }
+]

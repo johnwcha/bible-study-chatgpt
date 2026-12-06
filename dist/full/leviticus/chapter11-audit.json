@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "43341b04-6fdc-4a81-bb18-28e47c47c7c5",
+  "chapter": 11,
+  "responses": 1,
+  "source_bytes": 25117,
+  "source_characters": 12405,
+  "source_sha256": "8c84f67444d479964f2dd6b5772f7bac7df9f50bbecb7a573772119b84f8e684",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第11章：潔淨與不潔淨——為什麼神禁止以色列人吃某些動物？",
+  "last_line": "接下來第12章會討論**婦人生產後為什麼需要潔淨、為什麼生男孩和生女孩的潔淨期限不同，以及產婦為什麼還需要獻贖罪祭**。尤其值得與路加福音2:22–24比較：馬利亞生下耶穌之後，仍然按照摩西律法獻上兩隻鳥。這將是理解「禮儀不潔不一定等於犯罪」的另一個重要例子。",
+  "headings": 41,
+  "tables": 4,
+  "table_rows": 26,
+  "rendered_tables": 4,
+  "citation_widgets": 10,
+  "citation_references": 12,
+  "original_image_components": 12,
+  "image_queries": 14,
+  "bundled_original_images": 0,
+  "svg_diagrams": [],
+  "ordinary_links": 8,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

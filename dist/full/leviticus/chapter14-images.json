@@ -1,0 +1,76 @@
+[
+  {
+    "component": "<AsyncImageGroup query={[\"Leviticus 14 biblical priest two birds cedar wood scarlet thread hyssop cleansing illustration\",\"ancient biblical priest applying oil to cleansed leper ear thumb Leviticus 14 historical painting\",\"ancient Israelite stone house archaeology reconstruction biblical period\"]} aspectRatio=\"5:4\" layout=\"carousel\" shop_eligible={false}/>",
+    "queries": [
+      "Leviticus 14 biblical priest two birds cedar wood scarlet thread hyssop cleansing illustration",
+      "ancient biblical priest applying oil to cleansed leper ear thumb Leviticus 14 historical painting",
+      "ancient Israelite stone house archaeology reconstruction biblical period"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"two small clean birds cedar wood stick scarlet wool thread hyssop sprig earthen bowl of clear spring water ancient biblical purification ritual still life realistic\" aspectRatio=\"16:9\" shop_eligible={false}/>",
+    "queries": [
+      "two small clean birds cedar wood stick scarlet wool thread hyssop sprig earthen bowl of clear spring water ancient biblical purification ritual still life realistic"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"two turtle doves perched on a tree branch wildlife photograph\" aspectRatio=\"5:4\" shop_eligible={false}/>",
+    "queries": [
+      "two turtle doves perched on a tree branch wildlife photograph"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"cedar wood small piece red crimson dyed wool yarn hyssop herb sprigs on rustic wooden table still life\" aspectRatio=\"5:4\" shop_eligible={true}/>",
+    "queries": [
+      "cedar wood small piece red crimson dyed wool yarn hyssop herb sprigs on rustic wooden table still life"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"ancient Israelite priest in white linen carefully applying a small mark to right earlobe of healed man biblical Leviticus 14 ceremonial restoration reverent illustration\" aspectRatio=\"16:9\" shop_eligible={false}/>",
+    "queries": [
+      "ancient Israelite priest in white linen carefully applying a small mark to right earlobe of healed man biblical Leviticus 14 ceremonial restoration reverent illustration"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"ancient Israelite iron age four room stone house archaeological reconstruction plastered stone walls courtyard cutaway illustration\" aspectRatio=\"16:9\" shop_eligible={false}/>",
+    "queries": [
+      "ancient Israelite iron age four room stone house archaeological reconstruction plastered stone walls courtyard cutaway illustration"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"Jesus healing man with leprosy compassionate touch ancient Galilee crowd at distance reverent realistic biblical painting\" aspectRatio=\"16:9\" shop_eligible={false}/>",
+    "queries": [
+      "Jesus healing man with leprosy compassionate touch ancient Galilee crowd at distance reverent realistic biblical painting"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"Aaron high priest consecration Moses applying blood to right ear biblical Leviticus 8 classical historical illustration\" aspectRatio=\"5:4\" shop_eligible={false}/>",
+    "queries": [
+      "Aaron high priest consecration Moses applying blood to right ear biblical Leviticus 8 classical historical illustration"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"ancient Hebrew priest applying oil to right ear of cleansed man biblical Leviticus 14 historical illustration\" aspectRatio=\"5:4\" shop_eligible={false}/>",
+    "queries": [
+      "ancient Hebrew priest applying oil to right ear of cleansed man biblical Leviticus 14 historical illustration"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  }
+]

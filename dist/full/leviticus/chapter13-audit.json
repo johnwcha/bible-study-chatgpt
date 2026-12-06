@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "1c5714d2-e9aa-48fa-8f9e-f3b27be1c071",
+  "chapter": 13,
+  "responses": 1,
+  "source_bytes": 25122,
+  "source_characters": 12247,
+  "source_sha256": "45264c0ee66f8940ca4196084087cd41d59b080c6f9282676d61c15c7427dc1f",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第13章：大痲瘋與潔淨——為什麼祭司必須檢查、隔離並宣告潔淨？",
+  "last_line": "下一章《利未記》第14章將從「隔離」轉向「恢復」。其中最值得研究的是：**為什麼潔淨病人需要兩隻鳥、一隻放走、一隻宰殺？為什麼祭司再次把血和油抹在人的右耳垂、右手拇指與右腳大拇指上？** 這與第8章亞倫承接聖職的儀式非常相似，也將幫助我們更深理解新約中耶穌「使人潔淨」的意義。",
+  "headings": 38,
+  "tables": 7,
+  "table_rows": 44,
+  "rendered_tables": 7,
+  "citation_widgets": 7,
+  "citation_references": 7,
+  "original_image_components": 5,
+  "image_queries": 5,
+  "bundled_original_images": 0,
+  "svg_diagrams": [],
+  "ordinary_links": 9,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

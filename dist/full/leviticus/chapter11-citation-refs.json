@@ -1,0 +1,74 @@
+[
+  {
+    "component": "<Cite refs={[\"turn694195search0\",\"turn694195search2\"]}/>",
+    "refs": [
+      "turn694195search0",
+      "turn694195search2"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn694195search2\"/>",
+    "refs": [
+      "turn694195search2"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn872741search1\"/>",
+    "refs": [
+      "turn872741search1"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn365754search0\"/>",
+    "refs": [
+      "turn365754search0"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn872741search9\"/>",
+    "refs": [
+      "turn872741search9"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn872741search0\"/>",
+    "refs": [
+      "turn872741search0"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite refs={[\"turn663918search0\",\"turn663918search4\"]}/>",
+    "refs": [
+      "turn663918search0",
+      "turn663918search4"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn663918search2\"/>",
+    "refs": [
+      "turn663918search2"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn365754search1\"/>",
+    "refs": [
+      "turn365754search1"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn872741search7\"/>",
+    "refs": [
+      "turn872741search7"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  }
+]

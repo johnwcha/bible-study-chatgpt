@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "f4cefa4c-ef26-403e-b827-84059869f16c",
+  "chapter": 2,
+  "responses": 1,
+  "source_bytes": 20227,
+  "source_characters": 9906,
+  "source_sha256": "d5ff7c02e4d3a9946d568dff9e97680ca834b47c30878cc294ce2e240fc64b1f",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第2章：素祭——把日常生活的出產獻給神",
+  "last_line": "接下來的**利未記第3章「平安祭」**，會出現一個與前兩章明顯不同的特色：祭物不只獻給神、分給祭司，獻祭者也可以參與祭肉的筵席。這是理解舊約中「與神相交」的重要起點。",
+  "headings": 33,
+  "tables": 7,
+  "table_rows": 40,
+  "rendered_tables": 7,
+  "citation_widgets": 9,
+  "citation_references": 10,
+  "original_image_components": 3,
+  "image_queries": 3,
+  "bundled_original_images": 0,
+  "svg_diagrams": [],
+  "ordinary_links": 5,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

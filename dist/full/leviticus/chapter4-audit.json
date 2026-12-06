@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "90d7aca0-ce7c-49ba-a7b8-9e0a34cb70a3",
+  "chapter": 4,
+  "responses": 1,
+  "source_bytes": 22313,
+  "source_characters": 10214,
+  "source_sha256": "ade45255e20834205de489baddc747717210567c93d02377a7f20da511930e0f",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第4章：贖罪祭——無意犯的罪，為什麼也需要贖罪？",
+  "last_line": "**接下來的利未記第5章特別重要**，因為它進一步討論明知卻不作證、接觸不潔之物、冒失起誓，以及因貧窮而無法獻牲畜的人。最值得研究的是5:11–13：**為什麼一個極其貧窮的人，甚至可以用十分之一伊法細麵作贖罪祭，而不需要流血？** 這對理解「若不流血，罪就不得赦免」（來9:22）是非常重要的補充。",
+  "headings": 37,
+  "tables": 4,
+  "table_rows": 23,
+  "rendered_tables": 4,
+  "citation_widgets": 10,
+  "citation_references": 11,
+  "original_image_components": 0,
+  "image_queries": 0,
+  "bundled_original_images": 0,
+  "svg_diagrams": [],
+  "ordinary_links": 7,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

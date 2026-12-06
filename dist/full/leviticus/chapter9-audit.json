@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "b4197d91-39a1-4293-af3f-ac7e5566110d",
+  "chapter": 9,
+  "responses": 1,
+  "source_bytes": 21696,
+  "source_characters": 10554,
+  "source_sha256": "0eb8418ba7e665b6a26f19c624f084372c3793d37a54a7e5a904a86b2544803a",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第9章：第八日——神的榮耀顯現，天火降臨祭壇",
+  "last_line": "**下一章利未記第10章尤其值得深入研究：** 拿答和亞比戶究竟犯了什麼罪？「凡火」的希伯來文是否真正指火的來源錯誤？祭司是否因喝酒而犯錯？摩西與亞倫最後為何在贖罪祭的處理上發生爭論？這些問題在 Sifra、Targum 和 Mishnah 中都有值得仔細區分的解釋。",
+  "headings": 31,
+  "tables": 8,
+  "table_rows": 44,
+  "rendered_tables": 8,
+  "citation_widgets": 8,
+  "citation_references": 8,
+  "original_image_components": 5,
+  "image_queries": 7,
+  "bundled_original_images": 0,
+  "svg_diagrams": [],
+  "ordinary_links": 8,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "component": "<AsyncImageGroup query={[\"Moses tabernacle courtyard bronze altar laver desert historically accurate reconstruction\",\"biblical Aaron high priest blessing Israelites before tabernacle classic Bible illustration\",\"Leviticus 9 24 fire from Lord consuming burnt offering biblical art\"]} aspectRatio=\"5:4\" layout=\"carousel\"/>",
+    "queries": [
+      "Moses tabernacle courtyard bronze altar laver desert historically accurate reconstruction",
+      "biblical Aaron high priest blessing Israelites before tabernacle classic Bible illustration",
+      "Leviticus 9 24 fire from Lord consuming burnt offering biblical art"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"Aaron high priest raising both hands blessing congregation of Israelites at biblical tabernacle golden breastplate priestly garments ancient Sinai cinematic painting\" aspectRatio=\"16:9\"/>",
+    "queries": [
+      "Aaron high priest raising both hands blessing congregation of Israelites at biblical tabernacle golden breastplate priestly garments ancient Sinai cinematic painting"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"Leviticus 9 24 miraculous heavenly fire descending upon bronze altar consuming sacrifice Moses Aaron priests tabernacle desert worshippers bowing dramatic realistic biblical painting\" aspectRatio=\"16:9\"/>",
+    "queries": [
+      "Leviticus 9 24 miraculous heavenly fire descending upon bronze altar consuming sacrifice Moses Aaron priests tabernacle desert worshippers bowing dramatic realistic biblical painting"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"biblical bronze altar holy fire consuming sacrifice God glory Leviticus 9 reverent classical painting\" aspectRatio=\"5:4\"/>",
+    "queries": [
+      "biblical bronze altar holy fire consuming sacrifice God glory Leviticus 9 reverent classical painting"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"Nadab Abihu strange fire censers biblical solemn historical illustration tabernacle priests no gore\" aspectRatio=\"5:4\"/>",
+    "queries": [
+      "Nadab Abihu strange fire censers biblical solemn historical illustration tabernacle priests no gore"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  }
+]

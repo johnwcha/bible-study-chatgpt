@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "e4dbffa2-976b-4f09-ba28-c4dfd0cee76f",
+  "chapter": 5,
+  "responses": 1,
+  "source_bytes": 24047,
+  "source_characters": 11710,
+  "source_sha256": "8941b922409fc63942316945a9e33ec9da1250f3fb393281c03d14ea1c9dff08",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第5章：贖罪祭與贖愆祭——認罪、赦免與補償",
+  "last_line": "下一章《利未記》第6章會由犯罪者的獻祭條例，逐漸轉向**祭司如何管理祭壇、燔祭、素祭及贖罪祭**。其中6:12–13的「壇上的火要常常燒著，不可熄滅」，以及6:18的「凡摸這些祭物的，都要成為聖」，都值得特別從希伯來原文與 Sifra 的解釋深入研究。",
+  "headings": 33,
+  "tables": 7,
+  "table_rows": 47,
+  "rendered_tables": 7,
+  "citation_widgets": 10,
+  "citation_references": 11,
+  "original_image_components": 0,
+  "image_queries": 0,
+  "bundled_original_images": 0,
+  "svg_diagrams": [],
+  "ordinary_links": 8,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

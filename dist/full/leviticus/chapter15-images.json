@@ -1,0 +1,42 @@
+[
+  {
+    "component": "<AsyncImage query=\"ancient Israelite wooden bed low frame woven rope mattress biblical archaeology historical reconstruction\" aspectRatio=\"5:4\" shop_eligible={false}/>",
+    "queries": [
+      "ancient Israelite wooden bed low frame woven rope mattress biblical archaeology historical reconstruction"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"ancient near eastern wooden stool low chair woven seat archaeological reconstruction biblical era\" aspectRatio=\"5:4\" shop_eligible={false}/>",
+    "queries": [
+      "ancient near eastern wooden stool low chair woven seat archaeological reconstruction biblical era"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"ancient Israelite Iron Age pottery two handled ceramic cooking pot archaeological museum neutral backdrop\" aspectRatio=\"5:4\" shop_eligible={false}/>",
+    "queries": [
+      "ancient Israelite Iron Age pottery two handled ceramic cooking pot archaeological museum neutral backdrop"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"ancient middle eastern wooden household bowl carved wood biblical era museum reconstruction\" aspectRatio=\"5:4\" shop_eligible={false}/>",
+    "queries": [
+      "ancient middle eastern wooden household bowl carved wood biblical era museum reconstruction"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"Jesus healing woman with issue of blood touching hem of his garment in crowd ancient Galilee biblical classical painting reverent\" aspectRatio=\"16:9\" shop_eligible={false}/>",
+    "queries": [
+      "Jesus healing woman with issue of blood touching hem of his garment in crowd ancient Galilee biblical classical painting reverent"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  }
+]

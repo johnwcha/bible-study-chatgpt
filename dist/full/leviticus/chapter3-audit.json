@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "a590a529-1846-4675-8a85-a2e6dff8da6b",
+  "chapter": 3,
+  "responses": 1,
+  "source_bytes": 19479,
+  "source_characters": 9429,
+  "source_sha256": "16a6127ccc360ac03f74961208d2e71ad719622dff8ae43e30096edc39f2a2a3",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第3章：平安祭——在神面前的團契與平安",
+  "last_line": "接下來《利未記》第4章開始進入**贖罪祭**。這是一個重要的轉折：前三章以自願性供物為主，第四章則詳細處理人「誤犯」神的誡命時，如何藉祭祀尋求赦免。尤其值得注意的是，受膏祭司、全會眾、官長與普通百姓犯相似的罪，為什麼需要獻上不同的祭牲？",
+  "headings": 32,
+  "tables": 5,
+  "table_rows": 35,
+  "rendered_tables": 5,
+  "citation_widgets": 9,
+  "citation_references": 11,
+  "original_image_components": 2,
+  "image_queries": 3,
+  "bundled_original_images": 0,
+  "svg_diagrams": [],
+  "ordinary_links": 6,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

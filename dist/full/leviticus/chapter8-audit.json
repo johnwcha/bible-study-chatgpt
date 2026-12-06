@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "e2fe4276-dbcf-4b30-a68d-b1029808450e",
+  "chapter": 8,
+  "responses": 1,
+  "source_bytes": 21827,
+  "source_characters": 10422,
+  "source_sha256": "12cf3a0a026b141cd10fea0cddfd266573ba24983c9a41a799faaad46aa3d1bb",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第8章：亞倫與祭司承接聖職——如何分別為聖，事奉神？",
+  "last_line": "- <Link url=\"https://www.sefaria.org/Leviticus.8\" title=\"利未記8章希伯來原文\"/>",
+  "headings": 36,
+  "tables": 6,
+  "table_rows": 38,
+  "rendered_tables": 6,
+  "citation_widgets": 8,
+  "citation_references": 8,
+  "original_image_components": 5,
+  "image_queries": 5,
+  "bundled_original_images": 0,
+  "svg_diagrams": [],
+  "ordinary_links": 5,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

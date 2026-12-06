@@ -1,0 +1,94 @@
+[
+  {
+    "component": "<Cite refs={[\"turn930088search2\",\"turn244411search0\"]}/>",
+    "refs": [
+      "turn930088search2",
+      "turn244411search0"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn930088search0\"/>",
+    "refs": [
+      "turn930088search0"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn244411search4\"/>",
+    "refs": [
+      "turn244411search4"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn930088search2\"/>",
+    "refs": [
+      "turn930088search2"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn244411search10\"/>",
+    "refs": [
+      "turn244411search10"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn244411search8\"/>",
+    "refs": [
+      "turn244411search8"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn244411search8\"/>",
+    "refs": [
+      "turn244411search8"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn244411search4\"/>",
+    "refs": [
+      "turn244411search4"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn489408search0\"/>",
+    "refs": [
+      "turn489408search0"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn244411search1\"/>",
+    "refs": [
+      "turn244411search1"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn930088search7\"/>",
+    "refs": [
+      "turn930088search7"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn930088search7\"/>",
+    "refs": [
+      "turn930088search7"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn930088search8\"/>",
+    "refs": [
+      "turn930088search8"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  }
+]

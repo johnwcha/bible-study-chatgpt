@@ -1,0 +1,66 @@
+[
+  {
+    "component": "<Cite refs={[\"turn910125search6\",\"turn852849search0\"]}/>",
+    "refs": [
+      "turn910125search6",
+      "turn852849search0"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn881029search7\"/>",
+    "refs": [
+      "turn881029search7"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn910125search5\"/>",
+    "refs": [
+      "turn910125search5"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn881029search5\"/>",
+    "refs": [
+      "turn881029search5"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn852849search1\"/>",
+    "refs": [
+      "turn852849search1"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn881029search5\"/>",
+    "refs": [
+      "turn881029search5"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn881029search1\"/>",
+    "refs": [
+      "turn881029search1"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn881029search9\"/>",
+    "refs": [
+      "turn881029search9"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  },
+  {
+    "component": "<Cite ref=\"turn881029search6\"/>",
+    "refs": [
+      "turn881029search6"
+    ],
+    "status": "no_direct_ref_to_url_mapping_in_export"
+  }
+]

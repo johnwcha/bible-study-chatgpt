@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "6072c5c8-f3d9-4429-93af-d0054d838657",
+  "chapter": 14,
+  "responses": 1,
+  "source_bytes": 28927,
+  "source_characters": 14712,
+  "source_sha256": "201c7af9b400f71cd8e6e83a021b76726a79a7980fbe7189d2018d7bd3e236ad",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第14章：從隔離到恢復——大痲瘋得潔淨、兩隻鳥與房屋的潔淨禮",
+  "last_line": "其中最值得研究的問題是：**為什麼正常的身體生理現象也能使人禮儀不潔？新約中患十二年血漏的婦人，為什麼摸到耶穌的衣裳就得了醫治？** 這與利未記15章的背景有非常直接的關係。",
+  "headings": 42,
+  "tables": 9,
+  "table_rows": 53,
+  "rendered_tables": 9,
+  "citation_widgets": 8,
+  "citation_references": 8,
+  "original_image_components": 9,
+  "image_queries": 11,
+  "bundled_original_images": 0,
+  "svg_diagrams": [],
+  "ordinary_links": 9,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

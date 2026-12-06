@@ -1,0 +1,19 @@
+[
+  {
+    "component": "<AsyncImage query=\"ancient Israelite biblical tabernacle bronze altar sacrifice reconstruction historical realistic altar courtyard animal fat burning without gore\" aspectRatio=\"16:9\" width=\"100%\"/>",
+    "queries": [
+      "ancient Israelite biblical tabernacle bronze altar sacrifice reconstruction historical realistic altar courtyard animal fat burning without gore"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImageGroup query={[\"Awassi fat tailed sheep side view showing broad fat tail livestock\",\"fat tailed sheep breed rear view large fatty tail\"]} aspectRatio=\"5:4\" layout=\"carousel\"/>",
+    "queries": [
+      "Awassi fat tailed sheep side view showing broad fat tail livestock",
+      "fat tailed sheep breed rear view large fatty tail"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  }
+]

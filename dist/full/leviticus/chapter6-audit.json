@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "c617a6e2-8ea5-4a99-a22f-a2f5c5b7b519",
+  "chapter": 6,
+  "responses": 1,
+  "source_bytes": 24983,
+  "source_characters": 11291,
+  "source_sha256": "2dae64c84c0e713647456be3612cdb5181d208f604fe2bec1af8f4a9ce1118e9",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第6章：壇上的火不可熄滅——祭司的責任與聖潔的界線",
+  "last_line": "下一章《利未記》第7章會完成五種祭的條例，特別值得注意的是**祭司的分、平安祭的食用期限、感謝祭與還願祭的差異，以及搖祭和舉祭究竟是什麼動作**。這也會幫助我們更清楚理解舊約獻祭與新約「與神相交」的關係。",
+  "headings": 40,
+  "tables": 7,
+  "table_rows": 41,
+  "rendered_tables": 7,
+  "citation_widgets": 9,
+  "citation_references": 9,
+  "original_image_components": 1,
+  "image_queries": 1,
+  "bundled_original_images": 0,
+  "svg_diagrams": [],
+  "ordinary_links": 8,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

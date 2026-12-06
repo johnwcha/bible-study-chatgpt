@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "source_method": "programmatic extraction from user-provided ChatGPT JSON export",
+  "source_file": "conversations-011.json",
+  "conversation_id": "6accc7fd-d780-83e8-a3b0-7bf26e48945f",
+  "message_id": "5594d5be-05a3-4019-85cd-80d6d9a82309",
+  "chapter": 16,
+  "responses": 1,
+  "source_bytes": 32162,
+  "source_characters": 16435,
+  "source_sha256": "8fc77c9fc20ebdebf67081006b66984e658e834eae1eb967964ac5bc0288418a",
+  "export_text_exact_match": true,
+  "visible_text_character_check": true,
+  "first_line": "# 利未記第16章：贖罪日——兩隻公山羊、阿撒瀉勒與聖所的潔淨",
+  "last_line": "這節與《希伯來書》9:22「若不流血，罪就不得赦免」有直接的神學關係，也值得重新比較前面利未記5:11–13極貧窮者可以用細麵獻贖罪祭的特殊規定。",
+  "headings": 50,
+  "tables": 9,
+  "table_rows": 48,
+  "rendered_tables": 9,
+  "citation_widgets": 11,
+  "citation_references": 12,
+  "original_image_components": 10,
+  "image_queries": 12,
+  "bundled_original_images": 0,
+  "svg_diagrams": [],
+  "ordinary_links": 8,
+  "limitations": [
+    "Original image components contain queries but no resolved image URLs.",
+    "Search-result URLs retained separately; citation IDs have no direct URL mapping.",
+    "Browser layout preview not performed."
+  ]
+}

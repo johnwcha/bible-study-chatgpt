@@ -1,0 +1,26 @@
+[
+  {
+    "component": "<AsyncImage query=\"fine wheat flour in ancient wooden bowl biblical grain offering historical still life\" aspectRatio=\"1:1\"/>",
+    "queries": [
+      "fine wheat flour in ancient wooden bowl biblical grain offering historical still life"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"ancient clay jug of olive oil Mediterranean biblical still life\" aspectRatio=\"1:1\"/>",
+    "queries": [
+      "ancient clay jug of olive oil Mediterranean biblical still life"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  },
+  {
+    "component": "<AsyncImage query=\"frankincense resin golden white pieces on ancient wooden dish biblical incense\" aspectRatio=\"1:1\"/>",
+    "queries": [
+      "frankincense resin golden white pieces on ancient wooden dish biblical incense"
+    ],
+    "status": "unresolved_image_queries_only_in_export",
+    "original_image_urls": []
+  }
+]
