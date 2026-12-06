@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 340" width="100%">
+    <rect x="10" y="10" width="320" height="320" rx="8" fill="#B99963" fill-opacity=".06" stroke="#B99963" stroke-dasharray="4 4"></rect>
+    <rect x="103" y="16" width="134" height="77" rx="5" fill="#B78A43" fill-opacity=".18" stroke="#B78A43"></rect>
+    <text x="170" y="34" text-anchor="middle" font-size="12" fill="currentColor">北</text>
+    <text x="170" y="52" text-anchor="middle" font-weight="bold" font-size="14" fill="currentColor">但支派</text>
+    <text x="170" y="69" text-anchor="middle" font-size="11" fill="currentColor">亞設 · 拿弗他利</text>
+    <rect x="16" y="104" width="80" height="132" rx="5" fill="#72909C" fill-opacity=".18" stroke="#72909C"></rect>
+    <text x="56" y="130" text-anchor="middle" font-size="12" fill="currentColor">西</text>
+    <text x="56" y="159" text-anchor="middle" font-weight="bold" font-size="13" fill="currentColor">以法蓮</text>
+    <text x="56" y="180" text-anchor="middle" font-size="11" fill="currentColor">瑪拿西</text>
+    <text x="56" y="198" text-anchor="middle" font-size="11" fill="currentColor">便雅憫</text>
+    <rect x="244" y="104" width="80" height="132" rx="5" fill="#72909C" fill-opacity=".18" stroke="#72909C"></rect>
+    <text x="284" y="130" text-anchor="middle" font-size="12" fill="currentColor">東</text>
+    <text x="284" y="159" text-anchor="middle" font-weight="bold" font-size="13" fill="currentColor">猶大</text>
+    <text x="284" y="180" text-anchor="middle" font-size="11" fill="currentColor">以薩迦</text>
+    <text x="284" y="198" text-anchor="middle" font-size="11" fill="currentColor">西布倫</text>
+    <rect x="103" y="247" width="134" height="77" rx="5" fill="#72909C" fill-opacity=".18" stroke="#72909C"></rect>
+    <text x="170" y="265" text-anchor="middle" font-size="12" fill="currentColor">南</text>
+    <text x="170" y="283" text-anchor="middle" font-weight="bold" font-size="14" fill="currentColor">流便</text>
+    <text x="170" y="303" text-anchor="middle" font-size="11" fill="currentColor">西緬 · 迦得</text>
+    <rect x="106" y="104" width="128" height="132" rx="5" stroke="#B78A43" fill="#B78A43" fill-opacity=".07"></rect>
+    <text x="170" y="125" text-anchor="middle" font-size="12" fill="currentColor">利未人</text>
+    <rect x="135" y="139" width="70" height="67" stroke="#AF935F" fill="#E2D2B2" fill-opacity=".5"></rect>
+    <rect x="145" y="148" width="33" height="21" fill="#A68855"></rect>
+    <path d="M178 148 L186 158 L178 169" fill="#AD956B"></path>
+    <rect x="188" y="155" width="9" height="9" fill="#946C45"></rect>
+    <text x="170" y="195" text-anchor="middle" font-size="12" fill="currentColor">會幕</text>
+  </svg>

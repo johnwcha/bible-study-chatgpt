@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 265" width="100%">
+    <defs>
+      <linearGradient id="bread24" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0%" stop-color="#F3CF87"></stop>
+        <stop offset="100%" stop-color="#B77A31"></stop>
+      </linearGradient>
+    </defs>
+    <g stroke="#A27425" fill="#CDA84A">
+      <rect x="43" y="184" width="254" height="15" rx="3"></rect>
+      <rect x="47" y="199" width="246" height="12"></rect>
+      <rect x="58" y="211" width="13" height="37"></rect>
+      <rect x="269" y="211" width="13" height="37"></rect>
+      <rect x="71" y="219" width="198" height="7"></rect>
+    </g>
+    
+      
+        <g>
+          <rect x="57" y="171" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M64 184 v-8 M146 184 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="41" y="181" fill="currentColor" text-anchor="middle" font-size="11">1</text>
+        </g>
+      
+        <g>
+          <rect x="57" y="147" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M64 160 v-8 M146 160 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="41" y="157" fill="currentColor" text-anchor="middle" font-size="11">2</text>
+        </g>
+      
+        <g>
+          <rect x="57" y="123" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M64 136 v-8 M146 136 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="41" y="133" fill="currentColor" text-anchor="middle" font-size="11">3</text>
+        </g>
+      
+        <g>
+          <rect x="57" y="99" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M64 112 v-8 M146 112 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="41" y="109" fill="currentColor" text-anchor="middle" font-size="11">4</text>
+        </g>
+      
+        <g>
+          <rect x="57" y="75" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M64 88 v-8 M146 88 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="41" y="85" fill="currentColor" text-anchor="middle" font-size="11">5</text>
+        </g>
+      
+        <g>
+          <rect x="57" y="51" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M64 64 v-8 M146 64 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="41" y="61" fill="currentColor" text-anchor="middle" font-size="11">6</text>
+        </g>
+      
+      <ellipse cx="105" cy="44" rx="23" ry="5" fill="#B68B38"></ellipse>
+      <path d="M84 44 Q88 59 105 59 Q122 59 126 44" fill="#D6AA46" stroke="#B68B38"></path>
+      
+        <circle cx="96" cy="43" r="4" fill="#E4CCAB"></circle>
+      
+        <circle cx="105" cy="43" r="4" fill="#E4CCAB"></circle>
+      
+        <circle cx="114" cy="43" r="4" fill="#E4CCAB"></circle>
+      
+    
+      
+        <g>
+          <rect x="187" y="171" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M194 184 v-8 M276 184 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="299" y="181" fill="currentColor" text-anchor="middle" font-size="11">1</text>
+        </g>
+      
+        <g>
+          <rect x="187" y="147" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M194 160 v-8 M276 160 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="299" y="157" fill="currentColor" text-anchor="middle" font-size="11">2</text>
+        </g>
+      
+        <g>
+          <rect x="187" y="123" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M194 136 v-8 M276 136 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="299" y="133" fill="currentColor" text-anchor="middle" font-size="11">3</text>
+        </g>
+      
+        <g>
+          <rect x="187" y="99" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M194 112 v-8 M276 112 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="299" y="109" fill="currentColor" text-anchor="middle" font-size="11">4</text>
+        </g>
+      
+        <g>
+          <rect x="187" y="75" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M194 88 v-8 M276 88 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="299" y="85" fill="currentColor" text-anchor="middle" font-size="11">5</text>
+        </g>
+      
+        <g>
+          <rect x="187" y="51" width="96" height="13" rx="6" fill="url(#bread24)" stroke="#A76E28"></rect>
+          <path d="M194 64 v-8 M276 64 v-8" stroke="#8B672C" fill="none" stroke-width="2"></path>
+          <text x="299" y="61" fill="currentColor" text-anchor="middle" font-size="11">6</text>
+        </g>
+      
+      <ellipse cx="235" cy="44" rx="23" ry="5" fill="#B68B38"></ellipse>
+      <path d="M214 44 Q218 59 235 59 Q252 59 256 44" fill="#D6AA46" stroke="#B68B38"></path>
+      
+        <circle cx="226" cy="43" r="4" fill="#E4CCAB"></circle>
+      
+        <circle cx="235" cy="43" r="4" fill="#E4CCAB"></circle>
+      
+        <circle cx="244" cy="43" r="4" fill="#E4CCAB"></circle>
+      
+    
+    <text x="105" y="20" font-size="13" fill="currentColor" text-anchor="middle">第一組</text>
+    <text x="235" y="20" font-size="13" fill="currentColor" text-anchor="middle">第二組</text>
+    <text x="170" y="260" font-size="12" fill="currentColor" text-anchor="middle">精金包裹的陳設餅桌</text>
+  </svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 410" width="100%">
+    <rect x="65" y="35" width="220" height="320" fill="#C6A36B" fill-opacity=".09" stroke="#B28A54" stroke-width="2"></rect>
+    <rect x="68" y="38" width="214" height="103" fill="#B28A54" fill-opacity=".16"></rect>
+    <text x="175" y="20" font-size="12" text-anchor="middle" fill="currentColor">西</text>
+    <text x="175" y="58" font-size="14" text-anchor="middle" fill="currentColor" font-weight="bold">至聖所</text>
+    <rect x="139" y="77" width="72" height="38" rx="3" fill="#C69A3E" stroke="#906414"></rect>
+    <path d="M153 77 Q160 50 175 77 M175 77 Q190 50 197 77" fill="none" stroke="#C69A3E" stroke-width="4"></path>
+    <text x="175" y="101" fill="#38290C" font-size="12" text-anchor="middle">約櫃</text>
+    <path d="M65 143 L285 143" stroke="#8C5C98" stroke-width="7" stroke-dasharray="7 3"></path>
+    <text x="294" y="147" fill="currentColor" font-size="12">幔子</text>
+    <text x="175" y="169" fill="currentColor" font-size="14" font-weight="bold" text-anchor="middle">聖所</text>
+    <rect x="151" y="183" width="48" height="43" rx="3" fill="#B98D3B"></rect>
+    <path d="M165 181 Q151 166 170 155 M181 181 Q194 163 181 153" fill="none" stroke="#999999" stroke-width="1.5"></path>
+    <text x="175" y="207" font-size="11" text-anchor="middle" fill="#302009">香壇</text>
+    <rect x="78" y="238" width="55" height="65" rx="3" fill="#B98D3B"></rect>
+    
+      <ellipse cx="92" cy="246" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+      <ellipse cx="118" cy="246" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+    
+      <ellipse cx="92" cy="255" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+      <ellipse cx="118" cy="255" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+    
+      <ellipse cx="92" cy="264" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+      <ellipse cx="118" cy="264" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+    
+      <ellipse cx="92" cy="273" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+      <ellipse cx="118" cy="273" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+    
+      <ellipse cx="92" cy="282" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+      <ellipse cx="118" cy="282" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+    
+      <ellipse cx="92" cy="291" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+      <ellipse cx="118" cy="291" rx="8" ry="3.8" fill="#F1CF88" stroke="#98703C" stroke-width=".5"></ellipse>
+    
+    <text x="105" y="320" font-size="11" fill="currentColor" text-anchor="middle">陳設餅桌</text>
+    <g fill="none" stroke="#C69A3E" stroke-width="3" stroke-linecap="round">
+      <path d="M233 296 L233 245 M216 299 H250 M209 245 V254 Q209 272 233 280 M217 245 V254 Q217 262 233 270 M225 245 V252 Q225 257 233 260 M241 245 V252 Q241 257 233 260 M249 245 V254 Q249 262 233 270 M257 245 V254 Q257 272 233 280"></path>
+    </g>
+    
+      <path d="M209 235 q-6 8 0 9 q6 -1 0 -9" fill="#F1AD36"></path>
+    
+      <path d="M217 235 q-6 8 0 9 q6 -1 0 -9" fill="#F1AD36"></path>
+    
+      <path d="M225 235 q-6 8 0 9 q6 -1 0 -9" fill="#F1AD36"></path>
+    
+      <path d="M233 235 q-6 8 0 9 q6 -1 0 -9" fill="#F1AD36"></path>
+    
+      <path d="M241 235 q-6 8 0 9 q6 -1 0 -9" fill="#F1AD36"></path>
+    
+      <path d="M249 235 q-6 8 0 9 q6 -1 0 -9" fill="#F1AD36"></path>
+    
+      <path d="M257 235 q-6 8 0 9 q6 -1 0 -9" fill="#F1AD36"></path>
+    
+    <text x="234" y="320" font-size="11" fill="currentColor" text-anchor="middle">金燈臺</text>
+    <path d="M65 355 H138 M212 355 H285" stroke="#8C5C98" stroke-width="6"></path>
+    <path d="M175 396 V365 M169 373 L175 365 L181 373" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+    <text x="175" y="407" text-anchor="middle" font-size="12" fill="currentColor">東・入口</text>
+    <text x="35" y="275" font-size="12" fill="currentColor" text-anchor="middle">北</text>
+    <text x="315" y="275" font-size="12" fill="currentColor" text-anchor="middle">南</text>
+  </svg>

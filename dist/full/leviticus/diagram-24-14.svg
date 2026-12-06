@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" width="100%">
+    <path d="M170 35 V184 M140 184 H200 M62 59 H278" stroke="#B58B45" stroke-width="5" stroke-linecap="round" fill="none"></path>
+    <circle cx="170" cy="59" r="7" fill="#B58B45"></circle>
+    <path d="M62 59 L20 113 H104 Z M278 59 L236 113 H320 Z" fill="none" stroke="#B58B45" stroke-width="2"></path>
+    <path d="M20 113 Q62 145 104 113 M236 113 Q278 145 320 113" fill="#B58B45" fill-opacity=".25" stroke="#B58B45" stroke-width="2"></path>
+    
+      <circle cx="62" cy="83" r="8" fill="currentColor"></circle>
+      <path d="M50 108 Q50 92 62 92 Q74 92 74 108 Z" fill="currentColor"></path>
+    
+      <circle cx="278" cy="83" r="8" fill="currentColor"></circle>
+      <path d="M266 108 Q266 92 278 92 Q290 92 290 108 Z" fill="currentColor"></path>
+    
+    <text x="62" y="154" text-anchor="middle" font-size="16" fill="currentColor" font-weight="bold">本地人</text>
+    <text x="62" y="171" text-anchor="middle" font-size="12" fill="currentColor">Ezrach</text>
+    <text x="278" y="154" text-anchor="middle" font-size="16" fill="currentColor" font-weight="bold">寄居者</text>
+    <text x="278" y="171" text-anchor="middle" font-size="12" fill="currentColor">Ger</text>
+    <text x="170" y="205" font-size="13" text-anchor="middle" fill="currentColor">同一司法標準</text>
+  </svg>

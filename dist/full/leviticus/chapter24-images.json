@@ -1,0 +1,532 @@
+[
+  {
+    "id": "r1-image1",
+    "response": 1,
+    "query": "biblical tabernacle interior golden seven branch menorah table of showbread incense altar realistic reconstruction",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r1-image1.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image2",
+    "response": 1,
+    "query": "ancient Israel tabernacle priest tending seven lamp menorah",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r1-image2.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image3",
+    "response": 1,
+    "query": "biblical tabernacle golden table twelve loaves of showbread reconstruction",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r1-image3.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image4",
+    "response": 1,
+    "query": "biblical seven branched golden menorah with seven ancient olive oil lamps tabernacle",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r1-image4.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image5",
+    "response": 1,
+    "query": "pure olive oil in ancient clay jar oil lamp biblical archaeology",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r1-image5.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image6",
+    "response": 1,
+    "query": "Jewish Temple menorah oil lamps reconstruction",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r1-image6.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image7",
+    "response": 1,
+    "query": "fresh ripe olives harvested in wicker basket",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r1-image7.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image8",
+    "response": 1,
+    "query": "traditional olive crushing stone mortar pestle ancient olive oil production",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r1-image8.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image9",
+    "response": 1,
+    "query": "clear golden olive oil in ancient biblical clay oil lamp flame",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r1-image9.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image10",
+    "response": 1,
+    "query": "ancient temple seven branch golden menorah isolated",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r1-image10.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r1-image11",
+    "response": 1,
+    "query": "Jewish Hanukkah hanukkiah nine branch candle lamp",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r1-image11.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image12",
+    "response": 2,
+    "query": "tabernacle table of showbread two stacks six loaves biblical reconstruction gold table",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image12.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image13",
+    "response": 2,
+    "query": "Temple Institute showbread shulchan lechem hapanim golden table reconstruction",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image13.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image14",
+    "response": 2,
+    "query": "ancient Jewish showbread twelve loaves beit hamikdash diagram",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image14.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image15",
+    "response": 2,
+    "query": "high priest breastplate twelve gemstones ephod biblical illustration",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image15.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image16",
+    "response": 2,
+    "query": "Joshua twelve stones memorial Jordan river biblical illustration",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image16.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image17",
+    "response": 2,
+    "query": "twelve loaves bread of presence golden table tabernacle",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image17.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image18",
+    "response": 2,
+    "query": "pure frankincense boswellia resin ivory white golden granules ancient incense",
+    "aspectRatio": "4:5",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image18.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image19",
+    "response": 2,
+    "query": "frankincense resin burning on ancient biblical altar",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image19.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image20",
+    "response": 2,
+    "query": "biblical ancient Israel priest holding sacred bread tabernacle illustration",
+    "aspectRatio": "5:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image20.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image21",
+    "response": 2,
+    "query": "Jewish Shabbat dinner table two braided challah loaves kiddush wine candles",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image21.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image22",
+    "response": 2,
+    "query": "Jewish family Shabbat table blessing challah bread",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image22.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image23",
+    "response": 2,
+    "query": "David receiving holy showbread from Ahimelech priest Nob biblical painting",
+    "aspectRatio": "16:9",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image23.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image24",
+    "response": 2,
+    "query": "seven branched golden menorah burning in dark tabernacle realistic reconstruction",
+    "aspectRatio": "4:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image24.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r2-image25",
+    "response": 2,
+    "query": "golden table 12 showbread loaves tabernacle temple biblical reconstruction",
+    "aspectRatio": "4:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r2-image25.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image26",
+    "response": 3,
+    "query": "Israelites encampment in Sinai wilderness biblical illustration tents surrounding tabernacle Moses era",
+    "aspectRatio": "16:9",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r3-image26.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image27",
+    "response": 3,
+    "query": "ancient Israelite family in wilderness biblical period illustration",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r3-image27.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image28",
+    "response": 3,
+    "query": "ancient near eastern foreigners travelers residing among Israelite tents biblical illustration",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r3-image28.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r3-image29",
+    "response": 3,
+    "query": "Jesus before Caiaphas high priest tearing his garments biblical artwork trial before Sanhedrin",
+    "aspectRatio": "16:9",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r3-image29.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image30",
+    "response": 4,
+    "query": "ancient Israelite sheep livestock flock shepherd desert",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r4-image30.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image31",
+    "response": 4,
+    "query": "ancient biblical silver shekel weights balance scale livestock payment",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r4-image31.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image32",
+    "response": 4,
+    "query": "Hammurabi stele Louvre cuneiform law code black basalt",
+    "aspectRatio": "3:5",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r4-image32.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image33",
+    "response": 4,
+    "query": "Jerusalem ancient city walls Golgotha outside city crucifixion distant biblical landscape illustration",
+    "aspectRatio": "16:9",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r4-image33.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image34",
+    "response": 4,
+    "query": "golden menorah seven lamps burning biblical sanctuary",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r4-image34.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image35",
+    "response": 4,
+    "query": "golden table of showbread twelve sacred loaves temple",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r4-image35.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image36",
+    "response": 4,
+    "query": "ancient Israel agricultural field sabbatical year harvest barley biblical landscape",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r4-image36.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image37",
+    "response": 4,
+    "query": "ancient Hebrew shofar ram horn jubilee year",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r4-image37.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r4-image38",
+    "response": 4,
+    "query": "ancient Israel family farmland inheritance biblical illustration",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r4-image38.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image39",
+    "response": 6,
+    "query": "Code of Hammurabi black basalt stele Louvre museum cuneiform inscription",
+    "aspectRatio": "3:5",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image39.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image40",
+    "response": 6,
+    "query": "Jesus teaching Sermon on the Mount disciples hillside Sea of Galilee biblical painting",
+    "aspectRatio": "16:9",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image40.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image41",
+    "response": 6,
+    "query": "biblical Moses Israelites wilderness camp tabernacle illustration",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image41.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image42",
+    "response": 6,
+    "query": "Saint Stephen before Sanhedrin Acts 7 classical painting",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image42.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image43",
+    "response": 6,
+    "query": "Saint Stephen martyrdom outside Jerusalem biblical painting",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image43.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image44",
+    "response": 6,
+    "query": "Golgotha crucifixion outside ancient Jerusalem city walls landscape biblical illustration",
+    "aspectRatio": "16:9",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image44.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image45",
+    "response": 6,
+    "query": "Tim Hegg TorahResource biblical Hebrew teacher portrait",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image45.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image46",
+    "response": 6,
+    "query": "Rabbi Russ Resnik UMJC Messianic Jewish rabbi portrait",
+    "aspectRatio": "3:4",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image46.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image47",
+    "response": 6,
+    "query": "ancient Hebrew Torah scroll sacred Hebrew text",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image47.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image48",
+    "response": 6,
+    "query": "golden table of showbread sacred loaves of bread tabernacle",
+    "aspectRatio": "1:1",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image48.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image49",
+    "response": 6,
+    "query": "golden seven branched menorah glowing olive oil lights tabernacle",
+    "aspectRatio": "4:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image49.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image50",
+    "response": 6,
+    "query": "twelve loaves showbread golden tabernacle table two stacks",
+    "aspectRatio": "4:3",
+    "source_widget": "AsyncImage",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image50.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image51",
+    "response": 6,
+    "query": "biblical Israel ancient farmland wheat barley fields sabbatical year",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image51.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image52",
+    "response": 6,
+    "query": "shofar ram horn biblical jubilee year",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image52.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  },
+  {
+    "id": "r6-image53",
+    "response": 6,
+    "query": "ancient Israel farming family vineyard inheritance illustration",
+    "aspectRatio": "5:4",
+    "source_widget": "AsyncImageGroup",
+    "status": "original_asset_unavailable",
+    "expected_path": "assets/chapter24/r6-image53.png",
+    "reason": "Original widget exposes a search query, but no resolved original image URL or attachment bytes."
+  }
+]

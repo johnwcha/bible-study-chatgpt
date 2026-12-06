@@ -1,0 +1,203 @@
+{
+  "passed": true,
+  "source_method": "Manual transcription from visible conversation. Continuation responses retained separately, including duplicates. No independent export byte comparison.",
+  "responses": [
+    {
+      "response": 1,
+      "file": "chapter24-response01.md",
+      "bytes": 13825,
+      "characters": 9473,
+      "sha256": "3b28babb8c1d50f354ebb254fb86debe531177b3eae1a09248dd4dd15101a8d3",
+      "first_line": "# 《利未記》第24章逐節研讀",
+      "last_line": "值得注意的是，啟示錄1:20明確將七個金燈臺解釋為七個教會；這與會幕中一座具有七盞燈的金燈臺有所不同，不能將兩者直接等同。",
+      "tables": 7,
+      "rendered_tables": 7,
+      "images": 11,
+      "svg": 1,
+      "layout_cards": 4,
+      "citations": 1
+    },
+    {
+      "response": 2,
+      "file": "chapter24-response02.md",
+      "bytes": 18287,
+      "characters": 12558,
+      "sha256": "01261adcc5560e4a54d43a12a39ecfb85205786a5c95922d6c3e2f56c09f7b7f",
+      "first_line": "### 6. Tim Hegg 的彌賽亞信仰觀點",
+      "last_line": "從文學結構上看，它們不是一次性的宗教奉獻，而是以色列持續生活在神面前的制度性表達。",
+      "tables": 8,
+      "rendered_tables": 8,
+      "images": 14,
+      "svg": 3,
+      "layout_cards": 6,
+      "citations": 3
+    },
+    {
+      "response": 3,
+      "file": "chapter24-response03.md",
+      "bytes": 22707,
+      "characters": 14224,
+      "sha256": "c41f777afc833372685c535d17120045c4240f9025919bbe46d01392a7400bb9",
+      "first_line": "---",
+      "last_line": "---",
+      "tables": 10,
+      "rendered_tables": 10,
+      "images": 4,
+      "svg": 3,
+      "layout_cards": 7,
+      "citations": 4
+    },
+    {
+      "response": 4,
+      "file": "chapter24-response04.md",
+      "bytes": 40757,
+      "characters": 26163,
+      "sha256": "33d413ace8d75020ca95ec67ed6aa333befbd2b486626eef7e4b28da5fe6fe64",
+      "first_line": "# 七、第17–21節：以眼還眼、公義與賠償",
+      "last_line": "第23章分別時間為聖，第24章強調在神面前的持續敬拜，第25章則將安息和盟約的原則應用到土地及整個以色列的社會經濟生活中。",
+      "tables": 17,
+      "rendered_tables": 17,
+      "images": 9,
+      "svg": 4,
+      "layout_cards": 11,
+      "citations": 2
+    },
+    {
+      "response": 5,
+      "file": "chapter24-response05.md",
+      "bytes": 8966,
+      "characters": 6173,
+      "sha256": "522752d028faf4088968b5cda1f19c2f01e4b0ec9b6a7b1d4e67dc634061b083",
+      "first_line": "繼續從《利未記》24:19開始，完成第19–23節的逐節研讀，以及全章的總結、彌賽亞猶太註釋和小組討論問題。",
+      "last_line": "---",
+      "tables": 4,
+      "rendered_tables": 4,
+      "images": 0,
+      "svg": 2,
+      "layout_cards": 6,
+      "citations": 0
+    },
+    {
+      "response": 6,
+      "file": "chapter24-response06.md",
+      "bytes": 26519,
+      "characters": 17043,
+      "sha256": "6d0ce389fd5efe7df717a08e4f60c1b708726172189b8cd3df9c50eaf08423cd",
+      "first_line": "## 4. 利未記與古代巴比倫法律的比較",
+      "last_line": "第23章將時間分別為聖，第24章將敬拜與公義連結起來，第25章則進一步把神的聖潔與安息原則應用到土地、財富、自由及整個社會的經濟秩序。",
+      "tables": 14,
+      "rendered_tables": 14,
+      "images": 15,
+      "svg": 1,
+      "layout_cards": 5,
+      "citations": 1
+    }
+  ],
+  "verses": 23,
+  "tables": 60,
+  "svg_diagrams": [
+    {
+      "response": 1,
+      "file": "diagram-24-1.svg",
+      "sha256": "85000922a8a3130bf90406870f845f3ae3226235e133c57adf2f19884a3b535c"
+    },
+    {
+      "response": 2,
+      "file": "diagram-24-2.svg",
+      "sha256": "beecf4da2990cc59401b1fc4120c5b1168b2b79924eb1a42d732608eae7179f6"
+    },
+    {
+      "response": 2,
+      "file": "diagram-24-3.svg",
+      "sha256": "96b6e93d57127925e688b581e93a063772c1a60df16902ade7ce61a1079cc46c"
+    },
+    {
+      "response": 2,
+      "file": "diagram-24-4.svg",
+      "sha256": "3851a4547b6c99d55133c8497bb1a4ce98acdff8296d054146cc096b17e51830"
+    },
+    {
+      "response": 3,
+      "file": "diagram-24-5.svg",
+      "sha256": "7653ffb116944ebf4c086a1c67b30b9faaa30a900f5a49df6d9c26f4b1d8bbbc"
+    },
+    {
+      "response": 3,
+      "file": "diagram-24-6.svg",
+      "sha256": "91d8ad87c8c71c36ce1396e18d88d601bb120d7ef3c03ee8d869b8e0ba0a8574"
+    },
+    {
+      "response": 3,
+      "file": "diagram-24-7.svg",
+      "sha256": "84a1c992992afa40c868ab88e27f40e8fd1d4802e4f21e479843540fb3fd0499"
+    },
+    {
+      "response": 4,
+      "file": "diagram-24-8.svg",
+      "sha256": "1c84a6a149db585d25b8fddd52f91f71bb9fecb6ef710f20590e3a9744fce81b"
+    },
+    {
+      "response": 4,
+      "file": "diagram-24-9.svg",
+      "sha256": "05413591af1d5deeb34cb70001e1a025d73519d2a2ba7fe9f7cd88b74c53b88b"
+    },
+    {
+      "response": 4,
+      "file": "diagram-24-10.svg",
+      "sha256": "32c2f2b8a5c2e7ca6f95bcb83fa05a2befbc945dcae8ba75a0d699b7eeb1be9c"
+    },
+    {
+      "response": 4,
+      "file": "diagram-24-11.svg",
+      "sha256": "19114b910d7b93d3c46b4301f771b68eb3a8815e292fef7e9911a434df729a5c"
+    },
+    {
+      "response": 5,
+      "file": "diagram-24-12.svg",
+      "sha256": "9bfe67adf05a8492f1a6a5e1af255d10eaa8b13fea188d127e1c13822702c9ae"
+    },
+    {
+      "response": 5,
+      "file": "diagram-24-13.svg",
+      "sha256": "17e159cbde686aaf533ed40e26f6355fa88655fda78e9c14ae074dfc0e39be79"
+    },
+    {
+      "response": 6,
+      "file": "diagram-24-14.svg",
+      "sha256": "9f2a7602f744aa8db546f8026bd814773f2972d662ae7dcba0b75bdd21bb363f"
+    }
+  ],
+  "layout_cards": 39,
+  "image_slots": 53,
+  "bundled_original_images": 0,
+  "citation_widgets": 11,
+  "source_sha256": "c7a06552e7d93a5333aa029c24685104baa8243dc1c153cfe24c71d9a9e0a70b",
+  "retained_chapters": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    19,
+    20,
+    21,
+    22
+  ],
+  "browser_preview": "not_performed",
+  "limitations": [
+    "Original search-widget image bytes and resolved URLs are unavailable; placeholders retain every original query.",
+    "No independent source-export byte comparison.",
+    "Browser preview not performed."
+  ]
+}

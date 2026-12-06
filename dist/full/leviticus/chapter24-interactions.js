@@ -1,0 +1,1 @@
+document.addEventListener('click',e=>{if(e.target.matches('[data-reset]'))e.target.closest('section').querySelectorAll('input[type=checkbox]').forEach(x=>x.checked=false)});

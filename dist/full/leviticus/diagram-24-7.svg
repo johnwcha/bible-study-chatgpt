@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 246" width="100%">
+    <rect x="30" y="13" width="280" height="174" rx="18" fill="#BD9A62" fill-opacity=".08" stroke="#BD9A62" stroke-width="2" stroke-dasharray="6 4"></rect>
+    <rect x="102" y="38" width="136" height="113" rx="12" fill="#BD9A62" fill-opacity=".15" stroke="#BD9A62"></rect>
+    <rect x="136" y="64" width="68" height="37" fill="#BA925B" stroke="#927344"></rect>
+    <path d="M136 64 L170 46 L204 64" fill="#977243"></path>
+    <text x="170" y="86" fill="#35260F" text-anchor="middle" font-size="12">會幕</text>
+    <text x="170" y="132" fill="currentColor" text-anchor="middle" font-size="11">利未人與祭司</text>
+    
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M51 45 l-10 15 h20 z"></path>
+        </g>
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M51 82 l-10 15 h20 z"></path>
+        </g>
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M51 119 l-10 15 h20 z"></path>
+        </g>
+      
+    
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M75 45 l-10 15 h20 z"></path>
+        </g>
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M75 82 l-10 15 h20 z"></path>
+        </g>
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M75 119 l-10 15 h20 z"></path>
+        </g>
+      
+    
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M252 45 l-10 15 h20 z"></path>
+        </g>
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M252 82 l-10 15 h20 z"></path>
+        </g>
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M252 119 l-10 15 h20 z"></path>
+        </g>
+      
+    
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M276 45 l-10 15 h20 z"></path>
+        </g>
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M276 82 l-10 15 h20 z"></path>
+        </g>
+      
+        <g fill="#AF956E" stroke="#8D7758" stroke-width=".8">
+          <path d="M276 119 l-10 15 h20 z"></path>
+        </g>
+      
+    
+    <text x="170" y="175" fill="currentColor" font-size="12" text-anchor="middle">以色列營內</text>
+    <path d="M170 189 V215 M164 208 L170 215 L176 208" fill="none" stroke="#C15F4D" stroke-width="2"></path>
+    <text x="170" y="238" font-size="13" text-anchor="middle" fill="#C15F4D">營外：執行判決</text>
+  </svg>
