@@ -1,0 +1,39 @@
+{
+  "responses": [
+    {
+      "response": 1,
+      "message_id": "2165bd23-96a0-4088-8eba-f4957dacab5c",
+      "source_html_bytes": 777464,
+      "source_sha256": "80e4235be1445c795c4ca3ec0fb35e79a1d4c381661663b8808b48ec68b076ba",
+      "tables": 35,
+      "rendered_tables": 35,
+      "first_heading": "《利未記》第23章逐節研讀",
+      "last_text": "經獻了節期祭物便取消安息日規定的附加祭物。\n\n第39節——住棚節是收藏節\n希伯來文\n\nבְּאָסְפְּכֶם אֶת־תְּבוּאַת הָאָרֶץ\n\n當你們收藏土地的出產時。\n\n住棚節另一個名稱是：\n\nחַג הָאָסִף\n\nChag HaAsif",
+      "method": "Read-only DOM capture in 50k-character chunks; source HTML preserved unchanged; Markdown is a rendering conversion."
+    },
+    {
+      "response": 2,
+      "message_id": "bc2d9514-78b2-46f1-96f2-64552e960f7f",
+      "source_html_bytes": 627799,
+      "source_sha256": "a0a384eeaa4501260a5c4536198af75af0cb5318b2191e7c97300cae2c3b4999",
+      "tables": 17,
+      "rendered_tables": 17,
+      "first_heading": "《利未記》第23章逐節研讀（續）",
+      "last_text": "樂\n\n利未記23章將神的救贖歷史融入以色列人的生活時間表，使他們不僅在聖所敬拜神，也能在工作、休息、收割、飲食、家庭生活及每年的節期中認識神。\n\n神不僅要求百姓將人、地方及物品分別為聖，也要求他們將時間分別為聖。\n\n利未記第23章第1–44節逐節研讀已全部完成",
+      "method": "Read-only DOM capture in 50k-character chunks; source HTML preserved unchanged; Markdown is a rendering conversion."
+    }
+  ],
+  "verses": 44,
+  "tables": 52,
+  "image_occurrences": 121,
+  "bundled_asset_files": 54,
+  "missing_image_occurrences": 67,
+  "svg_diagrams": 12,
+  "limitations": [
+    "Original main reply in source page ends at Chag HaAsif in verse 39; continuation retains verses 39–44 and references.",
+    "Rendered HTML is the captured source; original authoring markup is not exported by the page. Markdown is derived.",
+    "Interactive controls archived as static initial state.",
+    "Not all original image bytes available. Missing images are explicitly listed.",
+    "Browser preview of resulting reader not performed."
+  ]
+}

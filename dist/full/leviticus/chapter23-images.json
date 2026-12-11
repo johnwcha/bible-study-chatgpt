@@ -1,0 +1,957 @@
+[
+  {
+    "response": 1,
+    "slot": 1,
+    "alt": "Radware Block Page",
+    "source_url": "https://images.openai.com/static-rsc-4/PibDdSOQEleKPK-pjfgZ8vVvFlSFewIfhlAOo8mwxK1-8i-PTmmRLoUpTcyiaT1p4SF_tcGBiqHuA7rNXky0gJ445GgUevPvsAq8scxj3aLoPcG8m5jXBJ4VVgKEzqDQyeja4OoGua50NhMbyyScI0zYVw4NhnEsa8syXbyr0k0?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/3d831928f3bf3444.jpg",
+    "sha256": "aa03e5862abb18467dfe9b50e56c746058b3e3281007cff9d1c633c6ecef69f5"
+  },
+  {
+    "response": 1,
+    "slot": 2,
+    "alt": "Univers Torah - Dossier : Le sens profond du compte du 'Omer",
+    "source_url": "https://images.openai.com/static-rsc-4/ffMpai9_Uv2HpazOhpCF6apvXYj5BDPtabvpCsYM5FByH-m4wtFCF3VeQzIrDH9h8uzLkNbj9eWq48yquYN4ODbjoOEqrJNVcSkxy2GwVM3eNXk_sgOi-rMN1pP9mN4IL6yGyu6qrcLulNHLEagSijo6wCok_JObA1URiS6DoAk?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/bdc4dfb2dc6e4353.jpg",
+    "sha256": "c876e838f7cba0265631ffdd7a0421f5ab412453c54205e26195342f57923954"
+  },
+  {
+    "response": 1,
+    "slot": 3,
+    "alt": "How do I know if a shofar is high-quality or just a souvenir? | Israel-Catalog.com",
+    "source_url": "https://images.openai.com/static-rsc-4/jerCHBrY-2SkNU-fpUJSs4aiufmq9cKkFBmLa63SZ49MoRQBG9XBcbxUv5Dl-V4WIB3kv-4svgUJ1GJNd4Y-lBIHcGvqGDNzjq0tdQvFqylze1dHVdSo0cSQhoQKt6ANcOX-lptg3SumX-_1wKQeT11ZiBUG4_fm9z6Sad2FinE?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/48769cf1d90ca6de.jpg",
+    "sha256": "3819572cda61bde841ad12a62bb65c100d36fa981858503cdc52070110a4e1c0"
+  },
+  {
+    "response": 1,
+    "slot": 4,
+    "alt": "French Actress Marina Vlady, Iconic ‘Princess of Cleves,’…",
+    "source_url": "https://images.openai.com/static-rsc-4/HHZlnkWWexf2qLE800PbSpK7ul14PvqTjciT4EyhWmnWtzs2Mcc4lpOh3KAa20D4ig8TAjq8qtE6c8pGtaClevP9lft6sJlaHA8ityTxTxhZ716gaEIbH6QaKvsYE-Ova5v3RYCoe0zcGyMbMbf8DFO5bTajfZa92QQGo5lJGxs?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/0ebb94401d4d1368.jpg",
+    "sha256": "a16c973b3584cb095020aad51cc27413f681872b7dccdb66020ea1a4e916a607"
+  },
+  {
+    "response": 1,
+    "slot": 5,
+    "alt": "",
+    "source_url": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(13%2C%2013%2C%2013)%22%20viewBox%3D%220%200%20340%20260%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cline%20x1%3D%22170%22%20y1%3D%22137%22%20x2%3D%22170%22%20y2%3D%2236%22%20stroke%3D%22%23a1a1aa%22%20stroke-width%3D%221.5%22%2F%3E%3Crect%20x%3D%22116%22%20y%3D%2211%22%20width%3D%22108%22%20height%3D%2250%22%20rx%3D%229%22%20fill%3D%22%2364748b%22%20fill-opacity%3D%220.12%22%20stroke%3D%22%2394a3b8%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%2233%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E8%81%96%E6%BD%94%E7%9A%84%E4%BA%BA%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%2250%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E7%A5%AD%E5%8F%B8%3C%2Ftext%3E%3Cline%20x1%3D%22170%22%20y1%3D%22137%22%20x2%3D%2262%22%20y2%3D%22100%22%20stroke%3D%22%23a1a1aa%22%20stroke-width%3D%221.5%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%2275%22%20width%3D%22108%22%20height%3D%2250%22%20rx%3D%229%22%20fill%3D%22%2364748b%22%20fill-opacity%3D%220.12%22%20stroke%3D%22%2394a3b8%22%2F%3E%3Ctext%20x%3D%2262%22%20y%3D%2297%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E8%81%96%E6%BD%94%E7%9A%84%E7%A9%BA%E9%96%93%3C%2Ftext%3E%3Ctext%20x%3D%2262%22%20y%3D%22114%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E8%81%96%E6%89%80%3C%2Ftext%3E%3Cline%20x1%3D%22170%22%20y1%3D%22137%22%20x2%3D%22278%22%20y2%3D%22100%22%20stroke%3D%22%23a1a1aa%22%20stroke-width%3D%221.5%22%2F%3E%3Crect%20x%3D%22224%22%20y%3D%2275%22%20width%3D%22108%22%20height%3D%2250%22%20rx%3D%229%22%20fill%3D%22%2364748b%22%20fill-opacity%3D%220.12%22%20stroke%3D%22%2394a3b8%22%2F%3E%3Ctext%20x%3D%22278%22%20y%3D%2297%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E8%81%96%E6%BD%94%E7%9A%84%E7%89%A9%E5%93%81%3C%2Ftext%3E%3Ctext%20x%3D%22278%22%20y%3D%22114%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E7%A5%AD%E7%89%A9%3C%2Ftext%3E%3Cline%20x1%3D%22170%22%20y1%3D%22137%22%20x2%3D%2274%22%20y2%3D%22213%22%20stroke%3D%22%23a1a1aa%22%20stroke-width%3D%221.5%22%2F%3E%3Crect%20x%3D%2220%22%20y%3D%22188%22%20width%3D%22108%22%20height%3D%2250%22%20rx%3D%229%22%20fill%3D%22%2364748b%22%20fill-opacity%3D%220.12%22%20stroke%3D%22%2394a3b8%22%2F%3E%3Ctext%20x%3D%2274%22%20y%3D%22210%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E8%81%96%E6%BD%94%E7%9A%84%E7%94%9F%E6%B4%BB%3C%2Ftext%3E%3Ctext%20x%3D%2274%22%20y%3D%22227%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E5%80%AB%E7%90%86%3C%2Ftext%3E%3Cline%20x1%3D%22170%22%20y1%3D%22137%22%20x2%3D%22266%22%20y2%3D%22213%22%20stroke%3D%22%23a1a1aa%22%20stroke-width%3D%221.5%22%2F%3E%3Crect%20x%3D%22212%22%20y%3D%22188%22%20width%3D%22108%22%20height%3D%2250%22%20rx%3D%229%22%20fill%3D%22%23b45309%22%20fill-opacity%3D%220.95%22%20stroke%3D%22%23b45309%22%2F%3E%3Ctext%20x%3D%22266%22%20y%3D%22210%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22white%22%3E%E8%81%96%E6%BD%94%E7%9A%84%E6%99%82%E9%96%93%3C%2Ftext%3E%3Ctext%20x%3D%22266%22%20y%3D%22227%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22white%22%3E%E5%AE%89%E6%81%AF%E6%97%A5%E8%88%87%E7%AF%80%E6%9C%9F%3C%2Ftext%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%22138%22%20r%3D%2242%22%20fill%3D%22%2364748b%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.5%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%22134%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%20font-size%3D%2214%22%20font-weight%3D%22bold%22%3E%E8%80%B6%E5%92%8C%E8%8F%AF%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22151%22%20fill%3D%22white%22%20text-anchor%3D%22middle%22%20font-size%3D%2212%22%3E%E6%98%AF%E8%81%96%E6%BD%94%E7%9A%84%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "status": "bundled_original_svg",
+    "file": "assets/chapter23/diagram-702cb29834647b3e.svg",
+    "sha256": "702cb29834647b3ec76f81f96061614b1b80186313ec53643d8cd6ae9b114ab7"
+  },
+  {
+    "response": 1,
+    "slot": 6,
+    "alt": "",
+    "source_url": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(13%2C%2013%2C%2013)%22%20viewBox%3D%220%200%20340%20337%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpath%20d%3D%22M%20150.84739066241346%2088.52148885460895%20L%20141.52990503872272%2053.748159108202486%20A%20110%20110%200%200%201%20198.47009496127728%2053.748159108202486%20L%20189.15260933758654%2088.52148885460895%20A%2074%2074%200%200%200%20150.84739066241346%2088.52148885460895%20Z%22%20fill%3D%22%2316a34a%22%20fill-opacity%3D%220.8%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%2272%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22white%22%3E1%E6%9C%88%3C%2Ftext%3E%3Cpath%20d%3D%22M%20189.15260933758654%2088.52148885460895%20L%20198.47009496127728%2053.748159108202486%20A%20110%20110%200%200%201%20247.78174593052023%2082.21825406947978%20L%20222.3259018078045%20107.67409819219549%20A%2074%2074%200%200%200%20189.15260933758654%2088.52148885460895%20Z%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.17%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22216%22%20y%3D%2284.32566285183165%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E2%E6%9C%88%3C%2Ftext%3E%3Cpath%20d%3D%22M%20222.3259018078045%20107.67409819219549%20L%20247.78174593052023%2082.21825406947978%20A%20110%20110%200%200%201%20276.25184089179754%20131.52990503872272%20L%20241.47851114539105%20140.84739066241346%20A%2074%2074%200%200%200%20222.3259018078045%20107.67409819219549%20Z%22%20fill%3D%22%2316a34a%22%20fill-opacity%3D%220.8%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22249.67433714816838%22%20y%3D%22118%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22white%22%3E3%E6%9C%88%3C%2Ftext%3E%3Cpath%20d%3D%22M%20241.47851114539105%20140.84739066241346%20L%20276.25184089179754%20131.52990503872272%20A%20110%20110%200%200%201%20276.25184089179754%20188.47009496127728%20L%20241.47851114539105%20179.15260933758654%20A%2074%2074%200%200%200%20241.47851114539105%20140.84739066241346%20Z%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.17%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22262%22%20y%3D%22164%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E4%E6%9C%88%3C%2Ftext%3E%3Cpath%20d%3D%22M%20241.47851114539105%20179.15260933758654%20L%20276.25184089179754%20188.47009496127728%20A%20110%20110%200%200%201%20247.78174593052023%20237.78174593052023%20L%20222.3259018078045%20212.3259018078045%20A%2074%2074%200%200%200%20241.47851114539105%20179.15260933758654%20Z%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.17%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22249.67433714816838%22%20y%3D%22210%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E5%E6%9C%88%3C%2Ftext%3E%3Cpath%20d%3D%22M%20222.3259018078045%20212.3259018078045%20L%20247.78174593052023%20237.78174593052023%20A%20110%20110%200%200%201%20198.47009496127728%20266.25184089179754%20L%20189.15260933758654%20231.47851114539105%20A%2074%2074%200%200%200%20222.3259018078045%20212.3259018078045%20Z%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.17%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22216%22%20y%3D%22243.67433714816835%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E6%E6%9C%88%3C%2Ftext%3E%3Cpath%20d%3D%22M%20189.15260933758654%20231.47851114539105%20L%20198.47009496127728%20266.25184089179754%20A%20110%20110%200%200%201%20141.52990503872272%20266.25184089179754%20L%20150.84739066241346%20231.47851114539105%20A%2074%2074%200%200%200%20189.15260933758654%20231.47851114539105%20Z%22%20fill%3D%22%23d97706%22%20fill-opacity%3D%220.8%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%22256%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22white%22%3E7%E6%9C%88%3C%2Ftext%3E%3Cpath%20d%3D%22M%20150.84739066241346%20231.47851114539105%20L%20141.52990503872272%20266.25184089179754%20A%20110%20110%200%200%201%2092.21825406947978%20237.78174593052023%20L%20117.67409819219549%20212.3259018078045%20A%2074%2074%200%200%200%20150.84739066241346%20231.47851114539105%20Z%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.17%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22124.00000000000003%22%20y%3D%22243.67433714816838%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E8%E6%9C%88%3C%2Ftext%3E%3Cpath%20d%3D%22M%20117.67409819219549%20212.3259018078045%20L%2092.21825406947978%20237.78174593052023%20A%20110%20110%200%200%201%2063.7481591082025%20188.4700949612773%20L%2098.52148885460895%20179.15260933758657%20A%2074%2074%200%200%200%20117.67409819219549%20212.3259018078045%20Z%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.17%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%2290.32566285183164%22%20y%3D%22210%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E9%E6%9C%88%3C%2Ftext%3E%3Cpath%20d%3D%22M%2098.52148885460895%20179.15260933758657%20L%2063.7481591082025%20188.4700949612773%20A%20110%20110%200%200%201%2063.74815910820247%20131.52990503872277%20L%2098.52148885460893%20140.8473906624135%20A%2074%2074%200%200%200%2098.52148885460895%20179.15260933758657%20Z%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.17%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%2278%22%20y%3D%22164%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E10%E6%9C%88%3C%2Ftext%3E%3Cpath%20d%3D%22M%2098.52148885460893%20140.8473906624135%20L%2063.74815910820247%20131.52990503872277%20A%20110%20110%200%200%201%2092.21825406947976%2082.21825406947978%20L%20117.67409819219547%20107.67409819219549%20A%2074%2074%200%200%200%2098.52148885460893%20140.8473906624135%20Z%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.17%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%2290.32566285183165%22%20y%3D%22118%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E11%E6%9C%88%3C%2Ftext%3E%3Cpath%20d%3D%22M%20117.67409819219547%20107.67409819219549%20L%2092.21825406947976%2082.21825406947978%20A%20110%20110%200%200%201%20141.52990503872275%2053.748159108202486%20L%20150.8473906624135%2088.52148885460895%20A%2074%2074%200%200%200%20117.67409819219547%20107.67409819219549%20Z%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.17%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.5%22%2F%3E%3Ctext%20x%3D%22123.99999999999996%22%20y%3D%2284.32566285183167%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E12%E6%9C%88%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22143%22%20font-size%3D%2216%22%20text-anchor%3D%22middle%22%20font-weight%3D%22bold%22%20fill%3D%22currentColor%22%3E%D7%9E%D7%95%D6%B9%D7%A2%D6%B2%D7%93%D6%B4%D7%99%D7%9D%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22164%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3EMo'edim%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22184%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E7%A5%9E%E6%8C%87%E5%AE%9A%E7%9A%84%E6%99%82%E9%96%93%3C%2Ftext%3E%3Cline%20x1%3D%22170%22%20y1%3D%2250%22%20x2%3D%22170%22%20y2%3D%2230%22%20stroke%3D%22%2316a34a%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%2212%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22%2316a34a%22%20font-weight%3D%22bold%22%3E%E9%80%BE%E8%B6%8A%E7%AF%80%E3%83%BB%E7%84%A1%E9%85%B5%E7%AF%80%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%2225%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22%2316a34a%22%3E%E5%88%9D%E7%86%9F%E7%A6%BE%E6%8D%86%3C%2Ftext%3E%3Cpath%20d%3D%22M%20266%20105%20L%20280%2080%20L%20323%2080%22%20stroke%3D%22%2316a34a%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22331%22%20y%3D%2272%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%2316a34a%22%3E%E4%B8%83%E4%B8%83%E7%AF%80*%3C%2Ftext%3E%3Cline%20x1%3D%22170%22%20y1%3D%22270%22%20x2%3D%22170%22%20y2%3D%22286%22%20stroke%3D%22%23d97706%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%22302%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%20fill%3D%22%23d97706%22%20font-weight%3D%22bold%22%3E%E5%90%B9%E8%A7%92%E6%97%A5%E3%83%BB%E8%B4%96%E7%BD%AA%E6%97%A5%E3%83%BB%E4%BD%8F%E6%A3%9A%E7%AF%80%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22320%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22currentColor%22%3E%E7%AC%AC%E5%85%AB%E6%97%A5%E8%81%96%E6%9C%83%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "status": "bundled_original_svg",
+    "file": "assets/chapter23/diagram-2297639c9f5f1fe1.svg",
+    "sha256": "2297639c9f5f1fe18fe5d10da93d43615b919215d0542e6d83cea29c108ea08c"
+  },
+  {
+    "response": 1,
+    "slot": 7,
+    "alt": "基道 BOOKFINDER - 吹響得贖的號角：以色列的秋季節期 （吹角節、贖罪日和住棚節）",
+    "source_url": "https://images.openai.com/static-rsc-4/L9iXVhJwiJdpvOshXnKeHFpf6KflCgKrOf3XufKlLvEFlgWQsMryqspxLZxXXPKyZulONHyqVJlPGYkHTXZWXbLKUWl-VXWzTMc6DdjtaY7FF5WtvhLi4q9-3MZpRzXCIDOGF4U-cMRS2qrKYBqLDEaEfh3gdWeu-4lh5MyQicE?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/6633e3dd126847f7.jpg",
+    "sha256": "2d83555958ed83d0c47fdf8c4891636276bf86ee3a21e11c25aa888b40032adb"
+  },
+  {
+    "response": 1,
+    "slot": 8,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://chosenpeople.com&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 1,
+    "slot": 9,
+    "alt": "Passover\n– Messianic Jewish Publishers",
+    "source_url": "https://images.openai.com/static-rsc-4/5khsDR8v2qAeJCDCP1dW7clcCgDEzi3Braw5YKwwszVNCH8rjIRS0wDy95yN3go2gU5_uGB9SdKSmWxJZ1V3qo-I4cXX7xRyMT2UBIRNGPIfcAc07ggPoAA8GEkG5VHxYqOzZtE3CBqI3VsJsxBGIiYcqjdTNHYRND37pME6f90?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/26aa3df7788f77fd.jpg",
+    "sha256": "9dd81a3a1a17d367021e33ff9af02d2761a22f1cf54da2da278b5e1b519e6770"
+  },
+  {
+    "response": 1,
+    "slot": 10,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://www.messianicjewish.net&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 1,
+    "slot": 11,
+    "alt": "Tim Hegg",
+    "source_url": "https://images.openai.com/static-rsc-4/8mG1xbmQfyoIOweQK1ekMkumPqjY0MqHzFqBRnMBs_X11i-TQzuZTLe4Sv3bbFnPMqcaOQ8VcVf6nLBOcTvKviFJQ0j5-U_7KILKrqr_l1Hz0fYL3ej0KjUG6svIVDyUN4TJshQgvjIVi9eFpkRXZVzWHKJSs1Acv-ghyP_RKbk?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 1,
+    "slot": 12,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://torahresource.com&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 1,
+    "slot": 13,
+    "alt": "Exodus 27:18 Devotional: The Sacred Space: Lessons from the Court of the Tabernacle | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/5aEwP7riR0wCx66zX-OglN3AErLJuzd5AkwV-3Qc__cILjb1srtC-ZCg_Rg58HxG-ITa3aGQNW-XdfLgroRKT1_57M0Gu8wyum2YwyCc9GSIe5VNCFHTi5mc4vRi9TVS6EfsP82Sor5PhWT195y8tfC0WiogQFhX08c57Ftwj0I?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/eae391ba4f4fde20.jpg",
+    "sha256": "cdfbdc5a95d0f166c78196ca13144327e1257d7a6e94169903ce77199620f6a1"
+  },
+  {
+    "response": 1,
+    "slot": 14,
+    "alt": "Neuroscience research finds a great reason to observe Shabbat",
+    "source_url": "https://images.openai.com/static-rsc-4/uDdCVYnFnwie_xUw-VQuXTGqpnvBZCZpLhZvpDCJKKlrc2vCM5mIwmz5ZzeqxpJShvntPsEJQm0JQM84Awvq-gj4qqkvRNK02PKiooRcSc9rjWS9R9lXJhcnz2olq3JxAjl23XYoDCGfEZnb3B9jm5LtTKpS4najk-m4yoyMNlA?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/9624777a06dfc4bc.jpg",
+    "sha256": "e3047ec3020d422e2af4425291b929c8204be76c56698e6d3f8f095ab9787f33"
+  },
+  {
+    "response": 1,
+    "slot": 15,
+    "alt": "Judaica Square — Lakewood's Largest Seforim & Judaica Store",
+    "source_url": "https://images.openai.com/static-rsc-4/qVKEQqkA8WT-D9TasObW6509WPbxMxiaLmNP61WaLkOKbXtxLr3HyF0J5st08IjLOOH5mv-DPJqOzgHBTGnH0hcvV_Xj8DNlZuHfjb8v08a0CC9EVFhqdEiN9WPO58_tQ9xveans4NlNbLDWTgnljelNOBdrIjHqBMysg0D1SXc?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/d5faedbcddc4e6a2.jpg",
+    "sha256": "c62480d72f10437014793326e68e4dbf92911f4c91d1b0822f929530fe69f3cc"
+  },
+  {
+    "response": 1,
+    "slot": 16,
+    "alt": "Шабат (Еврейская суббота) - традиции, день покоя, наслаждения и духовности, значение для еврейской идентичности",
+    "source_url": "https://images.openai.com/static-rsc-4/55A7-9powNsU0Fkmn-83l7F8tEo1MQuHI762fLrCdarSlIa8BLyH-thWsNQnylbmllIVzX1D-e6K0nJRLeIMwbzpNZEJ_er1wf4OrAOo8C0LhkKt3JTnRWAXC4c-FAO1Uur0beyJzOpU13d0lJFEvXT4EHtq4O8on4rNtRAfp1A?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/78ed30849e96aa3c.jpg",
+    "sha256": "c39f3a6a21a5ecf702af4eeb9daa6e194375ecf06be429753378c39af746211f"
+  },
+  {
+    "response": 1,
+    "slot": 17,
+    "alt": "Шаббат - священная суббота в иудаизме",
+    "source_url": "https://images.openai.com/static-rsc-4/rMLVDJO1vm6JDIaVq4MJA-xI_S_gaANqCHNeJimZvzGhP9zdcj-8wWQYo46xUww7nIgVKVh9O0TlYzxRikNrpTWPrChRjePp-wHMB91Br4K7gI1xGpZy1z3Oee7i0HWGXlw-zszfKgiUYOh2eAr0e7PHjxtNvCSYRQxz1WQjRog?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/9cd3f4afab258341.jpg",
+    "sha256": "7be5dc7362df811bebbecd9a2f53da87bc9da5ddeba06910ea9a00bf22679054"
+  },
+  {
+    "response": 1,
+    "slot": 18,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://www.messianicjewish.net&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 1,
+    "slot": 19,
+    "alt": "Blood on the Doorposts: A Rite of Passage Marking Israel’s Freedom - TheTorah.com",
+    "source_url": "https://images.openai.com/static-rsc-4/yy_FCGZpIKPLha_QczzJ3m7k5kCfx4qaM4pIOr0HLOU04T5Hlwp3HZFXi5AVhqi3ohbjqM4gjyqi31QmE8X1o0_I_iWOYtEkzovHL4xcuUOiA9Vj1pa8XamYTcwI99D5IDLSddzmG7TgmTlbRHGyCJsVSsy1wFpHAV94vaBOwUY?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/c609459d76bd0420.jpg",
+    "sha256": "13ff74b97064f43a4d864f8990602baa67668e68d495bd77e4d128b4b5693596"
+  },
+  {
+    "response": 1,
+    "slot": 20,
+    "alt": "Wetin Christians Fit Learn From Passover? — Watchtower ONLINE LIBRARY",
+    "source_url": "https://images.openai.com/static-rsc-4/8kjiWk0znbw4PhnZQDtdUsHrpy-13-xvS5JULQkMYTRExO-g9uSi1nIiMtC39MvPG6FFZNPQVJ7YQINpg1PEYUeSduta4ZnX3Zu-a8k7Mh6rm7_b5PvHPR6O4PyNBkLS4rYRslW6bWoveRxxgdEb5Ot7HZb7xvsymJNpBqlcSrI?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/92d6d9eafa5e2f14.jpg",
+    "sha256": "c8c682a62c7d06f95e9d9f885d356cf3de7bd5532401593853bc2c026f6a9889"
+  },
+  {
+    "response": 1,
+    "slot": 21,
+    "alt": "What Is on a Seder Plate? Everything to Know About the 6 Symbolic Items  | The Kitchn",
+    "source_url": "https://images.openai.com/static-rsc-4/CFlDD3u14ynpZTHqyr_3txIPGfupNN3lVu_jE0jev3HU0CgbiBw65_Z4GkmCaBVg-SFgLzJhpmVRElUGG9E4eONWxvbuGMFA4CrIS1XGgz5MC5QTF_Xj_4DiNcv6xTjmPlhHt7SM6jPAdZRiUPwuD1KDWcfUNzRHw2QtuKARWg4?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/67014b0d4f1d6bef.jpg",
+    "sha256": "ab22496db50fb46016fc2e6b89018ee4ca10860726273aade592c32be424d3f0"
+  },
+  {
+    "response": 1,
+    "slot": 22,
+    "alt": "Freshly baked, round sheets of shmura or watched unleavened bread or matzah at a bakery in Jerusalem prior to the observance of Passover in Israel.",
+    "source_url": "https://images.openai.com/static-rsc-4/GH3RmjFN3sdjUAZe27c7CJ7YXog3w-k9HR3HjH_ltMrxWLrobFG0OU7WFi9KW8JJgK_LSfbM5Guv6NzE7HpRp1uZYigWyxv-qbRwikYpry78SLfek7FS0ZMaWUMtRNiF1jZLCLGIQgzFCAAkYCaO--E5IJyFBTeP6jkt3kZgMlL85dmOAXgmD1FY3xnJiNOK?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/b1424aabb5f84ec6.jpg",
+    "sha256": "9c11f870a0a2d4787c5e04ff58e6f21c62375ae4c1e450ed85bdf93809b4758b"
+  },
+  {
+    "response": 1,
+    "slot": 23,
+    "alt": "What is the Omer and why do we count it? | Reform Judaism",
+    "source_url": "https://images.openai.com/static-rsc-4/pCb8BN8VRyW9O6S_oOyrGAMaw4O6cmIFvKCnSA5TpV90JyykYSGFsJLdhDMSwNmujH4Ze_cWHaXJYwv2Br2UXU6bz-F8GH9Wh-1dIAOpljDFA4GPxGGxp7i9AggUrHtZ-8IZIGeA-FKeHWphr1yCCYpt96pZv4mARsIibI_bbAw?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/0eae7968ef36bc69.jpg",
+    "sha256": "03987d3003182e134dd695497428762d781d9c8dad5e028a538d541ba5d5e967"
+  },
+  {
+    "response": 1,
+    "slot": 24,
+    "alt": "Field of ripe golden wheat against a blue sky",
+    "source_url": "https://images.openai.com/static-rsc-4/Dc33ct5z3fk8zVzFK8vsQafT_I0_Nl5O481cjo7015C-9RVWLIzSC3eV1huAspXrDR2SvblzGdgSMfuuV9jnUTd40uAev9HJGjmIFWyGt-TpQXLdMy00a-NHzM-_LyiC4HA3uYwILEDZPuCZ171IQjJZ6GcnOgzDOyftP9atq_po5LXIphQCfjb9by4W0mx3?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/481e262a59c09ecd.jpg",
+    "sha256": "0cc41f4c1b1983a5a5de1c9a779383b30ba1e7a95e46f450261b83b254404008"
+  },
+  {
+    "response": 1,
+    "slot": 25,
+    "alt": "",
+    "source_url": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(13%2C%2013%2C%2013)%22%20viewBox%3D%220%200%20340%20166%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%2215%22%20y%3D%2215%22%20width%3D%22310%22%20height%3D%22132%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%22.08%22%20rx%3D%2210%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2269%22%20r%3D%2212%22%20fill%3D%22%23a16207%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2243%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3E%E5%B0%BC%E6%95%A3%E6%9C%88%3C%2Ftext%3E%3Ctext%20x%3D%2260%22%20y%3D%22100%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%3E%E5%A4%A7%E9%BA%A5%E5%88%9D%E7%86%9F%3C%2Ftext%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%2269%22%20r%3D%2212%22%20fill%3D%22%23bca45f%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%2243%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3E%E4%BB%A5%E7%8F%A5%E6%9C%88%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22100%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%3E%E6%8C%81%E7%BA%8C%E6%94%B6%E5%89%B2%3C%2Ftext%3E%3Ccircle%20cx%3D%22280%22%20cy%3D%2269%22%20r%3D%2212%22%20fill%3D%22%2315803d%22%2F%3E%3Ctext%20x%3D%22280%22%20y%3D%2243%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3E%E8%A5%BF%E5%BD%8E%E6%9C%88%3C%2Ftext%3E%3Ctext%20x%3D%22280%22%20y%3D%22100%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%3E%E5%B0%8F%E9%BA%A5%E6%94%B6%E6%88%90%3C%2Ftext%3E%3Cpath%20d%3D%22M%2072%2069%20H158%20M182%2069%20H268%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%222%22%20stroke-dasharray%3D%224%203%22%2F%3E%3Cpath%20d%3D%22M60%20113%20V122%20H280%20V113%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.5%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%22139%22%20fill%3D%22currentColor%22%20text-anchor%3D%22middle%22%20font-size%3D%2212%22%3E%E5%BE%9E%20Omer%20%E5%A5%89%E7%8D%BB%E6%95%B8%E7%AE%97%E8%87%B3%E7%AC%AC%E4%BA%94%E5%8D%81%E5%A4%A9%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "status": "bundled_original_svg",
+    "file": "assets/chapter23/diagram-29d20f49ef7af358.svg",
+    "sha256": "29d20f49ef7af35827c64f574306ca093e7636adbd19924bca7d00785e1ea496"
+  },
+  {
+    "response": 1,
+    "slot": 26,
+    "alt": "What does Leviticus 23:15 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/VuVVimAyqN4MdsdtaMVWCMGwhWHbkdGLrFBoKqRcpIRHe6LQxnrLfXPJVizGMt3jAK9YVXLMgVbDyhfdyIzOJ5BuTavlujQR6WziyribpNPFbsSrzew0lIScWZnSTv-ASL9Yx79krKhMkLiXyVTlTqgmo_wFGkbflRGJEsDDxOo?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/d62b836df304569f.jpg",
+    "sha256": "88c9f16965b13b8829ddbac56a8c7f1b679ef74440b726a63ec51b97f80e377f"
+  },
+  {
+    "response": 1,
+    "slot": 27,
+    "alt": "What does Leviticus 23:12 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/QHfryAJQbWRGxWMXznr_w3C6D3CYlwdGXYG7GWsRwQVgPvuDYXB2tEn1SvWO0rS_yYmCJy-rBn0ErV4le3vnKU_fYw-bonIM6VUPqFX5cJWGyP_nW2eM_ETe56c8xDwymJ7B89Y0EImk_aorJPT3-gLgIGDxHXcTRnhM0ErNjak?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/f42bee21bb68198a.jpg",
+    "sha256": "c81110088cc34ee3d9ddbc0cd935dc18e937fa425e3a5da9c8a75b6263a41fdf"
+  },
+  {
+    "response": 1,
+    "slot": 28,
+    "alt": "What does Leviticus 23:11 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/r9Qfm9Kl7a2bYWcBLD9fJ1blkevai0ydiyAUEmydAUWwhRIP4SfDJISGrqYvY8qAJIX4CPhXGxsNU8BqJOJVYKprgAxVTI2abimjIN8qJNwi60rP2wRi4pOkCvFw3oUalqjsZ3TwlCmaygBlXlwSsdS2NORxiRWNAC9_BLuyR4g?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/6afa53fb16337095.jpg",
+    "sha256": "4f60fb8de99c595049acd609402ec7552d3fd5fa3db2c55852587b37251ad63c"
+  },
+  {
+    "response": 1,
+    "slot": 29,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://www.sefaria.org&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 1,
+    "slot": 30,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://torahresource.com&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 1,
+    "slot": 31,
+    "alt": "Feest van de Eersteling | Tov Idee",
+    "source_url": "https://images.openai.com/static-rsc-4/CLNhZhWhsCDx7uH3lSRxxYovrlfI90_7go53fjig_5fgCt6RzI_z3SlvfpPj1odvVPCtYAVc8n7Bb0KG-vMMkRt2Mu4z9mnDYz-Nn2TIGADKLmBFUTZMNdUwFOL6CguYVJF6jkFBLItszRD_iHhbGHVYQiAiLjGdpQnrLtZqsGw?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/d9ea20b0e7ffb86e.jpg",
+    "sha256": "874ca91df9bf0642d49b52d1a07ff2299947a7bd7c897ae043ab4678b32bb5a2"
+  },
+  {
+    "response": 1,
+    "slot": 32,
+    "alt": "Sheaf.",
+    "source_url": "https://images.openai.com/static-rsc-4/BkJ25qFUsO6HPYk4xeowkMq4yJ7nK1XmQT-C0RSAUKzhn3Y_Umw4tPwPWuYr45lok6HU4nj4WagFKIUbPTurhqVsgMRDHL9RchniQQYxr3qV22O1hrZu283QksIMpY38UUf5LoEzKYAQ1jl6pr3yE783wO7uy-FpVWLL3Yejfhn0qN8y0Ve_aSNBswiHpStN?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/a3b165602b1631a6.jpg",
+    "sha256": "8ec8df8891d6c04fe30a00553ed5b3bd30d4868d2292c1d9d7bd38a2b8098155"
+  },
+  {
+    "response": 1,
+    "slot": 33,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://voices.sefaria.org&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 1,
+    "slot": 34,
+    "alt": "Linga - ناموس الله الصالح",
+    "source_url": "https://images.openai.com/static-rsc-4/1FA66CY-MHbAPXuz5IE2QodwsMi_SqlTOK3bdV9oAlu-UI04a7gFnA2sgurh0pfM39qeOkuiXNW7VovCt0uGpqrzDA5Bz70zHiT3wbVd4emZVIoqd3EB4gLE9YtNWaH_qBH0-CtHERWZGreFHwhz2t7fp7sW2EvMIx7YoBNm9w0?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/b706a4bab6020ea3.jpg",
+    "sha256": "47bf7c051af54ac3e70495978eb776d66fcc1aa96a06f1fcefabc15354c5edbf"
+  },
+  {
+    "response": 1,
+    "slot": 35,
+    "alt": "Pentecost Sunday - Year A - The Hope and Power of Pentecost & “One Spirit, One Church” — Sunday 7pm Choir",
+    "source_url": "https://images.openai.com/static-rsc-4/Tm4AeABL6ESI3TlFYAGzMRw-vsZoHSQbrC0PNLIFS6EVwkgobnt7I9mVJ21gDvavesSizKNbgKtoD_WMZ0qAnNK3U6OCKanRoaT-WA8-imAuQ8hUd6yGxd6s8Yk0HiP-wMZf-2s3dxNP15L_tpowaiW33qWzWziY2GZmoVOGt7A?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/122086832e669a2b.jpg",
+    "sha256": "3210a21dd8b6cd9d021aa925ff3e62d4fdd3f1b5da852de1384fb392ec4123f8"
+  },
+  {
+    "response": 1,
+    "slot": 36,
+    "alt": "המראות והקולות מהר סיני: איורים של מתן תורה לאורך הדורות",
+    "source_url": "https://images.openai.com/static-rsc-4/QN8g7sPTEWDrWivLFpiEQttDa5aEam-OWwKi4Sk1LSjq1z2B6x3_jjxp5dT4mu9sUEsXWk8Hbr7pG-cneL-Q19pvhu6dgIzf0WRAK86ObuJNo919J7hp96TpDm8Q6PNwPkeBW1PtlxKlRrDrYqtlI40Z9pknOp7hPqcBMn8UrTY?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/7fb6497b30d09d1c.jpg",
+    "sha256": "a58d70ec35530b959ab912616941b0926154503be7e1e2815606dd3578bf96f4"
+  },
+  {
+    "response": 1,
+    "slot": 37,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://archive.chosenpeople.com&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 1,
+    "slot": 38,
+    "alt": "What does Leviticus 23:17 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/qsc9RAxs-O-vKSAt00_39idG3NXr9PKP9cTeLwek_zO-4G_Os5glR1QNHR_oinGvxiROxLDaNNEbasOyHaMn1XU2frrwWME_I7WK66Bn6Ayzr-vj9jmDoXJd6sa-wlywraY-8HNjg1aa2pdevsMU03lUl9wrAd5gKF2xQJp3PAs?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/4319fca05403b141.jpg",
+    "sha256": "03853f30ddb7df5a8a204fef58cfc943169877530338f097e3b2fe295322bc06"
+  },
+  {
+    "response": 1,
+    "slot": 39,
+    "alt": "הר הבית חדשות - בעקבות הנפת שתי הלחם בהר הבית: הרב ישראל אריאל במאמר מיוחד",
+    "source_url": "https://images.openai.com/static-rsc-4/wc2_U0JWTRCCqiBsb4w_BRxLNQtM4YOLldYp0MGin2o-bE6Z41yHKWkFj7zdXKPkvkDp7l7V7Boou94qsFq8r8QDNDPRuvCc-DShjGzda2Ha9iociwOEJBTM5XkOva8HQ2LHc-HOD9JxN8GvlAT3paaygN05J3TuTfdTxYeK3FM?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/e573446bd19d1751.jpg",
+    "sha256": "94c1c807638a946b7af7490a7ae9e2c835108c6df6a66f0bf5df2f266db82ec3"
+  },
+  {
+    "response": 1,
+    "slot": 40,
+    "alt": "Counting the Omer and the Feast of Shavuot | Revayah Paper Co",
+    "source_url": "https://images.openai.com/static-rsc-4/AL7GuI4fBzT9ZAJ0_9um8ucnrANenMt_kK5TIo7frwXCj-UjfxX-nqjokxt4dR-aqR3Eqs2Pq_P6OgXJ13wiwIgU6gr-OOVYeIXig8ipM0wm9-Pz13pFe4mMD9aSWvlK0Cef0LGJ8Mi-2bI9GLzB6g9chNLjvwdykxwN7Vkt5M8?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/7c0509c30bb0cb0f.jpg",
+    "sha256": "1596f767a0a184de57794033b1d359bdc4089df8192153779c53b37a91c96c9d"
+  },
+  {
+    "response": 1,
+    "slot": 41,
+    "alt": "What does Leviticus 23:22 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/dwxObBiEMWtKXmVLE8BTvCHZimnMgRfCR1UfzXCm_zGWva0YDYXFuorraQ6gnYZpOmvfnIa-5MS22GCubSxdmmdztnrRRZfA9hakJE631ykBC9OQeu1MsXR6hDw7p4jmStGs7t1Bq9x7zovQBtmRd8WfC1zmFyxUlOlzoX1-h-U?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/390b80ad379ea737.jpg",
+    "sha256": "ae70e1df2de8cf963de837123a62d074706a0b934cb0c609195bd6faf9a71075"
+  },
+  {
+    "response": 1,
+    "slot": 42,
+    "alt": "What does Ruth 2:15 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/ypBfhWBoYTYHeNLoMQfyiK8LVSCUX4dsvFrytiDEHByqZGMDFYQWVPg3xecEhxqoUxDMZMc_xuo96UXqYs1g2em9ASpQ3_wTXBPW5PTopdn14nTsEH27qiccMs1L6tvXsmkOfuq4oVUQbaRfpVHcTsO-Ack6efyX1DV3AvONaSo?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/cbc36faf6cbe4e98.jpg",
+    "sha256": "9a3f88b7e5445a4b875a3da015f7fcc285fc8dcc93f022c53a590fa2193fa29f"
+  },
+  {
+    "response": 1,
+    "slot": 43,
+    "alt": "Gerald Whitely: Leviticus 19:9,10",
+    "source_url": "https://images.openai.com/static-rsc-4/HMPrMnqnrAZZZORcjY2j9ze4QKjP31BMHNFSnYlXQCBBNgkXtKxPv82ry6EhjzAA5msnIbn2vxvR3CKRdkaVmoUjtRwIIEyjQfPXXbwLtoWBnGPVy3r9jYkryRWi-BWzAmi3jvRiG3XSh4ReQCjCNH0VPSQeav82-wUvq9v5WSI?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/6f8ede301b3ea8c6.jpg",
+    "sha256": "b8660270b05168b216f84c9aaf7e283b7dee635dfc337c97c5fdb28bb6b1a9f0"
+  },
+  {
+    "response": 1,
+    "slot": 44,
+    "alt": "",
+    "source_url": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(13%2C%2013%2C%2013)%22%20viewBox%3D%220%200%20340%20210%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%2212%22%20y%3D%2210%22%20width%3D%22316%22%20height%3D%22187%22%20rx%3D%228%22%20fill%3D%22%23d4a74b%22%20fill-opacity%3D%22.2%22%20stroke%3D%22%23b88727%22%2F%3E%3Cg%20transform%3D%22translate(36%2C30)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(36%2C62)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(36%2C94)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(36%2C126)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(36%2C158)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(64%2C30)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(64%2C62)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(64%2C94)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(64%2C126)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(64%2C158)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(92%2C30)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(92%2C62)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(92%2C94)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(92%2C126)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(92%2C158)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(120%2C30)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(120%2C62)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(120%2C94)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(120%2C126)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(120%2C158)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(148%2C30)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(148%2C62)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(148%2C94)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(148%2C126)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(148%2C158)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(176%2C30)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(176%2C62)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(176%2C94)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(176%2C126)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(176%2C158)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(204%2C30)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(204%2C62)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(204%2C94)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(204%2C126)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(204%2C158)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(232%2C30)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(232%2C62)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(232%2C94)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(232%2C126)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(232%2C158)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(260%2C30)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(260%2C62)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(260%2C94)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(260%2C126)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22translate(260%2C158)%22%3E%3Cpath%20d%3D%22M0%2024%20V3%20M0%2017%20L-6%2011%20M0%2012%20L6%206%20M0%207%20L-4%202%22%20stroke%3D%22%23b88727%22%20stroke-width%3D%221.8%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3Crect%20x%3D%2225%22%20y%3D%2224%22%20width%3D%22252%22%20height%3D%22133%22%20rx%3D%224%22%20fill%3D%22%23b88727%22%20fill-opacity%3D%22.14%22%20stroke%3D%22%23b88727%22%20stroke-dasharray%3D%225%203%22%2F%3E%3Crect%20x%3D%22282%22%20y%3D%2216%22%20width%3D%2239%22%20height%3D%22174%22%20fill%3D%22%2316803d%22%20fill-opacity%3D%22.25%22%20rx%3D%223%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%22164%22%20width%3D%22303%22%20height%3D%2226%22%20fill%3D%22%2316803d%22%20fill-opacity%3D%22.22%22%20rx%3D%223%22%2F%3E%3Crect%20x%3D%2269%22%20y%3D%2270%22%20width%3D%22167%22%20height%3D%2235%22%20rx%3D%225%22%20fill%3D%22%23785521%22%2F%3E%3Ctext%20x%3D%22152%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20fill%3D%22white%22%20font-size%3D%2213%22%3E%E7%94%B0%E4%B8%BB%E6%94%B6%E5%89%B2%E7%9A%84%E5%8D%80%E5%9F%9F%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22183%22%20text-anchor%3D%22middle%22%20fill%3D%22%23166534%22%20font-weight%3D%22bold%22%20font-size%3D%2212%22%3E%E7%95%99%E4%B8%8B%E7%94%B0%E8%A7%92%E7%B5%A6%E7%AA%AE%E4%BA%BA%E8%88%87%E5%AF%84%E5%B1%85%E8%80%85%3C%2Ftext%3E%3Ccircle%20cx%3D%2257%22%20cy%3D%22122%22%20r%3D%223%22%20fill%3D%22%23166534%22%2F%3E%3Ccircle%20cx%3D%22102%22%20cy%3D%22139%22%20r%3D%223%22%20fill%3D%22%23166534%22%2F%3E%3Ccircle%20cx%3D%22214%22%20cy%3D%22119%22%20r%3D%223%22%20fill%3D%22%23166534%22%2F%3E%3C%2Fsvg%3E",
+    "status": "bundled_original_svg",
+    "file": "assets/chapter23/diagram-177948ecca019ef6.svg",
+    "sha256": "177948ecca019ef67fb21e8986656c97aa988594c1a4e4e5ea3b7c8531329d87"
+  },
+  {
+    "response": 1,
+    "slot": 45,
+    "alt": "Jewish man in tallit blowing shofar outdoors. Rosh Hashanah celebration",
+    "source_url": "https://images.openai.com/static-rsc-4/D_BLJo21IbQcy1XlKNHb_kLoKQZMn_OD_ore2QDu_vwtoJ_Vi8QLp3nTuQ5z-Wbq0xq8ef74TQntALfKOoxdfXSV4BN1UeDlAnSYdOpSgj8z-7KbfajAufiJZh33rmkA-vC8iyB8sG6cFUOrZFGghhAbflUqkuHsH0pb_Uq-eV9QsAkfDRs6z4FxmyZpGDqu?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/2fafe164f6467726.jpg",
+    "sha256": "3fd46195c88e5309eb55266ab23fb1e0fc7d40ca88f331d9998eeeec77ad5924"
+  },
+  {
+    "response": 1,
+    "slot": 46,
+    "alt": "Biblical Jericho Shofar from Israel - Large Ram Horn - 18\"-22\"",
+    "source_url": "https://images.openai.com/static-rsc-4/QFBUkQ2vI-p-xC_1o5M3r2rgvbkpUss34nUn8OOc7-weHtUMyyHNqNTffKd3Ux0LCWQwvL79OGHqrwWYnAGP-39bKS31Uh6abCPsNwGJiZ6wP1c6wl9YDSLaT5e3lCiU5jwLzW6KTBw9yvpawFrdrtO8BsnHC1SJFiVqJjAmL6A?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/d00171d3b7ada718.jpg",
+    "sha256": "2b282391160d4b58ac2a449ee5768b22044faf692a42c266c5a2999083ec69b3"
+  },
+  {
+    "response": 1,
+    "slot": 47,
+    "alt": "Happy Rosh Hashanah, judaism, traditional autumn holiday in jewish culture and judaic new year conceptual idea with ram horn or shofar, jar of honey, apple and pomegranate isolated on wood background",
+    "source_url": "https://images.openai.com/static-rsc-4/j65BBwtWkplKTL6NFsMGM1l_Ln0x1jx5Hk3QGv1Qa1gux-SoWrpuY1NDwPsL6qNkZeRkmNoAT7ZtabNV0lHS0wmqYpuOlnKbIlJE07M7bF-5tiJ84wXUtuOMfaWb2fZSJ2tEvkvUk4fCjVYwpBaKjMapA3AxixlcsHMtrjzQglok-XxSgUdUai9MMF4lFGmy?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/66a17818ee3f419d.jpg",
+    "sha256": "f2efcab8e5956bbed12e51eb65270a0e24f70dc47111f5e28ea39123031c6e58"
+  },
+  {
+    "response": 1,
+    "slot": 48,
+    "alt": "20\"-22\" Classical Ram's Horn Shofar - Natural, Shofars, Judaica | Judaica Web Store",
+    "source_url": "https://images.openai.com/static-rsc-4/P4t9KZNux8gn0EaVKBEQ-G8zPRCJNZT_dcduJ1K_o3fciH9JqiAnEctLLxOvaWg_IYCbYRJnyVfLqMeWUalJNy9-huL1BANchEYdlTfzcX8QvIK3DqQJL6t5eZOMk8sqxssZlrQLvUYjsh-UwZr0ZGMeAmu6_tdAnOgHAtQC49o?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 1,
+    "slot": 49,
+    "alt": "O que é que você faz quando a trombeta toca?",
+    "source_url": "https://images.openai.com/static-rsc-4/HTwF6ZJYTAKPLCOactR_j7wMNfgF88qByGpKG5t6XBaXB5A1D0RC4_898-9N1E8BRcIWen7zyZRObqxhas55Q8bcQZCibbkyi36_nN8oIE4b2pOJlk2rq1xJSBCe-lnD53ju8w8sqJu5CguX7RmoW4FkzY_iEwDHohSHeOngD80?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/d71656babba635c3.jpg",
+    "sha256": "c94995c38af64d4cc63d397edaeff7488ecc8d8dc1cca021bf2ceea6e979111a"
+  },
+  {
+    "response": 1,
+    "slot": 50,
+    "alt": "",
+    "source_url": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(13%2C%2013%2C%2013)%22%20viewBox%3D%220%200%20280%2026%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cline%20x1%3D%220%22%20y1%3D%2213%22%20x2%3D%22280%22%20y2%3D%2213%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.3%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%226%22%20width%3D%22204%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3C%2Fsvg%3E",
+    "status": "bundled_original_svg",
+    "file": "assets/chapter23/diagram-f8dcbc6dd2dea54a.svg",
+    "sha256": "f8dcbc6dd2dea54aa3060daea4df5fdd54dddb8a7d4884eaafb3e475c4f52fa5"
+  },
+  {
+    "response": 1,
+    "slot": 51,
+    "alt": "",
+    "source_url": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(13%2C%2013%2C%2013)%22%20viewBox%3D%220%200%20280%2026%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cline%20x1%3D%220%22%20y1%3D%2213%22%20x2%3D%22280%22%20y2%3D%2213%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.3%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3Crect%20x%3D%2281%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3Crect%20x%3D%22154%22%20y%3D%226%22%20width%3D%2252%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3C%2Fsvg%3E",
+    "status": "bundled_original_svg",
+    "file": "assets/chapter23/diagram-625f5c7e1b586668.svg",
+    "sha256": "625f5c7e1b586668616a5a07849f43b1f7baa3034360c3dda323c06efc01839a"
+  },
+  {
+    "response": 1,
+    "slot": 52,
+    "alt": "",
+    "source_url": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(13%2C%2013%2C%2013)%22%20viewBox%3D%220%200%20280%2026%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cline%20x1%3D%220%22%20y1%3D%2213%22%20x2%3D%22280%22%20y2%3D%2213%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.3%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%226%22%20width%3D%2212%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3Crect%20x%3D%2231%22%20y%3D%226%22%20width%3D%2212%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3Crect%20x%3D%2254%22%20y%3D%226%22%20width%3D%2212%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3Crect%20x%3D%2277%22%20y%3D%226%22%20width%3D%2212%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3Crect%20x%3D%22100%22%20y%3D%226%22%20width%3D%2212%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3Crect%20x%3D%22123%22%20y%3D%226%22%20width%3D%2212%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3Crect%20x%3D%22146%22%20y%3D%226%22%20width%3D%2212%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3Crect%20x%3D%22169%22%20y%3D%226%22%20width%3D%2212%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3Crect%20x%3D%22192%22%20y%3D%226%22%20width%3D%2212%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3C%2Fsvg%3E",
+    "status": "bundled_original_svg",
+    "file": "assets/chapter23/diagram-efb90f666982ed2f.svg",
+    "sha256": "efb90f666982ed2f6ddac70fb6ff2a4b8d4305adf6da95afc5a41ad2107a74ab"
+  },
+  {
+    "response": 1,
+    "slot": 53,
+    "alt": "",
+    "source_url": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(13%2C%2013%2C%2013)%22%20viewBox%3D%220%200%20280%2026%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cline%20x1%3D%220%22%20y1%3D%2213%22%20x2%3D%22280%22%20y2%3D%2213%22%20stroke%3D%22%2394a3b8%22%20stroke-opacity%3D%22.3%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%226%22%20width%3D%22260%22%20height%3D%2214%22%20rx%3D%223%22%20fill%3D%22%23b88727%22%2F%3E%3C%2Fsvg%3E",
+    "status": "bundled_original_svg",
+    "file": "assets/chapter23/diagram-8e9287228f48d87c.svg",
+    "sha256": "8e9287228f48d87ca332626a8951487ce477084dc433da00701e6edd83570e81"
+  },
+  {
+    "response": 1,
+    "slot": 54,
+    "alt": "What does Leviticus 16:24 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/vFbiKKK70xLSWayUSspKClluWv6k1REJu8H0Hf6ccSPGqjDC2aFTxHwEGstRir_XQ6H9koexoWCjeyBvQrJ-TUYWtdLMozJOXmPzhTPPmE5crzX6-3Gd29wRL2MD8WtfLeqs4CqYmO8JtKwRhhQf91FgvTuz7Kauhu8d_bJSvtQ?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/6f4a334b38e3cbac.jpg",
+    "sha256": "12ad23090dc15a68fa743a40658ab9e1e12fcf13d0f2974e6cc5a4b2c389bb8e"
+  },
+  {
+    "response": 1,
+    "slot": 55,
+    "alt": "“The LORD Spoke to Moses” – Does God Speak? - TheTorah.com",
+    "source_url": "https://images.openai.com/static-rsc-4/EVsYvzxch6PeAp2maXR-1UqB7e9qsS1RmBBpgJFGlqtBBzYe87NgjNLOA_xLmNHPglXKPQuZG6ReEKaxjGOeVr7ZIqfT_mRRvkbgnZq-5AhDwC6MFz7psGKT8fR-cHS0nhXWZtLWhxahHveLkppMJiCNnoXVBjS-ezK8vDyQS9Y?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/964181f2b48539d1.jpg",
+    "sha256": "9ec376a63364bad8b0b282b4c32d4eeba8a0941f7157648d382dccf5f9f5a541"
+  },
+  {
+    "response": 1,
+    "slot": 56,
+    "alt": "ביום הכיפורים: התפללו לרפואתם של גדולי ישראל הזקוקים לרחמי שמים - בחדרי חרדים",
+    "source_url": "https://images.openai.com/static-rsc-4/FV1aSUHDE94hD7Z7rEEOR-7Jdz0CU-ctbnUbnBhi6O-_CUI2efcUJ_MZORxWQ8QpaM-WywGPBwdqs050ErEic0vi8vfwf-PMnKra7xupWkCqcZX3khHQlxmiFFsfmTCQskSt3t8LNruGrRHcqWvw976XzTF1bUPMSoHVEMNWXec?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/2a35cd24f28cb430.jpg",
+    "sha256": "d2c7ced29cefc30f3dfd845ff9124cd3b74746e796f1297e322243673f371858"
+  },
+  {
+    "response": 1,
+    "slot": 57,
+    "alt": "",
+    "source_url": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(13%2C%2013%2C%2013)%22%20viewBox%3D%220%200%20340%20165%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20x%3D%229%22%20y%3D%2245%22%20width%3D%2275%22%20height%3D%2269%22%20rx%3D%226%22%20fill%3D%22%23f1bb6244%22%2F%3E%3Crect%20x%3D%2284%22%20y%3D%2245%22%20width%3D%22172%22%20height%3D%2269%22%20fill%3D%22%23334155%22%2F%3E%3Crect%20x%3D%22256%22%20y%3D%2245%22%20width%3D%2275%22%20height%3D%2269%22%20rx%3D%226%22%20fill%3D%22%23f1bb6244%22%2F%3E%3Ccircle%20cx%3D%2247%22%20cy%3D%2270%22%20r%3D%2213%22%20fill%3D%22%23d97706%22%2F%3E%3Cpath%20d%3D%22M32%2072%20H62%20M30%2079%20H64%22%20stroke%3D%22%23b45309%22%20stroke-width%3D%221.6%22%2F%3E%3Cpath%20d%3D%22M156%2058%20A17%2017%200%201%200%20176%2080%20A15%2015%200%200%201%20156%2058%22%20fill%3D%22%23e2e8f0%22%2F%3E%3Ccircle%20cx%3D%22292%22%20cy%3D%2270%22%20r%3D%2213%22%20fill%3D%22%23d97706%22%2F%3E%3Cpath%20d%3D%22M277%2072%20H307%20M275%2079%20H309%22%20stroke%3D%22%23b45309%22%20stroke-width%3D%221.6%22%2F%3E%3Ctext%20x%3D%2247%22%20y%3D%22101%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22currentColor%22%3E%E6%97%A5%E8%90%BD%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22101%22%20text-anchor%3D%22middle%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20fill%3D%22white%22%3E%E8%B4%96%E7%BD%AA%E6%97%A5%3C%2Ftext%3E%3Ctext%20x%3D%22293%22%20y%3D%22101%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22currentColor%22%3E%E6%97%A5%E8%90%BD%3C%2Ftext%3E%3Ctext%20x%3D%2284%22%20y%3D%2228%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22currentColor%22%3E%E5%88%9D%E4%B9%9D%E6%97%A5%E5%82%8D%E6%99%9A%3C%2Ftext%3E%3Ctext%20x%3D%22256%22%20y%3D%2228%22%20text-anchor%3D%22middle%22%20font-size%3D%2211%22%20fill%3D%22currentColor%22%3E%E5%88%9D%E5%8D%81%E6%97%A5%E5%82%8D%E6%99%9A%3C%2Ftext%3E%3Cpath%20d%3D%22M84%20119%20V134%20H256%20V119%22%20fill%3D%22none%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.5%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%22150%22%20text-anchor%3D%22middle%22%20font-size%3D%2212%22%20fill%3D%22currentColor%22%3E%E5%BE%9E%E6%99%9A%E4%B8%8A%E5%88%B0%E6%99%9A%E4%B8%8A%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "status": "bundled_original_svg",
+    "file": "assets/chapter23/diagram-84db7730cadb18f7.svg",
+    "sha256": "84db7730cadb18f738f4f8ba64699fa17aae8c031d09b26a00d4995fb2e067ec"
+  },
+  {
+    "response": 1,
+    "slot": 58,
+    "alt": "הנה 4 רעיונות לעיצוב סוכת חלומות",
+    "source_url": "https://images.openai.com/static-rsc-4/5a8FwRYwGI_ayVcHXR224rZcCdy13RjOqC0KJEgZ8zNGn2R6ozLDCm5XED1591qiEVLu_b5cY0mlDcqSVshqRzWoJ3n2jsNAuc-o48HgNGXa8_29coSumpC1ZyROz8KIS1ofdrWthFfwlEgmvKqk5b1zCjsg8Hrq0TkWGi8Kiw0?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/4b296f47580fe1bd.jpg",
+    "sha256": "2da2dd039eb97ec56ab35f0e748cc4da9fca4de23e50d1515d4fe2b1191c53e8"
+  },
+  {
+    "response": 1,
+    "slot": 59,
+    "alt": "Israel: Juden feiern das Laubhüttenfest | Euronews",
+    "source_url": "https://images.openai.com/static-rsc-4/uHjvpMfRc-4YdtfP8jVDp24-SJv8KXUalF-w5SG0ZZC4xykcTnqst-q6XextnO0W_PtbkrF1WUdqfpg72RxT_u-1c2Yl8Ck2MvlI5wz7IHlDIEaL31S5NzUCKP4_49KCcQH94LM2rB7qDM5tlzQHpYBYBLcDBcphAah3B54zYUk?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/c4a69610277e0985.jpg",
+    "sha256": "259a3cec534a6f68caa40958aeed45dd6b248c3739211233aba75a49d28794fd"
+  },
+  {
+    "response": 1,
+    "slot": 60,
+    "alt": "Templo el Cristo de la Biblia - Estudio Panorámico del Pentateuco (Éxodo, una Historia de Redención)",
+    "source_url": "https://images.openai.com/static-rsc-4/rb2Kj5Pid6XoS6CYMueJqWtJMUeeKehPeG0F0ODchLUFhMw4G5LO5Cu6lsuCj2k590eYIUhLI2s-ri_XDkqIwZclcJIOJVs4RboknWYHuOdklP18bRAA2jeBDDz5h3BhGKKX7f_KcYbZ_AZzJr_S0KWMxNxsg1y7lcFSWIZzODo?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 1,
+    "slot": 61,
+    "alt": "כל סוכה צריכה סכך: איפה יש חלוקה ביישוב שלכם?",
+    "source_url": "https://images.openai.com/static-rsc-4/-O1EWofUxKi8Jn2RnajyCfQX4qNjhLPBTsaVIHhaAP5JNLQjWpfEtzVumtuuWVdIG8vC5fmkA5y_9Rngg_ubLZtp4BR8LmScw6voPDZ-OxKXI-N8WCiE4k5W1uKPyhz-dnUkiXumEncZp9XT6vHvD4wUfRyzri4OrTO1GIGmI1M?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/e498102bfd460ba0.jpg",
+    "sha256": "14d88a8930ec940de0dcc048621c95185a91540ab55c301c06cb84bdce776eda"
+  },
+  {
+    "response": 1,
+    "slot": 62,
+    "alt": "כל סוכה צריכה סכך: איפה יש חלוקה ביישוב שלכם?",
+    "source_url": "https://images.openai.com/static-rsc-4/-O1EWofUxKi8Jn2RnajyCfQX4qNjhLPBTsaVIHhaAP5JNLQjWpfEtzVumtuuWVdIG8vC5fmkA5y_9Rngg_ubLZtp4BR8LmScw6voPDZ-OxKXI-N8WCiE4k5W1uKPyhz-dnUkiXumEncZp9XT6vHvD4wUfRyzri4OrTO1GIGmI1M?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/e498102bfd460ba0.jpg",
+    "sha256": "14d88a8930ec940de0dcc048621c95185a91540ab55c301c06cb84bdce776eda"
+  },
+  {
+    "response": 1,
+    "slot": 63,
+    "alt": "The Tabernacle",
+    "source_url": "https://images.openai.com/static-rsc-4/jenrO4Z-_74560rhuoC9u8FTyhYxwVOr6YzP3SM-OgyI4G18tzV--FgbzV2vLA14WMTjKE3iBJoGr2QnDy_m7lv8eCvQV4txHNge_QCv7sQS1DzJf6oH3tI4jQoQkKjojq2BrKmtv-BBhqRocgOSEe_ki2Q_LYPPpjyfFmwc2W8?purpose=inline",
+    "status": "bundled_original",
+    "file": "assets/chapter23/449d4f799acdc812.jpg",
+    "sha256": "a871bed43bf2fea4d501c6bcea070cf72fb9887389e0907e878842edf2339d29"
+  },
+  {
+    "response": 1,
+    "slot": 64,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://ffoz.org&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 65,
+    "alt": "A Festa dos Tabernáculos",
+    "source_url": "https://images.openai.com/static-rsc-4/vmRNnrEbPlVuVH32e1RstZF7rZNZtkv3C2ZLbc70OKTtmfKzJXE4Mr2u_eoZR1jNo9EyRehmPTtykShRsZBdYITEcwAllnap98CR_ydyKk-amBc9aDwx0mvScR8LlU24cKvUJJQMfLP6MDsZWY8UV4Dz6PqvXDeSteX7ofCEGcM?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 66,
+    "alt": "Israel aspira a ser el líder mundial en agricultura marina y desértica  - Infobae",
+    "source_url": "https://images.openai.com/static-rsc-4/uprP8QLwy_rYPNAzj3AovpkAcJ4LNZAZmr-grOyUc0RTGUuZen4yx8krCbYEO8B5dsUYKnOrVrEyH0DUkheVyUxS6ypDAIlILlTo6fmD-ZJhoM3UAUS3gY6BpENpZbSUO_P5kTH8pj4SKx-yedK-H6AMTYjcI9ZWZR7KL9x0BbM?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 67,
+    "alt": "What does Leviticus 25:18 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/CgK5tilsqYkwVQ7fmt6HmCmdlNv4rmgdbNRxTuNgR4AIcCXAIaZsWPPR7KZY_ZQBwwNJLNpK2OH37DVDLji9UaQM8zCpupJtTSdgeTpetLQwfGoUWeHSELEwN3cJm2Z_w0SRCudoZjPSWQmBzg8gV-O6GHdbFZlZq5CMN9pKyvU?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 68,
+    "alt": "Golden Barley Ear in field in deserted Ayios Sozomenos village",
+    "source_url": "https://images.openai.com/static-rsc-4/nyXp_w2SFsS1WM_lX32b_qv3kyvFvkFsCvhEjll6O-rRkgGArtSWbQg27IkQBg749yMicmgB6GSyo6plcw1TMdwZnE7lYvrjFVptspvoWJb_lXGPIJGq_X5QgtSaBbjn6Bl9vbBoDzkfL6G0YBv0vz2lw7kcsapQlBClQTPbg5Km8Q7XYPwNqlfFONsdxbnF?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 69,
+    "alt": "Gold Wheat field",
+    "source_url": "https://images.openai.com/static-rsc-4/x5aOJnX4lFW01ToKo7-rJf7D6koxCh4onJoAmkq5kK058-yrBs4GO2Z3fa3exEkHuWqFCAGnjela2jHSCiys9Wszx4qvjWJyy_usZseX1KdcferGxuoGLniXJv92Wjyrmwbi8y1h3HIT37xhbfL3rqebcj5TVFHtealPpr5DaghmDGaqcIT5w6-nOaa10xvO?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 70,
+    "alt": "Discover Ancient Health Secrets from the Bible - Homily Sunday",
+    "source_url": "https://images.openai.com/static-rsc-4/Z5fmmyPVVQKaNX3xtZbxuOJJ2-ZW59uJa8xSbuQfbhCyi_IsBv8UAlTe1ptmf5S9Ww5Qbszuk-z099tB4CWCUy-W5pVjojwlnMm5RGx8XY98m5kWuCKAIwDRP9oyeM3_aF-gGFMih3B1SI59ktDK6FrNTlbk7XIxppcDedBSOMU?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 71,
+    "alt": "Ancient Israelite ho | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/mnXoAYWCCGE1kS_yhGHIgbPiP1LWAlBdZ11DxXv2uF5DjV9VVLnQlqd2TJ_Ykui-79NVcv1_T2sGZaYrxRm7AYEvCPTzIr8HyzdCcBEO2RMmSeJM7DZ5CNFcGR_ihdQcO8Yex0Giqmw5ZEmHNAo7L1I-6_nZbKXy7uMGUtbkHhA?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 72,
+    "alt": "The First Sukkah? - TheTorah.com",
+    "source_url": "https://images.openai.com/static-rsc-4/KmwMM6ZfF0ndU2J7jps7Po5pbKERgSLwmQv8nVOU_SmWnRGZy4I1dxk8rr6K6NmKFE0ABDHLeZVsj23OahMJTv7sufj1fTltBxzxsz2RU2V2dVUHbYVQDnSDDX5mO1K-rWPMK_ChwIhUDIQE-trfRv5X4WxQ_tDgT9vTWzzL5xg?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 73,
+    "alt": "Etrog, symbol of the Jewish holiday of Sukkot",
+    "source_url": "https://images.openai.com/static-rsc-4/9oBINCqJ9bubPT0oDxRo0GTw6Ofsq0MaSU2QbZlx3hcw6zXGOeQnpmHcMeNh_WCx2tSHm7Iouy2d47RjK21iOa_BAlhSXBVouD2HtGVmJbnsOgHD98CGsWRruXL_2Q9VjTC3UbT3lbN1EOOhZFK7H0NW-yvbNPL9Y6V0UCV8cAuFgQHOpWsyOYhN1bbP1Oww?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 74,
+    "alt": "Lulav on a wooden background",
+    "source_url": "https://images.openai.com/static-rsc-4/6l8BUGiuNfFEmdQdHKaXd6ejSXzLcL9F7c6lrNb25EgoyxhIPW3SuR5QQHHBfmTxwanZd1UCZtPq2iIpVFl4U9wPnrSxafmr2LSDeJDh4Dh9DJIe3JupJxD3iyahEk4olhzHJMYjwjHN_dJBLepJnmUyrJ9hV_3uX9kB1LBOZc5v0BXU0p_wXl6DVqhHgp95?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 75,
+    "alt": "Extra Hadasim - Myrtle Branches for Sukkot - 3 pieces in a pack – Mitzvahland.com",
+    "source_url": "https://images.openai.com/static-rsc-4/32E5mYBy_ZPyfVDQZxF3eIoUEbOtq9HTAcC9g3fWnyHY2dxWEKizwq81Hvwhu6lJE6rWV4heqFPeVmLibvBdklI-2lr59ClYr2E2pudcVm8wm9kNt9pRfpIjN_HFJx5IRs830iSf8BLGsiTB24ha1HJRNsiquzxqk16RguvMFQo?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 76,
+    "alt": "ערבות - מבחר ערבות לארבעת המינים - שלהבת לייט",
+    "source_url": "https://images.openai.com/static-rsc-4/erLzUfe7ssCLkE-WWpSLEKs_kjiyR5yh5mL7GZpDHdbaeSqWpPT4KJrdAYHwhrlFJxhDcKUg5dMZ5VWShytEgXis2NVmCq6y7baZM4QwEEeE9oEZ-HNi37G9-5TfnxTN-JjGdjjIzgNc8iw4mzMfJ_dRZsc_Gn0aSMtSWETmYNY?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 77,
+    "alt": "Semillas de Cidra Etrog | Quality organic seeds | Exotic Seeds Shop",
+    "source_url": "https://images.openai.com/static-rsc-4/0OIGZrPmx67_tWR5bz3D2ShJl8-nuYm6NvEXlOqk0YpEye_WCaG9-Ffz6ny76ccGoRuVmDmvg-G0Ujl-TMJRIqRLrCfeRsTZk3qEQDS-SWMVeK92RfSnfg0-jFQJY-TYccPSIPcz7aH3455SeZEr9bMGaPCbQi5574Trencjq5M?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 78,
+    "alt": "ISRAEL-RELIGION-JUDAISM-SUKKOT",
+    "source_url": "https://images.openai.com/static-rsc-4/allE6IanGtmt2AjDAko5WZq51fM8EN47j5pfmEjyydAuErFPVCyv76UO3fjg4IawDYP0qNFzKDhR8-pyU62GsX2oO6YIe-5ZUrh2Hy85QUYm2775UW5WO8YLvA_qMDGqMVEveo_jKXWFFxlRcpTUTK4HedCvVZIubWYl5HOJKNZj0c6SryODT_radx07ASXu?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 79,
+    "alt": "Myrtus communis | Landscape Plants | Oregon State University",
+    "source_url": "https://images.openai.com/static-rsc-4/eHo-0xNXBKbJ6asc3uHKWMZolJxwEqfi69nx9xxuE2HMdD716S_tL5_a7GvLDqVJQ6YB2XtPfed4vu7s190WGkgObfeSfeIUMzqx1GgDJWANHD-cEDMLTiNWGL7A_WfxWf-s8dOq16-9qZJSG2sO_iMdxQcPI4zI1Ji37zgPHq4?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 80,
+    "alt": "White willow; Salix alba",
+    "source_url": "https://images.openai.com/static-rsc-4/3d2DU0ILftBiWPDo-Lc1jkrjjGH3vk78ZHzxpCObzaY8oeQsFYXGqB9FsgwTMJ-AFp7RCtyPXq5bhxq38goHa5pXav4t802-n28S5U42Y7vcK_ZEhQ8iFlf94EDe-ARxHfONdgHEdeKDtH4WMu7JHXX5NcAnzo2d7iSlMMibq_NRED7QDtjDEpOaWKxrWBV9?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 81,
+    "alt": "Wholesale Lulav and Etrog Sets\n – EasyEtrog.com",
+    "source_url": "https://images.openai.com/static-rsc-4/zxtnAmijNJJsNin4G1FJt76sxDycZC-gyHJIg-c_Q9c0c6Vsb4pH-OcvU0-dgIsOcT7NG2ZeVu2lY-PKmnd4J0aoTON74hoyg6IuMO5klSI4VY-PopLedkDe-k_Ntq72ocudP5KgaQTS0JWg5fQUj1zmCNk1UK-FRmT7vwHy4Jo?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 82,
+    "alt": "תיעוד נדיר: שלושה מגדולי הרבנים בבני ברק בנטילת לולב | כיכר השבת",
+    "source_url": "https://images.openai.com/static-rsc-4/7lTuvvHsw4M92XhRVKC6BeSrZWS_qCL0iRAPZ9fJ24Cd9jffu3tk1FD6C4dj4dpM-wD-uYCakGVu-Hx1ZF95QlV-Vfm-M8o0fyoyOvBKesdt10LGepW-2AbgFJixv44AjBwizNMqyHd7b9qigOcJ63UvkdZXwlpqeJ6ANUM7jy4?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 83,
+    "alt": "Sukkot / Sukkot Festival / Culture | Embassy of Yahweh’s Kingdom",
+    "source_url": "https://images.openai.com/static-rsc-4/qBBdGgvqbJp7bozkERcQRki4tCwQnoBNAKTnXWxwfUFuNtV-_96A8E-0BvKXsxtHJWFBwjQFE26WbsmDh4VDErbwROD9yeM_5rjEs5M7vUM7skl7AqM67Fl4E5_CrsvNGPdQkqH6MndQ_yDyf2gL0-5qCPPsdjWr2pq5OFgMf3g?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 84,
+    "alt": "Praying in Sukkah for Jewish Holiday Sukkot",
+    "source_url": "https://images.openai.com/static-rsc-4/IVjhFYxeVqC2yx07OBO82m8UkqHjzHVEAAgO0s4_9X3u5CK_QKrE4YDf9dkQPclqyc4o2SJyKm5G_pFYU-30tb2jhONycT3sMXie0XVSxJcyoGdYe9az9qorx0aScdymcDZDqc16Ryv5cL5W9x-OuxtBzQXymBhP-Qjdc-tzINZ1SR0QlfOivSKBJ7WWED8g?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 85,
+    "alt": "",
+    "source_url": "https://images.openai.com/static-rsc-4/B_r9ofTuW8_UklE25eo7Dwk9LxKTehMWMSbWwoeiwSdBDAw1mtLsjCRJt6ZkswhARC3HMe_Irt8CI8wYvJcIORaShRG44n6UetMPJtvQUAUyX2t8LsyCY6L-xroebcl63RAZoh-B9qQXdNL3ZHKJ1YuoFW6kbVCWG06XlEAk24I?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 86,
+    "alt": "Суккот 2025 в Израиле: даты, традиции и советы для семьи",
+    "source_url": "https://images.openai.com/static-rsc-4/sG7nUxpVHrR0Z9rdy3VKiM1tFOQPW6cYpBgvmutsbqCRnFtFnPnfsETVpzLsEdY509F9UnxfXtppJFk9oDuOdjwK_y0qQa0s2kq7NHiNWHocd3sDj-IVEcM6-uqJjo5wdSPMz4msisbImyYh0vHT-Cx2dPvfLS2-NQjnEudU4vo?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 87,
+    "alt": "Sukkot",
+    "source_url": "https://images.openai.com/static-rsc-4/laaGdVoqJdgp1KHifSPOTpM5KyjHempJJjMdyAspoGRJf3E2Uj8YEsxbR6U0mxvG2hjjbx1rbR75S0bpIhsZBzlFqCt7Ype-v0o5_309vrJYKViXvKAlLGB27ucZHJGB860xpSeD5pqwpO84LlseQZNcvBWR3fhE0PPfAEKyK9TbEDgbKXXW6hthgOO3gZI6?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 88,
+    "alt": "",
+    "source_url": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(13%2C%2013%2C%2013)%22%20viewBox%3D%220%200%20360%20280%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cpolygon%20points%3D%2255%2C95%20190%2C50%20300%2C105%20164%2C151%22%20fill%3D%22%236b8e23%22%20fill-opacity%3D%22.2%22%20stroke%3D%22%23648b39%22%20stroke-width%3D%222%22%2F%3E%3Cpolygon%20points%3D%2255%2C95%20164%2C151%20164%2C246%2055%2C190%22%20fill%3D%22%23c6a36c%22%20fill-opacity%3D%22.65%22%20stroke%3D%22%23967047%22%2F%3E%3Cpolygon%20points%3D%22190%2C50%20300%2C105%20300%2C201%20190%2C146%22%20fill%3D%22%23c6a36c%22%20fill-opacity%3D%22.25%22%20stroke%3D%22%23967047%22%2F%3E%3Cpath%20d%3D%22M55%2095%20V190%20M164%20151%20V246%20M300%20105%20V201%20M190%2050%20V146%22%20stroke%3D%22%2385623d%22%20stroke-width%3D%225%22%2F%3E%3Cpath%20d%3D%22M55%2095%20L165%20151%22%20stroke%3D%22%23658b38%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M70%2090%20L180%20146%22%20stroke%3D%22%23658b38%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M85%2085%20L195%20141%22%20stroke%3D%22%23658b38%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M100%2080%20L210%20136%22%20stroke%3D%22%23658b38%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M115%2075%20L225%20131%22%20stroke%3D%22%23658b38%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M130%2070%20L240%20126%22%20stroke%3D%22%23658b38%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M145%2065%20L255%20121%22%20stroke%3D%22%23658b38%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M160%2060%20L270%20116%22%20stroke%3D%22%23658b38%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M175%2055%20L285%20111%22%20stroke%3D%22%23658b38%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M55%2095%20L190%2050%22%20stroke%3D%22%233b6d35%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M73%20104.3%20L208%2059.3%22%20stroke%3D%22%233b6d35%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M91%20113.6%20L226%2068.6%22%20stroke%3D%22%233b6d35%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M109%20122.9%20L244%2077.9%22%20stroke%3D%22%233b6d35%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M127%20132.2%20L262%2087.2%22%20stroke%3D%22%233b6d35%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M145%20141.5%20L280%2096.5%22%20stroke%3D%22%233b6d35%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cellipse%20cx%3D%22229%22%20cy%3D%22193%22%20rx%3D%2229%22%20ry%3D%2213%22%20fill%3D%22%23c6a36c%22%20stroke%3D%22%23967047%22%2F%3E%3Cpath%20d%3D%22M205%20196%20V220%20M251%20196%20V210%22%20stroke%3D%22%23967047%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%22112%22%20cy%3D%22145%22%20r%3D%226%22%20fill%3D%22%23d97706%22%2F%3E%3Ccircle%20cx%3D%22130%22%20cy%3D%22155%22%20r%3D%226%22%20fill%3D%22%23b91c1c%22%2F%3E%3Cpath%20d%3D%22M220%2050%20L255%2022%20H345%22%20stroke%3D%22%2394a3b8%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22345%22%20y%3D%2215%22%20text-anchor%3D%22end%22%20fill%3D%22currentColor%22%20font-size%3D%2212%22%20font-weight%3D%22bold%22%3E%E5%A4%A9%E7%84%B6%E6%A4%8D%E7%89%A9%E6%90%AD%E5%BB%BA%E7%9A%84%E6%A3%9A%E9%A0%82%3C%2Ftext%3E%3Cpath%20d%3D%22M75%20163%20H15%22%20stroke%3D%22%2394a3b8%22%2F%3E%3Ctext%20x%3D%2210%22%20y%3D%22155%22%20fill%3D%22currentColor%22%20font-size%3D%2211%22%3E%E6%A3%9A%E5%A3%81%3C%2Ftext%3E%3Cpath%20d%3D%22M261%20206%20L310%20243%20H347%22%20stroke%3D%22%2394a3b8%22%20fill%3D%22none%22%2F%3E%3Ctext%20x%3D%22347%22%20y%3D%22257%22%20text-anchor%3D%22end%22%20fill%3D%22currentColor%22%20font-size%3D%2211%22%3E%E6%A3%9A%E5%85%A7%E5%8F%AF%E6%93%BA%E8%A8%AD%E6%A1%8C%E6%A4%85%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "status": "bundled_original_svg",
+    "file": "assets/chapter23/diagram-87bfbe819f62c211.svg",
+    "sha256": "87bfbe819f62c2112fec510825742c6daa3c0ddba358d87dc735a106619b9136"
+  },
+  {
+    "response": 2,
+    "slot": 89,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://www.sefaria.org&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 90,
+    "alt": "Templo el Cristo de la Biblia - Estudio Panorámico del Pentateuco (Éxodo, una Historia de Redención)",
+    "source_url": "https://images.openai.com/static-rsc-4/rb2Kj5Pid6XoS6CYMueJqWtJMUeeKehPeG0F0ODchLUFhMw4G5LO5Cu6lsuCj2k590eYIUhLI2s-ri_XDkqIwZclcJIOJVs4RboknWYHuOdklP18bRAA2jeBDDz5h3BhGKKX7f_KcYbZ_AZzJr_S0KWMxNxsg1y7lcFSWIZzODo?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 91,
+    "alt": "What does Numbers 9:18 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/NDI1Bn93foVvAzT11iDbDgNoOuknjr9laxZrjxA9QPDSiZH2Y47bc9aP6dDb4CVbFogV84AHoXCJ_mcnNwqbkgKa0y-181oS2TO5-HJZOcxQG9jv1sk4deDLCoUFd8hCuhtaJ3VkKlbWEeOPhIfhiJfZY6OvE7N3yGQkfVolNc4?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 92,
+    "alt": "Exodus 13:1-22 Artwork | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/tbTIKTZQDMiTxxqaDCBuPoXPRbYRKDRbZ2Anm2TK8a2euAx5AEKmZ_lBlLZcaTQDpbm2sryOpZPgbkXembC4dUTYrm6FgcrjoOzh45B7vsmfO3NN0k9gUC8MSqFTNmLpSa977zOtDpr7IlG00ap54M0YWqmVsnoQVKxd9jjLk70?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 93,
+    "alt": "Exodus 13:21 Artwork | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/FK8MbX-tJk8y2xX3_iAJKvSS-zxiwIBzeOShoqqr5K-BaQyEhqaPotQEbK91Wt6Xp8Z_xATvE-7ylamwcftXVEaaqSD0_hRLE3KvGKDgMN-EkXTDq1Vh9AJ97nxPzSNZEF6Wf6TXlNpQ2RI0ipNJsMTJEaInrNnSsGd-baHMRPA?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 94,
+    "alt": "Nehemiah 9:12 Prayer: Led by the Cloud and the Fire: A Prayer for Guidance, Light, and Faithful Obedience | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/zv_hPLTEFVjbpAIyB6o4VT2xQ_wgQijzh_BTDcLsfngbqzbxIWSVV_VH9UQsvc-M51UIWomJ9aGbM3LONeeAYxDXtodmjmqc0VXCgZrhF5kyZEARMw5KhPiTZwuBIarAitG3LTUcgsa1YN3aXeIEhd21bie6JKNGwLZcFibDpqk?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 95,
+    "alt": "After 2,000 years, the New Testament location where Jesus is alleged to have healed a blind man was discovered",
+    "source_url": "https://images.openai.com/static-rsc-4/3F9osyD8zn3tHYCpythW_o6CWbdsjfv1NwrdC0PQuSOmlaOMyoziESdRwh0mFv70VVXOUnB2_PRxrkbUdG_qn7fwkmArBAwY84R3-5CuWzoqS_t7ZVqsihrcAUrVIT3thJiVTiwWb9JtHiNlVql0I5fhzrR9cOkmm5kyuROP03Y?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 96,
+    "alt": "Ceremonie van het scheppen en plengen van water tijdens het Loofhuttenfeest. Eng. Ceremony of water libation at the feast of tabernacle… | Tempel, Jeruzalem, Geloof",
+    "source_url": "https://images.openai.com/static-rsc-4/aTxqWnF_YbpxbRzv3Eb5I1SxUp7RwFGmeH4GHt0IkkqRXR0qLQKEsbK4q77UEIvNpzQqRhzx_eqOimglo96pEKAp1sTyWbMllrOinbDGUhvUoADlds3x5zF3LNQmIQSvTFlPZHUKP9Pey7q1JPChKBHyhrG37ZdtJ6QwjrqAqnA?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 97,
+    "alt": "Ceremonie van het scheppen en plengen van water tijdens het Loofhuttenfeest. Eng. Ceremony of water libation at the feast of tabernacle… | Tempel, Jeruzalem, Geloof",
+    "source_url": "https://images.openai.com/static-rsc-4/aTxqWnF_YbpxbRzv3Eb5I1SxUp7RwFGmeH4GHt0IkkqRXR0qLQKEsbK4q77UEIvNpzQqRhzx_eqOimglo96pEKAp1sTyWbMllrOinbDGUhvUoADlds3x5zF3LNQmIQSvTFlPZHUKP9Pey7q1JPChKBHyhrG37ZdtJ6QwjrqAqnA?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 98,
+    "alt": "Jesús, fuente de agua viva vs. el templo (Jn 7.37-53) - Evangelico Digital",
+    "source_url": "https://images.openai.com/static-rsc-4/ObSQOhVSdKIArGHAXkgrQr5Q0-vdKFECmNs906ci1U0BQAdq0qLnZZ4RZmk3y236H7iKZy66U2_ykQsKY0xLdTgfjgiPTbZyYvg3NaZq0cGXxiZ_gsFP2eEs83QrB5u0RxZFm785ZUBP8n_AHRDv4nq9CCjHAz7CcoBZb6jdJtw?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 99,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://ffoz.org&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 100,
+    "alt": "Jesus said, “I Am the Light of the World.”",
+    "source_url": "https://images.openai.com/static-rsc-4/dmyMu8uhr07Fq6q7CEN-Nc_ORkzOWq8KcMUMAl_Vct0b9zWwS3AvvUeMCrLw2IZbPok6-PRBIZNwcT9i5g568QgB_W0kbYYBl5ehclxd4hb22WGU-I4LH4ZIg6vdB-ziEZEDBRQSkTZm4SaVJ2n5T8KOqTOgoMUtuBSljdDvp1Q?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 101,
+    "alt": "Exodus - Day 19 - Presence: The Tabernacle and God With Us (Feb-19)",
+    "source_url": "https://images.openai.com/static-rsc-4/ljeyqbh0Dj_B6xbBpGjq9e75wEJk4EXMKN82fEdJ9en-fgnffrLqGKafskv4rvyv7Y0T0PiudEaKnQ2n7xJw-yzC3Awl6OFFXXfg_yKFPlBQthzcIsAZUYeqzwdkM-poOB7q62Qq4GL74MNq2YtEZM1wtbD5c9YQA2OdOkvoqjs?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 102,
+    "alt": "Teu pai não é meu Pai – João 8:12–59 – Anderson Discoveries",
+    "source_url": "https://images.openai.com/static-rsc-4/6bXwZHAZyYFiU8KPkAAdN2Nav2nmIrhoS26eJokblxLmBJPQu5clkRFgrs3zLq_Fp_0bICD6a34TKy0fSI02x34SDZvDDx4gDeHmMQFQp5ArMZfSm1RDQmfariQ-mVUfIOkRFGvon9_rK4uzBwUYl-0S5l_DfFfRklk_wpG-_fg?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 103,
+    "alt": "",
+    "source_url": "https://www.google.com/s2/favicons?domain=https://chosenpeople.com&sz=32",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 104,
+    "alt": "What does Numbers 10:11 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/EmU9JMuGMVf0p0Kg5egidm2JtuXuHRkAJkf90cZah8bBS9Eu3LZ2aUCMVSHtOmXH0SVCxXpZzvxdryD1zVzgIQhcRVXcABmewnOdF7bVgRWJZCUQf5VgXdyilW2Ae6ZMYLYzd0SddDN6W0I4RbA0MD8cnkSG1rfUUwsncMEeNP8?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 105,
+    "alt": "What Jesus Really Meant When He Said “Follow Me” | by Paul Ian Clarke | Sacred & Secular | Mar, 2026 | Medium",
+    "source_url": "https://images.openai.com/static-rsc-4/wqV8mC7bA8b4F84T3NM7L5O-ND-VW0fxm1s6UeL6EU0bZoQQHDWsjn4ILbqkG3ySK5d2U6SxLJxlntlW6RED0Y0ngbsPjM1P2hXlsyLp4XsaxYSgzDa0-LaTzdhCFlbwkQ1K7BYhvtdIa4a8Z__ppcDESoMMrNp1gNDJeX3UL-w?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 106,
+    "alt": "What does Revelation 21:2 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/aS-MW1VnZE9oey4iQQBlbfmFhXaOIX2nbQXatEc_wDbYEEdOQabGEEU21zK5s-tjn4oJNjKXE714yHNWuYmdkRwKulHxKlPe57NsPXEvUxg_XrQSpZUF8jvh3XB5e3T8s_vUtuVxwjRXrS7AiZez4m7axqNnpKI6tzKoynVBQoc?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 107,
+    "alt": "Old City in Jerusalem, Israel",
+    "source_url": "https://images.openai.com/static-rsc-4/OTBHK54gERgsJZYZAwKs7WIQhmLnwRfaxfzCUeUYBizktauzQcWRrvqs3BcSCgk2T88zdf_5FMhNTXiSiWKC306wEHmW3SWosHU3AwQ19JO9Y-ww2Twn2151KMA_p0fWm9ebiSD_lEqQRytrrmtedP5WKAS0E9UTqR6EdtmYvP7aUo4dLUVL5OR090w2OUHc?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 108,
+    "alt": "【在加利利海敬拜 到耶路撒冷守節】ICEJ住棚節盛宴虛實融合 列國萬民線上同慶耶和華帳幕降臨",
+    "source_url": "https://images.openai.com/static-rsc-4/HznwufIFJ_WGBfGz1w45tsvwhPYfOrDZfeVcxeOzhyAnpRvAk39argBvxBDO6OWamB9AIrUEwZosvjTfRGXJBh1DCiaKsqbhcDCwpZswJVT6iZWSn2XgLDXOFf8eJj5aPQiZRhYy9igEJTKyTLQvdY2_rUE-2Dz-e-etRihok2Q?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 109,
+    "alt": "'The Lord Roars from Zion': Christians Representing 70 Nations in Jerusalem for Biblical Feast of Tabernacles | CBN News",
+    "source_url": "https://images.openai.com/static-rsc-4/GVrC3Hmh7BhOlFNDaLvCCuPf_sLBWk18y7gsFywSwg7s_SXG0M4_P3Ei1q4G99aLWx6eDodSsz6cto8tn5VrGLRHeKIQNzgYGWJeUG5BfQdKjJkQgIjMY6DC5SNF6_dgU6x7iS6PWHYwr3mP480jxBSHuvnycgscbfvzZogO5dw?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 110,
+    "alt": "What does Exodus 12:5 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/7l43jZnkXiOsIGJe983XoZDjK9VsBwFHERyLi6A3WfQMZdbMiwZ-Fv4IIEFdXosEqis7sWxJ7JsoY7EfYYON9uf-dk5-bD-nu5SqMO1A8i_fEN-i41qOO1Vlh1HSW_cQ5fa2ooP_zFDU414dNq-BIT3Pe3SoqqWYWc0Qac73y9s?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 111,
+    "alt": "Stack of traditional matzos on wooden table",
+    "source_url": "https://images.openai.com/static-rsc-4/ZuvV1GuYxy2_Be-ldXIsd_J0IeatLm0AWrFfHTu1BNah2yJA-yLmlAP3XBa2lzjuHcQ-ZH6P7UcAiHQGRfgAcRwn9jiyB_uYNdWO9xeUFsBgLoGsgihfQm07cos-T49yOW3OiQVBIfWLJoX3YEGHWCTIrE3rOURwOUJz43EwINMIAc6tkEDJKVB9DRgTy8yE?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 112,
+    "alt": "The First Wave-sheaf Offering | United Church of God",
+    "source_url": "https://images.openai.com/static-rsc-4/Wmo5UNCtzCeHkzs9LEkIi6_9zD1MQ1f6nNqHPH7EkhlaXDvVmAdISvqYAYwAN6mTBvukA3t2qnb7fuKkpAmGfsyj_pxXjityWXxn5Phpxek7jPJTLwDSPxQ8w9NRV3srkLqzLXPL7FKbSSG74OVt5Lptd-Y5pW4UBetJUNFdi9Q?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 113,
+    "alt": "Acts 2:3 Artwork | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/AUDDa2FvpnvV66mhleMVdN-SfURpXwnuuBbyXq_0-v9_6IAP10RDGmSDo4-YPkGxaHPmDzXievqRRDRJinYu9FHBv5TI90yeF-Xh5eyh1Uz2aQcawc9HabT01T15sRVdSFZbz-CB9tzvLvjBif0WaxzwAkWlof3dwSMC0M6riWU?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 114,
+    "alt": "20\"-22\" Classical Ram's Horn Shofar - Natural, Shofars, Judaica | Judaica Web Store",
+    "source_url": "https://images.openai.com/static-rsc-4/P4t9KZNux8gn0EaVKBEQ-G8zPRCJNZT_dcduJ1K_o3fciH9JqiAnEctLLxOvaWg_IYCbYRJnyVfLqMeWUalJNy9-huL1BANchEYdlTfzcX8QvIK3DqQJL6t5eZOMk8sqxssZlrQLvUYjsh-UwZr0ZGMeAmu6_tdAnOgHAtQC49o?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 115,
+    "alt": "What does Leviticus 16:13 mean? | Bible Art",
+    "source_url": "https://images.openai.com/static-rsc-4/kOP0euo2DUvV12PUe8AtAhpdoV2BzIZDayK8_0FnJ8VdYLtRUbxfEimiuB21j8Au3euUgtUTL685B9ia7Wh9QZbjgiyXIrMcb6HpvUUKD7sCvF05hhycw_8b0pGbJVHeGaAX7WhY3edz0WUi1LVALu9rIg6rPeuFAxuReXqGgso?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 116,
+    "alt": "Суккот 2025 в Израиле: даты, традиции и советы для семьи",
+    "source_url": "https://images.openai.com/static-rsc-4/sG7nUxpVHrR0Z9rdy3VKiM1tFOQPW6cYpBgvmutsbqCRnFtFnPnfsETVpzLsEdY509F9UnxfXtppJFk9oDuOdjwK_y0qQa0s2kq7NHiNWHocd3sDj-IVEcM6-uqJjo5wdSPMz4msisbImyYh0vHT-Cx2dPvfLS2-NQjnEudU4vo?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 117,
+    "alt": "",
+    "source_url": "data:image/svg+xml;charset=utf-8,%3Csvg%20font-family%3D%22-apple-system-body%2C%20ui-sans-serif%2C%20-apple-system%2C%20system-ui%2C%20%26quot%3BSegoe%20UI%26quot%3B%2C%20Helvetica%2C%20%26quot%3BApple%20Color%20Emoji%26quot%3B%2C%20Arial%2C%20sans-serif%2C%20%26quot%3BSegoe%20UI%20Emoji%26quot%3B%2C%20%26quot%3BSegoe%20UI%20Symbol%26quot%3B%22%20font-weight%3D%22400%22%20data-d-component%3D%22svg%22%20fill%3D%22currentColor%22%20style%3D%22color%3Argb(13%2C%2013%2C%2013)%22%20viewBox%3D%220%200%20340%20270%22%20width%3D%22100%25%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Cline%20x1%3D%22170%22%20y1%3D%22142%22%20x2%3D%22170%22%20y2%3D%2238%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.6%22%2F%3E%3Crect%20x%3D%22114%22%20y%3D%228%22%20width%3D%22112%22%20height%3D%2260%22%20rx%3D%228%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.14%22%20stroke%3D%22%2394a3b8%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%2228%22%20fill%3D%22currentColor%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3E%E8%81%96%E6%BD%94%E7%9A%84%E4%BA%BA%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%2244%22%20fill%3D%22currentColor%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%3E%E7%A5%AD%E5%8F%B8%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%2259%22%20fill%3D%22currentColor%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%3E21%E7%AB%A0%3C%2Ftext%3E%3Cline%20x1%3D%22170%22%20y1%3D%22142%22%20x2%3D%2262%22%20y2%3D%22103%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.6%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2273%22%20width%3D%22112%22%20height%3D%2260%22%20rx%3D%228%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.14%22%20stroke%3D%22%2394a3b8%22%2F%3E%3Ctext%20x%3D%2262%22%20y%3D%2293%22%20fill%3D%22currentColor%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3E%E8%81%96%E6%BD%94%E7%9A%84%E5%9C%B0%E6%96%B9%3C%2Ftext%3E%3Ctext%20x%3D%2262%22%20y%3D%22109%22%20fill%3D%22currentColor%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%3E%E6%9C%83%E5%B9%95%3C%2Ftext%3E%3Ctext%20x%3D%2262%22%20y%3D%22124%22%20fill%3D%22currentColor%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%3E16%E7%AB%A0%3C%2Ftext%3E%3Cline%20x1%3D%22170%22%20y1%3D%22142%22%20x2%3D%22278%22%20y2%3D%22103%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.6%22%2F%3E%3Crect%20x%3D%22222%22%20y%3D%2273%22%20width%3D%22112%22%20height%3D%2260%22%20rx%3D%228%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.14%22%20stroke%3D%22%2394a3b8%22%2F%3E%3Ctext%20x%3D%22278%22%20y%3D%2293%22%20fill%3D%22currentColor%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3E%E8%81%96%E6%BD%94%E7%9A%84%E7%89%A9%E5%93%81%3C%2Ftext%3E%3Ctext%20x%3D%22278%22%20y%3D%22109%22%20fill%3D%22currentColor%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%3E%E7%A5%AD%E7%89%A9%3C%2Ftext%3E%3Ctext%20x%3D%22278%22%20y%3D%22124%22%20fill%3D%22currentColor%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%3E22%E7%AB%A0%3C%2Ftext%3E%3Cline%20x1%3D%22170%22%20y1%3D%22142%22%20x2%3D%2265%22%20y2%3D%22221%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.6%22%2F%3E%3Crect%20x%3D%229%22%20y%3D%22191%22%20width%3D%22112%22%20height%3D%2260%22%20rx%3D%228%22%20fill%3D%22%2394a3b8%22%20fill-opacity%3D%220.14%22%20stroke%3D%22%2394a3b8%22%2F%3E%3Ctext%20x%3D%2265%22%20y%3D%22211%22%20fill%3D%22currentColor%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3E%E8%81%96%E6%BD%94%E7%9A%84%E7%94%9F%E6%B4%BB%3C%2Ftext%3E%3Ctext%20x%3D%2265%22%20y%3D%22227%22%20fill%3D%22currentColor%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%3E%E5%80%AB%E7%90%86%E8%88%87%E8%AA%A1%E5%91%BD%3C%2Ftext%3E%3Ctext%20x%3D%2265%22%20y%3D%22242%22%20fill%3D%22currentColor%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%3E19%E7%AB%A0%3C%2Ftext%3E%3Cline%20x1%3D%22170%22%20y1%3D%22142%22%20x2%3D%22275%22%20y2%3D%22221%22%20stroke%3D%22%2394a3b8%22%20stroke-width%3D%221.6%22%2F%3E%3Crect%20x%3D%22219%22%20y%3D%22191%22%20width%3D%22112%22%20height%3D%2260%22%20rx%3D%228%22%20fill%3D%22%23166534%22%20fill-opacity%3D%221%22%20stroke%3D%22%23166534%22%2F%3E%3Ctext%20x%3D%22275%22%20y%3D%22211%22%20fill%3D%22white%22%20font-size%3D%2213%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3E%E8%81%96%E6%BD%94%E7%9A%84%E6%99%82%E9%96%93%3C%2Ftext%3E%3Ctext%20x%3D%22275%22%20y%3D%22227%22%20fill%3D%22white%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%3E%E5%AE%89%E6%81%AF%E6%97%A5%E8%88%87%E7%AF%80%E6%9C%9F%3C%2Ftext%3E%3Ctext%20x%3D%22275%22%20y%3D%22242%22%20fill%3D%22white%22%20font-size%3D%2210%22%20text-anchor%3D%22middle%22%3E23%E7%AB%A0%3C%2Ftext%3E%3Ccircle%20cx%3D%22170%22%20cy%3D%22142%22%20r%3D%2242%22%20fill%3D%22%2364748b%22%2F%3E%3Ctext%20x%3D%22170%22%20y%3D%22137%22%20fill%3D%22white%22%20font-size%3D%2215%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3E%E8%80%B6%E5%92%8C%E8%8F%AF%3C%2Ftext%3E%3Ctext%20x%3D%22170%22%20y%3D%22155%22%20fill%3D%22white%22%20font-size%3D%2212%22%20text-anchor%3D%22middle%22%3E%E6%98%AF%E8%81%96%E6%BD%94%E7%9A%84%3C%2Ftext%3E%3C%2Fsvg%3E",
+    "status": "bundled_original_svg",
+    "file": "assets/chapter23/diagram-f8c4a9d7b0e795cc.svg",
+    "sha256": "f8c4a9d7b0e795cc496fb9233169371e1c62aa08459faabbfa97933a8d037700"
+  },
+  {
+    "response": 2,
+    "slot": 118,
+    "alt": "God's Appointed Times\n – Holyland Marketplace",
+    "source_url": "https://images.openai.com/static-rsc-4/z6bhXCTW-RbmNoxGCJP6CAFkUtj8YaRXX3Q_F0Txo3t4bIPKx-0sLPcjoOk0CxaK1gWRtOV0cNROjQksIVcbb6xi6ULHexoavRnrOhRyjH28LSTMWQWGgPILGGLUVv8_r6s_YabwkaAVi1CVUi8JSZVdfvpQ13L7J9yob8cxLIg?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 119,
+    "alt": "The Fall Feasts of Israel Book-BKFALFEA",
+    "source_url": "https://images.openai.com/static-rsc-4/Nzf0xoBy_yAkdmOF4Mnd3-W81znnPWm42pSGbXkrx618rQkvRrwD13YpQPSjmPW6ExdnajR84HPS7DLeJOOo_Sl6xFqlp87wtGwMo-1xtHMe9SpBwjQaD9fg3rFd-WO57PD-6bQVHmVZLLitQOH5O_OzGEgOXG6TjLK7SqiGc58?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 120,
+    "alt": "Tim Hegg",
+    "source_url": "https://images.openai.com/static-rsc-4/8mG1xbmQfyoIOweQK1ekMkumPqjY0MqHzFqBRnMBs_X11i-TQzuZTLe4Sv3bbFnPMqcaOQ8VcVf6nLBOcTvKviFJQ0j5-U_7KILKrqr_l1Hz0fYL3ej0KjUG6svIVDyUN4TJshQgvjIVi9eFpkRXZVzWHKJSs1Acv-ghyP_RKbk?purpose=inline",
+    "status": "original_asset_not_bundled"
+  },
+  {
+    "response": 2,
+    "slot": 121,
+    "alt": "Jewish New Testament Commentary, by David H. Stern - Updated 2023 Vers\n– Messianic Jewish Publishers",
+    "source_url": "https://images.openai.com/static-rsc-4/RzvBqHN_UnudeX03vvPIh5Y3Qw-QefXYBbfvO1HplCfNpTcBaqQZO4Xac3Qn6y6LWxZ5AZzksLSnGGJsV-yd4P9I-2DR8VPKdlZFxhP4Tm4ypMz7BjhdgLrlv2EA0iKnpjL9tz5a1mnzR_5dZLZVCd379WIWfb96rMv2Tj_QNDw?purpose=inline",
+    "status": "original_asset_not_bundled"
+  }
+]

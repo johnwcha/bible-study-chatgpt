@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "verses": 44,
+  "tables": 52,
+  "unique_heading_anchors": 198,
+  "prior_chapters_preserved": [
+    19,
+    20,
+    21,
+    22
+  ],
+  "asset_paths_checked": true,
+  "full_text_search_included": true,
+  "browser_preview": false
+}
