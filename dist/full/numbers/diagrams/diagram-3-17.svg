@@ -1,0 +1,89 @@
+<svg width="437pt" height="223pt"
+ viewBox="0.00 0.00 436.80 222.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 208.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M236.5,-194C236.5,-194 171.5,-194 171.5,-194 165.5,-194 159.5,-188 159.5,-182 159.5,-182 159.5,-170 159.5,-170 159.5,-164 165.5,-158 171.5,-158 171.5,-158 236.5,-158 236.5,-158 242.5,-158 248.5,-164 248.5,-170 248.5,-170 248.5,-182 248.5,-182 248.5,-188 242.5,-194 236.5,-194"/>
+<text text-anchor="middle" x="204" y="-172.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">利未支派</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#dce9dc" stroke="#507d68" d="M114.5,-131C114.5,-131 57.5,-131 57.5,-131 51.5,-131 45.5,-125 45.5,-119 45.5,-119 45.5,-91 45.5,-91 45.5,-85 51.5,-79 57.5,-79 57.5,-79 114.5,-79 114.5,-79 120.5,-79 126.5,-85 126.5,-91 126.5,-91 126.5,-119 126.5,-119 126.5,-125 120.5,-131 114.5,-131"/>
+<text text-anchor="middle" x="86" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">革順族</text>
+<text text-anchor="middle" x="86" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">7,500人</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M174.83,-157.94C162.4,-150.67 147.56,-142 133.61,-133.84"/>
+<polygon fill="#507d68" stroke="#507d68" points="134.65,-131.41 126.85,-129.89 132,-135.94 134.65,-131.41"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#f3d28b" stroke="#507d68" d="M232.5,-131C232.5,-131 175.5,-131 175.5,-131 169.5,-131 163.5,-125 163.5,-119 163.5,-119 163.5,-91 163.5,-91 163.5,-85 169.5,-79 175.5,-79 175.5,-79 232.5,-79 232.5,-79 238.5,-79 244.5,-85 244.5,-91 244.5,-91 244.5,-119 244.5,-119 244.5,-125 238.5,-131 232.5,-131"/>
+<text text-anchor="middle" x="204" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">哥轄族</text>
+<text text-anchor="middle" x="204" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">8,600人</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M204,-157.94C204,-152.15 204,-145.46 204,-138.86"/>
+<polygon fill="#507d68" stroke="#507d68" points="206.63,-138.7 204,-131.2 201.38,-138.7 206.63,-138.7"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#c9ddeb" stroke="#507d68" d="M356.5,-131C356.5,-131 291.5,-131 291.5,-131 285.5,-131 279.5,-125 279.5,-119 279.5,-119 279.5,-91 279.5,-91 279.5,-85 285.5,-79 291.5,-79 291.5,-79 356.5,-79 356.5,-79 362.5,-79 368.5,-85 368.5,-91 368.5,-91 368.5,-119 368.5,-119 368.5,-125 362.5,-131 356.5,-131"/>
+<text text-anchor="middle" x="324" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#18344d">米拉利族</text>
+<text text-anchor="middle" x="324" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#18344d">6,200人</text>
+</g>
+<!-- A&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>A&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M233.66,-157.94C245.71,-151.02 259.97,-142.81 273.57,-135"/>
+<polygon fill="#507d68" stroke="#507d68" points="274.98,-137.22 280.17,-131.2 272.36,-132.66 274.98,-137.22"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122,-52C122,-52 12,-52 12,-52 6,-52 0,-46 0,-40 0,-40 0,-12 0,-12 0,-6 6,0 12,0 12,0 122,0 122,0 128,0 134,-6 134,-12 134,-12 134,-40 134,-40 134,-46 128,-52 122,-52"/>
+<text text-anchor="middle" x="67" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">布料與罩棚</text>
+<text text-anchor="middle" x="67" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">兩輛車・四隻牛</text>
+</g>
+<!-- B&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>B&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M79.78,-78.79C78.25,-72.61 76.6,-65.91 75.01,-59.44"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.52,-58.66 73.17,-52.01 72.42,-59.92 77.52,-58.66"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M244,-52C244,-52 164,-52 164,-52 158,-52 152,-46 152,-40 152,-40 152,-12 152,-12 152,-6 158,0 164,0 164,0 244,0 244,0 250,0 256,-6 256,-12 256,-12 256,-40 256,-40 256,-46 250,-52 244,-52"/>
+<text text-anchor="middle" x="204" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">約櫃與聖物</text>
+<text text-anchor="middle" x="204" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">肩膀抬運</text>
+</g>
+<!-- C&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M204,-78.79C204,-72.74 204,-66.2 204,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="206.63,-59.51 204,-52.01 201.38,-59.51 206.63,-59.51"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf3ed" stroke="#507d68" d="M396,-52C396,-52 286,-52 286,-52 280,-52 274,-46 274,-40 274,-40 274,-12 274,-12 274,-6 280,0 286,0 286,0 396,0 396,0 402,0 408,-6 408,-12 408,-12 408,-40 408,-40 408,-46 402,-52 396,-52"/>
+<text text-anchor="middle" x="341" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">木板與柱座</text>
+<text text-anchor="middle" x="341" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">四輛車・八隻牛</text>
+</g>
+<!-- D&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>D&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M329.57,-78.79C330.93,-72.61 332.41,-65.91 333.84,-59.44"/>
+<polygon fill="#507d68" stroke="#507d68" points="336.43,-59.9 335.48,-52.01 331.3,-58.76 336.43,-59.9"/>
+</g>
+</g>
+</svg>

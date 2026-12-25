@@ -1,0 +1,72 @@
+<svg width="283pt" height="396pt"
+ viewBox="0.00 0.00 282.80 395.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 381.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M174.5,-367C174.5,-367 79.5,-367 79.5,-367 73.5,-367 67.5,-361 67.5,-355 67.5,-355 67.5,-327 67.5,-327 67.5,-321 73.5,-315 79.5,-315 79.5,-315 174.5,-315 174.5,-315 180.5,-315 186.5,-321 186.5,-327 186.5,-327 186.5,-355 186.5,-355 186.5,-361 180.5,-367 174.5,-367"/>
+<text text-anchor="middle" x="127" y="-346" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以色列頭生的</text>
+<text text-anchor="middle" x="127" y="-329" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">歸神所有</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M204.5,-288C204.5,-288 49.5,-288 49.5,-288 43.5,-288 37.5,-282 37.5,-276 37.5,-276 37.5,-264 37.5,-264 37.5,-258 43.5,-252 49.5,-252 49.5,-252 204.5,-252 204.5,-252 210.5,-252 216.5,-258 216.5,-264 216.5,-264 216.5,-276 216.5,-276 216.5,-282 210.5,-288 204.5,-288"/>
+<text text-anchor="middle" x="127" y="-266.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神揀選利未人代替他們</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M127,-314.7C127,-308.67 127,-302.24 127,-296.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="129.63,-295.83 127,-288.33 124.38,-295.83 129.63,-295.83"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#f3d28b" stroke="#507d68" d="M182,-225C182,-225 72,-225 72,-225 66,-225 60,-219 60,-213 60,-213 60,-201 60,-201 60,-195 66,-189 72,-189 72,-189 182,-189 182,-189 188,-189 194,-195 194,-201 194,-201 194,-213 194,-213 194,-219 188,-225 182,-225"/>
+<text text-anchor="middle" x="127" y="-203.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">利未人歸神所有</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M127,-251.68C127,-245.84 127,-239.19 127,-232.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="129.63,-232.65 127,-225.15 124.38,-232.65 129.63,-232.65"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M227,-162C227,-162 27,-162 27,-162 21,-162 15,-156 15,-150 15,-150 15,-138 15,-138 15,-132 21,-126 27,-126 27,-126 227,-126 227,-126 233,-126 239,-132 239,-138 239,-138 239,-150 239,-150 239,-156 233,-162 227,-162"/>
+<text text-anchor="middle" x="127" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神將利未人交付亞倫及其兒子</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M127,-188.68C127,-182.84 127,-176.19 127,-169.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="129.63,-169.65 127,-162.15 124.38,-169.65 129.63,-169.65"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M204.5,-99C204.5,-99 49.5,-99 49.5,-99 43.5,-99 37.5,-93 37.5,-87 37.5,-87 37.5,-75 37.5,-75 37.5,-69 43.5,-63 49.5,-63 49.5,-63 204.5,-63 204.5,-63 210.5,-63 216.5,-69 216.5,-75 216.5,-75 216.5,-87 216.5,-87 216.5,-93 210.5,-99 204.5,-99"/>
+<text text-anchor="middle" x="127" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">利未人代表以色列服事</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M127,-125.68C127,-119.84 127,-113.19 127,-106.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="129.63,-106.65 127,-99.15 124.38,-106.65 129.63,-106.65"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M242,-36C242,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 242,0 242,0 248,0 254,-6 254,-12 254,-12 254,-24 254,-24 254,-30 248,-36 242,-36"/>
+<text text-anchor="middle" x="127" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">保護以色列人免受聖所相關的災殃</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M127,-62.68C127,-56.84 127,-50.19 127,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="129.63,-43.65 127,-36.15 124.38,-43.65 129.63,-43.65"/>
+</g>
+</g>
+</svg>

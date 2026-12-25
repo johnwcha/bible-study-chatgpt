@@ -1,0 +1,62 @@
+<svg width="480pt" height="223pt"
+ viewBox="0.00 0.00 480.30 222.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 208.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M269,-194C269,-194 174,-194 174,-194 168,-194 162,-188 162,-182 162,-182 162,-154 162,-154 162,-148 168,-142 174,-142 174,-142 269,-142 269,-142 275,-142 281,-148 281,-154 281,-154 281,-182 281,-182 281,-188 275,-194 269,-194"/>
+<text text-anchor="middle" x="221.5" y="-173" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">全部利未男性</text>
+<text text-anchor="middle" x="221.5" y="-156" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">22,300人</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#f4d1cb" stroke="#507d68" d="M197,-115C197,-115 12,-115 12,-115 6,-115 0,-109 0,-103 0,-103 0,-75 0,-75 0,-69 6,-63 12,-63 12,-63 197,-63 197,-63 203,-63 209,-69 209,-75 209,-75 209,-103 209,-103 209,-109 203,-115 197,-115"/>
+<text text-anchor="middle" x="104.5" y="-94" font-family="Noto Sans CJK TC" font-size="15.00" fill="#68251b">本身就是頭生男子的利未人</text>
+<text text-anchor="middle" x="104.5" y="-77" font-family="Noto Sans CJK TC" font-size="15.00" fill="#68251b">300人</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M183.19,-141.79C172.27,-134.6 160.28,-126.71 149.03,-119.3"/>
+<polygon fill="#507d68" stroke="#507d68" points="150.2,-116.94 142.5,-115.01 147.32,-121.32 150.2,-116.94"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#dce9dc" stroke="#507d68" d="M439.5,-115C439.5,-115 239.5,-115 239.5,-115 233.5,-115 227.5,-109 227.5,-103 227.5,-103 227.5,-75 227.5,-75 227.5,-69 233.5,-63 239.5,-63 239.5,-63 439.5,-63 439.5,-63 445.5,-63 451.5,-69 451.5,-75 451.5,-75 451.5,-103 451.5,-103 451.5,-109 445.5,-115 439.5,-115"/>
+<text text-anchor="middle" x="339.5" y="-94" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">可代替其他頭生男子的利未人</text>
+<text text-anchor="middle" x="339.5" y="-77" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">22,000人</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M260.14,-141.79C271.15,-134.6 283.24,-126.71 294.59,-119.3"/>
+<polygon fill="#507d68" stroke="#507d68" points="296.33,-121.3 301.18,-115.01 293.46,-116.91 296.33,-121.3"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M174.5,-36C174.5,-36 34.5,-36 34.5,-36 28.5,-36 22.5,-30 22.5,-24 22.5,-24 22.5,-12 22.5,-12 22.5,-6 28.5,0 34.5,0 34.5,0 174.5,0 174.5,0 180.5,0 186.5,-6 186.5,-12 186.5,-12 186.5,-24 186.5,-24 186.5,-30 180.5,-36 174.5,-36"/>
+<text text-anchor="middle" x="104.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">解除自身的贖回義務</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M104.5,-62.7C104.5,-56.67 104.5,-50.24 104.5,-44.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-43.83 104.5,-36.33 101.88,-43.83 107.13,-43.83"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M439.5,-36C439.5,-36 239.5,-36 239.5,-36 233.5,-36 227.5,-30 227.5,-24 227.5,-24 227.5,-12 227.5,-12 227.5,-6 233.5,0 239.5,0 239.5,0 439.5,0 439.5,0 445.5,0 451.5,-6 451.5,-12 451.5,-12 451.5,-24 451.5,-24 451.5,-30 445.5,-36 439.5,-36"/>
+<text text-anchor="middle" x="339.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">代替22,000名以色列頭生男子</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M339.5,-62.7C339.5,-56.67 339.5,-50.24 339.5,-44.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="342.13,-43.83 339.5,-36.33 336.88,-43.83 342.13,-43.83"/>
+</g>
+</g>
+</svg>

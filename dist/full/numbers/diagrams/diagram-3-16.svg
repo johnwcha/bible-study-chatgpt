@@ -1,0 +1,113 @@
+<svg width="419pt" height="302pt"
+ viewBox="0.00 0.00 418.80 301.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 287.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M164.5,-273C164.5,-273 114.5,-273 114.5,-273 108.5,-273 102.5,-267 102.5,-261 102.5,-261 102.5,-233 102.5,-233 102.5,-227 108.5,-221 114.5,-221 114.5,-221 164.5,-221 164.5,-221 170.5,-221 176.5,-227 176.5,-233 176.5,-233 176.5,-261 176.5,-261 176.5,-267 170.5,-273 164.5,-273"/>
+<text text-anchor="middle" x="139.5" y="-252" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">亞倫</text>
+<text text-anchor="middle" x="139.5" y="-235" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">大祭司</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-194C107,-194 12,-194 12,-194 6,-194 0,-188 0,-182 0,-182 0,-154 0,-154 0,-148 6,-142 12,-142 12,-142 107,-142 107,-142 113,-142 119,-148 119,-154 119,-154 119,-182 119,-182 119,-188 113,-194 107,-194"/>
+<text text-anchor="middle" x="59.5" y="-173" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以利亞撒</text>
+<text text-anchor="middle" x="59.5" y="-156" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">監督聖所服事</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M113.31,-220.79C106.19,-213.94 98.41,-206.45 91.03,-199.34"/>
+<polygon fill="#507d68" stroke="#507d68" points="92.7,-197.32 85.48,-194.01 89.06,-201.1 92.7,-197.32"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M289.5,-194C289.5,-194 149.5,-194 149.5,-194 143.5,-194 137.5,-188 137.5,-182 137.5,-182 137.5,-154 137.5,-154 137.5,-148 143.5,-142 149.5,-142 149.5,-142 289.5,-142 289.5,-142 295.5,-142 301.5,-148 301.5,-154 301.5,-154 301.5,-182 301.5,-182 301.5,-188 295.5,-194 289.5,-194"/>
+<text text-anchor="middle" x="219.5" y="-173" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以他瑪</text>
+<text text-anchor="middle" x="219.5" y="-156" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">指定搬運工作的監督</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M165.69,-220.79C172.81,-213.94 180.59,-206.45 187.97,-199.34"/>
+<polygon fill="#507d68" stroke="#507d68" points="189.94,-201.1 193.52,-194.01 186.3,-197.32 189.94,-201.1"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M99.5,-115C99.5,-115 19.5,-115 19.5,-115 13.5,-115 7.5,-109 7.5,-103 7.5,-103 7.5,-75 7.5,-75 7.5,-69 13.5,-63 19.5,-63 19.5,-63 99.5,-63 99.5,-63 105.5,-63 111.5,-69 111.5,-75 111.5,-75 111.5,-103 111.5,-103 111.5,-109 105.5,-115 99.5,-115"/>
+<text text-anchor="middle" x="59.5" y="-94" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以利撒反</text>
+<text text-anchor="middle" x="59.5" y="-77" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">哥轄族首領</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M59.5,-141.79C59.5,-135.74 59.5,-129.2 59.5,-122.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-122.51 59.5,-115.01 56.88,-122.51 62.13,-122.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M240.5,-115C240.5,-115 160.5,-115 160.5,-115 154.5,-115 148.5,-109 148.5,-103 148.5,-103 148.5,-75 148.5,-75 148.5,-69 154.5,-63 160.5,-63 160.5,-63 240.5,-63 240.5,-63 246.5,-63 252.5,-69 252.5,-75 252.5,-75 252.5,-103 252.5,-103 252.5,-109 246.5,-115 240.5,-115"/>
+<text text-anchor="middle" x="200.5" y="-94" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以利雅薩</text>
+<text text-anchor="middle" x="200.5" y="-77" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">革順族首領</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M213.28,-141.79C211.75,-135.61 210.1,-128.91 208.51,-122.44"/>
+<polygon fill="#507d68" stroke="#507d68" points="211.02,-121.66 206.67,-115.01 205.92,-122.92 211.02,-121.66"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M378,-115C378,-115 283,-115 283,-115 277,-115 271,-109 271,-103 271,-103 271,-75 271,-75 271,-69 277,-63 283,-63 283,-63 378,-63 378,-63 384,-63 390,-69 390,-75 390,-75 390,-103 390,-103 390,-109 384,-115 378,-115"/>
+<text text-anchor="middle" x="330.5" y="-94" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">蘇列</text>
+<text text-anchor="middle" x="330.5" y="-77" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">米拉利族首領</text>
+</g>
+<!-- C&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M255.85,-141.79C266.2,-134.6 277.58,-126.71 288.26,-119.3"/>
+<polygon fill="#507d68" stroke="#507d68" points="289.79,-121.44 294.45,-115.01 286.79,-117.12 289.79,-121.44"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf3ed" stroke="#507d68" d="M92,-36C92,-36 27,-36 27,-36 21,-36 15,-30 15,-24 15,-24 15,-12 15,-12 15,-6 21,0 27,0 27,0 92,0 92,0 98,0 104,-6 104,-12 104,-12 104,-24 104,-24 104,-30 98,-36 92,-36"/>
+<text text-anchor="middle" x="59.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">聖所器具</text>
+</g>
+<!-- D&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>D&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M59.5,-62.7C59.5,-56.67 59.5,-50.24 59.5,-44.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-43.83 59.5,-36.33 56.88,-43.83 62.13,-43.83"/>
+</g>
+<!-- H -->
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#edf3ed" stroke="#507d68" d="M240.5,-36C240.5,-36 160.5,-36 160.5,-36 154.5,-36 148.5,-30 148.5,-24 148.5,-24 148.5,-12 148.5,-12 148.5,-6 154.5,0 160.5,0 160.5,0 240.5,0 240.5,0 246.5,0 252.5,-6 252.5,-12 252.5,-12 252.5,-24 252.5,-24 252.5,-30 246.5,-36 240.5,-36"/>
+<text text-anchor="middle" x="200.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">幔子與罩棚</text>
+</g>
+<!-- E&#45;&gt;H -->
+<g id="edge7" class="edge">
+<title>E&#45;&gt;H</title>
+<path fill="none" stroke="#507d68" d="M200.5,-62.7C200.5,-56.67 200.5,-50.24 200.5,-44.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="203.13,-43.83 200.5,-36.33 197.88,-43.83 203.13,-43.83"/>
+</g>
+<!-- I -->
+<g id="node9" class="node">
+<title>I</title>
+<path fill="#edf3ed" stroke="#507d68" d="M370.5,-36C370.5,-36 290.5,-36 290.5,-36 284.5,-36 278.5,-30 278.5,-24 278.5,-24 278.5,-12 278.5,-12 278.5,-6 284.5,0 290.5,0 290.5,0 370.5,0 370.5,0 376.5,0 382.5,-6 382.5,-12 382.5,-12 382.5,-24 382.5,-24 382.5,-30 376.5,-36 370.5,-36"/>
+<text text-anchor="middle" x="330.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">木板與支架</text>
+</g>
+<!-- F&#45;&gt;I -->
+<g id="edge8" class="edge">
+<title>F&#45;&gt;I</title>
+<path fill="none" stroke="#507d68" d="M330.5,-62.7C330.5,-56.67 330.5,-50.24 330.5,-44.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="333.13,-43.83 330.5,-36.33 327.88,-43.83 333.13,-43.83"/>
+</g>
+</g>
+</svg>

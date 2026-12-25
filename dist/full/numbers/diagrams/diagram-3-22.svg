@@ -1,0 +1,74 @@
+<svg width="178pt" height="428pt"
+ viewBox="0.00 0.00 177.80 427.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 413.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M129.5,-399C129.5,-399 19.5,-399 19.5,-399 13.5,-399 7.5,-393 7.5,-387 7.5,-387 7.5,-359 7.5,-359 7.5,-353 13.5,-347 19.5,-347 19.5,-347 129.5,-347 129.5,-347 135.5,-347 141.5,-353 141.5,-359 141.5,-359 141.5,-387 141.5,-387 141.5,-393 135.5,-399 129.5,-399"/>
+<text text-anchor="middle" x="74.5" y="-378" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以色列頭生男子</text>
+<text text-anchor="middle" x="74.5" y="-361" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">22,273人</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114.5,-320C114.5,-320 34.5,-320 34.5,-320 28.5,-320 22.5,-314 22.5,-308 22.5,-308 22.5,-280 22.5,-280 22.5,-274 28.5,-268 34.5,-268 34.5,-268 114.5,-268 114.5,-268 120.5,-268 126.5,-274 126.5,-280 126.5,-280 126.5,-308 126.5,-308 126.5,-314 120.5,-320 114.5,-320"/>
+<text text-anchor="middle" x="74.5" y="-299" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">減去利未人</text>
+<text text-anchor="middle" x="74.5" y="-282" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">22,000人</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M74.5,-346.79C74.5,-340.74 74.5,-334.2 74.5,-327.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-327.51 74.5,-320.01 71.88,-327.51 77.13,-327.51"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#f3d28b" stroke="#507d68" d="M96.5,-241C96.5,-241 52.5,-241 52.5,-241 46.5,-241 40.5,-235 40.5,-229 40.5,-229 40.5,-201 40.5,-201 40.5,-195 46.5,-189 52.5,-189 52.5,-189 96.5,-189 96.5,-189 102.5,-189 108.5,-195 108.5,-201 108.5,-201 108.5,-229 108.5,-229 108.5,-235 102.5,-241 96.5,-241"/>
+<text text-anchor="middle" x="74.5" y="-220" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">差額</text>
+<text text-anchor="middle" x="74.5" y="-203" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">273人</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M74.5,-267.79C74.5,-261.74 74.5,-255.2 74.5,-248.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-248.51 74.5,-241.01 71.88,-248.51 77.13,-248.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122,-162C122,-162 27,-162 27,-162 21,-162 15,-156 15,-150 15,-150 15,-138 15,-138 15,-132 21,-126 27,-126 27,-126 122,-126 122,-126 128,-126 134,-132 134,-138 134,-138 134,-150 134,-150 134,-156 128,-162 122,-162"/>
+<text text-anchor="middle" x="74.5" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">每人五舍客勒</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M74.5,-188.7C74.5,-182.67 74.5,-176.24 74.5,-170.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-169.83 74.5,-162.33 71.88,-169.83 77.13,-169.83"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#dce9dc" stroke="#507d68" d="M125.5,-99C125.5,-99 23.5,-99 23.5,-99 17.5,-99 11.5,-93 11.5,-87 11.5,-87 11.5,-75 11.5,-75 11.5,-69 17.5,-63 23.5,-63 23.5,-63 125.5,-63 125.5,-63 131.5,-63 137.5,-69 137.5,-75 137.5,-75 137.5,-87 137.5,-87 137.5,-93 131.5,-99 125.5,-99"/>
+<text text-anchor="middle" x="74.5" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">共1,365舍客勒</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M74.5,-125.68C74.5,-119.84 74.5,-113.19 74.5,-106.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-106.65 74.5,-99.15 71.88,-106.65 77.13,-106.65"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-36C137,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 137,0 137,0 143,0 149,-6 149,-12 149,-12 149,-24 149,-24 149,-30 143,-36 137,-36"/>
+<text text-anchor="middle" x="74.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">交給亞倫及其兒子</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M74.5,-62.68C74.5,-56.84 74.5,-50.19 74.5,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-43.65 74.5,-36.15 71.88,-43.65 77.13,-43.65"/>
+</g>
+</g>
+</svg>

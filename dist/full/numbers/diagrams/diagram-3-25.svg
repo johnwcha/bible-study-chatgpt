@@ -1,0 +1,77 @@
+<svg width="178pt" height="476pt"
+ viewBox="0.00 0.00 177.80 475.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 461.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#dce9dc" stroke="#507d68" d="M120,-447C120,-447 29,-447 29,-447 23,-447 17,-441 17,-435 17,-435 17,-407 17,-407 17,-401 23,-395 29,-395 29,-395 120,-395 120,-395 126,-395 132,-401 132,-407 132,-407 132,-435 132,-435 132,-441 126,-447 120,-447"/>
+<text text-anchor="middle" x="74.5" y="-426" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神的救贖</text>
+<text text-anchor="middle" x="74.5" y="-409" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">Redemption</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M112,-368C112,-368 37,-368 37,-368 31,-368 25,-362 25,-356 25,-356 25,-328 25,-328 25,-322 31,-316 37,-316 37,-316 112,-316 112,-316 118,-316 124,-322 124,-328 124,-328 124,-356 124,-356 124,-362 118,-368 112,-368"/>
+<text text-anchor="middle" x="74.5" y="-347" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">歸神所有</text>
+<text text-anchor="middle" x="74.5" y="-330" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">Belonging</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M74.5,-394.79C74.5,-388.74 74.5,-382.2 74.5,-375.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-375.51 74.5,-368.01 71.88,-375.51 77.13,-375.51"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#f3d28b" stroke="#507d68" d="M123,-289C123,-289 26,-289 26,-289 20,-289 14,-283 14,-277 14,-277 14,-249 14,-249 14,-243 20,-237 26,-237 26,-237 123,-237 123,-237 129,-237 135,-243 135,-249 135,-249 135,-277 135,-277 135,-283 129,-289 123,-289"/>
+<text text-anchor="middle" x="74.5" y="-268" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">分別為聖</text>
+<text text-anchor="middle" x="74.5" y="-251" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">Consecration</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M74.5,-315.79C74.5,-309.74 74.5,-303.2 74.5,-296.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-296.51 74.5,-289.01 71.88,-296.51 77.13,-296.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M123.5,-210C123.5,-210 25.5,-210 25.5,-210 19.5,-210 13.5,-204 13.5,-198 13.5,-198 13.5,-170 13.5,-170 13.5,-164 19.5,-158 25.5,-158 25.5,-158 123.5,-158 123.5,-158 129.5,-158 135.5,-164 135.5,-170 135.5,-170 135.5,-198 135.5,-198 135.5,-204 129.5,-210 123.5,-210"/>
+<text text-anchor="middle" x="74.5" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">指定職分</text>
+<text text-anchor="middle" x="74.5" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">Appointment</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M74.5,-236.79C74.5,-230.74 74.5,-224.2 74.5,-217.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-217.51 74.5,-210.01 71.88,-217.51 77.13,-217.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-131C137,-131 12,-131 12,-131 6,-131 0,-125 0,-119 0,-119 0,-91 0,-91 0,-85 6,-79 12,-79 12,-79 137,-79 137,-79 143,-79 149,-85 149,-91 149,-91 149,-119 149,-119 149,-125 143,-131 137,-131"/>
+<text text-anchor="middle" x="74.5" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">服事與看守</text>
+<text text-anchor="middle" x="74.5" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">Avad and Shamar</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M74.5,-157.79C74.5,-151.74 74.5,-145.2 74.5,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-138.51 74.5,-131.01 71.88,-138.51 77.13,-138.51"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#d8ae54" stroke="#507d68" d="M132.5,-52C132.5,-52 16.5,-52 16.5,-52 10.5,-52 4.5,-46 4.5,-40 4.5,-40 4.5,-12 4.5,-12 4.5,-6 10.5,0 16.5,0 16.5,0 132.5,0 132.5,0 138.5,0 144.5,-6 144.5,-12 144.5,-12 144.5,-40 144.5,-40 144.5,-46 138.5,-52 132.5,-52"/>
+<text text-anchor="middle" x="74.5" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">神住在百姓中間</text>
+<text text-anchor="middle" x="74.5" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">Divine Presence</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M74.5,-78.79C74.5,-72.74 74.5,-66.2 74.5,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-59.51 74.5,-52.01 71.88,-59.51 77.13,-59.51"/>
+</g>
+</g>
+</svg>

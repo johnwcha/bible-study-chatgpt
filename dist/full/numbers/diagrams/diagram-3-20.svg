@@ -1,0 +1,84 @@
+<svg width="315pt" height="270pt"
+ viewBox="0.00 0.00 314.80 269.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 255.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M189.5,-241C189.5,-241 79.5,-241 79.5,-241 73.5,-241 67.5,-235 67.5,-229 67.5,-229 67.5,-201 67.5,-201 67.5,-195 73.5,-189 79.5,-189 79.5,-189 189.5,-189 189.5,-189 195.5,-189 201.5,-195 201.5,-201 201.5,-201 201.5,-229 201.5,-229 201.5,-235 195.5,-241 189.5,-241"/>
+<text text-anchor="middle" x="134.5" y="-220" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以色列頭生男子</text>
+<text text-anchor="middle" x="134.5" y="-203" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">22,273人</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#dce9dc" stroke="#507d68" d="M119,-162C119,-162 54,-162 54,-162 48,-162 42,-156 42,-150 42,-150 42,-138 42,-138 42,-132 48,-126 54,-126 54,-126 119,-126 119,-126 125,-126 131,-132 131,-138 131,-138 131,-150 131,-150 131,-156 125,-162 119,-162"/>
+<text text-anchor="middle" x="86.5" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">22,000人</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M116.9,-188.7C112.32,-182.12 107.41,-175.06 102.9,-168.58"/>
+<polygon fill="#507d68" stroke="#507d68" points="104.99,-166.98 98.55,-162.33 100.68,-169.98 104.99,-166.98"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#f3d28b" stroke="#507d68" d="M219.5,-162C219.5,-162 175.5,-162 175.5,-162 169.5,-162 163.5,-156 163.5,-150 163.5,-150 163.5,-138 163.5,-138 163.5,-132 169.5,-126 175.5,-126 175.5,-126 219.5,-126 219.5,-126 225.5,-126 231.5,-132 231.5,-138 231.5,-138 231.5,-150 231.5,-150 231.5,-156 225.5,-162 219.5,-162"/>
+<text text-anchor="middle" x="197.5" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">273人</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M157.6,-188.7C163.73,-181.98 170.32,-174.77 176.34,-168.17"/>
+<polygon fill="#507d68" stroke="#507d68" points="178.56,-169.63 181.68,-162.33 174.69,-166.09 178.56,-169.63"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-99C107,-99 12,-99 12,-99 6,-99 0,-93 0,-87 0,-87 0,-75 0,-75 0,-69 6,-63 12,-63 12,-63 107,-63 107,-63 113,-63 119,-69 119,-75 119,-75 119,-87 119,-87 119,-93 113,-99 107,-99"/>
+<text text-anchor="middle" x="59.5" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">由利未人代替</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M78.84,-125.68C76.13,-119.58 73.04,-112.6 70.14,-106.04"/>
+<polygon fill="#507d68" stroke="#507d68" points="72.53,-104.94 67.09,-99.15 67.73,-107.07 72.53,-104.94"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M274,-99C274,-99 149,-99 149,-99 143,-99 137,-93 137,-87 137,-87 137,-75 137,-75 137,-69 143,-63 149,-63 149,-63 274,-63 274,-63 280,-63 286,-69 286,-75 286,-75 286,-87 286,-87 286,-93 280,-99 274,-99"/>
+<text text-anchor="middle" x="211.5" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">每人繳付五舍客勒</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M201.47,-125.68C202.85,-119.71 204.41,-112.9 205.89,-106.46"/>
+<polygon fill="#507d68" stroke="#507d68" points="208.44,-107.05 207.56,-99.15 203.33,-105.87 208.44,-107.05"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-36C107,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 107,0 107,0 113,0 119,-6 119,-12 119,-12 119,-24 119,-24 119,-30 113,-36 107,-36"/>
+<text text-anchor="middle" x="59.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">完成代替安排</text>
+</g>
+<!-- D&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M59.5,-62.68C59.5,-56.84 59.5,-50.19 59.5,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-43.65 59.5,-36.15 56.88,-43.65 62.13,-43.65"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf3ed" stroke="#507d68" d="M259,-36C259,-36 164,-36 164,-36 158,-36 152,-30 152,-24 152,-24 152,-12 152,-12 152,-6 158,0 164,0 164,0 259,0 259,0 265,0 271,-6 271,-12 271,-12 271,-24 271,-24 271,-30 265,-36 259,-36"/>
+<text text-anchor="middle" x="211.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">完成金錢贖回</text>
+</g>
+<!-- E&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M211.5,-62.68C211.5,-56.84 211.5,-50.19 211.5,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="214.13,-43.65 211.5,-36.15 208.88,-43.65 214.13,-43.65"/>
+</g>
+</g>
+</svg>

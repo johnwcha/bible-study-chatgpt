@@ -1,0 +1,61 @@
+<svg width="341pt" height="207pt"
+ viewBox="0.00 0.00 340.80 206.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 192.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M180.5,-178C180.5,-178 100.5,-178 100.5,-178 94.5,-178 88.5,-172 88.5,-166 88.5,-166 88.5,-154 88.5,-154 88.5,-148 94.5,-142 100.5,-142 100.5,-142 180.5,-142 180.5,-142 186.5,-142 192.5,-148 192.5,-154 192.5,-154 192.5,-166 192.5,-166 192.5,-172 186.5,-178 180.5,-178"/>
+<text text-anchor="middle" x="140.5" y="-156.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">22,273張籤</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#dce9dc" stroke="#507d68" d="M103,-115C103,-115 16,-115 16,-115 10,-115 4,-109 4,-103 4,-103 4,-75 4,-75 4,-69 10,-63 16,-63 16,-63 103,-63 103,-63 109,-63 115,-69 115,-75 115,-75 115,-103 115,-103 115,-109 109,-115 103,-115"/>
+<text text-anchor="middle" x="59.5" y="-94" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">22,000張</text>
+<text text-anchor="middle" x="59.5" y="-77" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">בן לוי 利未人</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M120.48,-141.94C112.71,-135.33 103.59,-127.56 94.8,-120.07"/>
+<polygon fill="#507d68" stroke="#507d68" points="96.5,-118.07 89.08,-115.2 93.09,-122.06 96.5,-118.07"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#f3d28b" stroke="#507d68" d="M300,-115C300,-115 145,-115 145,-115 139,-115 133,-109 133,-103 133,-103 133,-75 133,-75 133,-69 139,-63 145,-63 145,-63 300,-63 300,-63 306,-63 312,-69 312,-75 312,-75 312,-103 312,-103 312,-109 306,-115 300,-115"/>
+<text text-anchor="middle" x="222.5" y="-94" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">273張</text>
+<text text-anchor="middle" x="222.5" y="-77" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">חמשה שקלים 五舍客勒</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M160.77,-141.94C168.63,-135.33 177.87,-127.56 186.77,-120.07"/>
+<polygon fill="#507d68" stroke="#507d68" points="188.5,-122.04 192.55,-115.2 185.12,-118.02 188.5,-122.04"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-36C107,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 107,0 107,0 113,0 119,-6 119,-12 119,-12 119,-24 119,-24 119,-30 113,-36 107,-36"/>
+<text text-anchor="middle" x="59.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">由利未人代替</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M59.5,-62.7C59.5,-56.67 59.5,-50.24 59.5,-44.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-43.83 59.5,-36.33 56.88,-43.83 62.13,-43.83"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M270,-36C270,-36 175,-36 175,-36 169,-36 163,-30 163,-24 163,-24 163,-12 163,-12 163,-6 169,0 175,0 175,0 270,0 270,0 276,0 282,-6 282,-12 282,-12 282,-24 282,-24 282,-30 276,-36 270,-36"/>
+<text text-anchor="middle" x="222.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">繳付五舍客勒</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M222.5,-62.7C222.5,-56.67 222.5,-50.24 222.5,-44.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="225.13,-43.83 222.5,-36.33 219.88,-43.83 225.13,-43.83"/>
+</g>
+</g>
+</svg>

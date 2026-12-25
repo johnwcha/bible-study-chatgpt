@@ -1,0 +1,64 @@
+<svg width="475pt" height="239pt"
+ viewBox="0.00 0.00 474.80 238.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 224.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M260.5,-210C260.5,-210 186.5,-210 186.5,-210 180.5,-210 174.5,-204 174.5,-198 174.5,-198 174.5,-170 174.5,-170 174.5,-164 180.5,-158 186.5,-158 186.5,-158 260.5,-158 260.5,-158 266.5,-158 272.5,-164 272.5,-170 272.5,-170 272.5,-198 272.5,-198 272.5,-204 266.5,-210 260.5,-210"/>
+<text text-anchor="middle" x="223.5" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">קרב Qarav</text>
+<text text-anchor="middle" x="223.5" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">接近</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-131C137,-131 12,-131 12,-131 6,-131 0,-125 0,-119 0,-119 0,-91 0,-91 0,-85 6,-79 12,-79 12,-79 137,-79 137,-79 143,-79 149,-85 149,-91 149,-91 149,-119 149,-119 149,-125 143,-131 137,-131"/>
+<text text-anchor="middle" x="74.5" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">קָרְבָּן Korban</text>
+<text text-anchor="middle" x="74.5" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">帶到神面前的供物</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M174.71,-157.79C160.29,-150.33 144.39,-142.12 129.6,-134.47"/>
+<polygon fill="#507d68" stroke="#507d68" points="130.76,-132.12 122.89,-131.01 128.35,-136.78 130.76,-132.12"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M268,-131C268,-131 179,-131 179,-131 173,-131 167,-125 167,-119 167,-119 167,-91 167,-91 167,-85 173,-79 179,-79 179,-79 268,-79 268,-79 274,-79 280,-85 280,-91 280,-91 280,-119 280,-119 280,-125 274,-131 268,-131"/>
+<text text-anchor="middle" x="223.5" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">הִקְרִיב Hikriv</text>
+<text text-anchor="middle" x="223.5" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">帶近・獻上</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M223.5,-157.79C223.5,-151.74 223.5,-145.2 223.5,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="226.13,-138.51 223.5,-131.01 220.88,-138.51 226.13,-138.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M403,-131C403,-131 310,-131 310,-131 304,-131 298,-125 298,-119 298,-119 298,-91 298,-91 298,-85 304,-79 310,-79 310,-79 403,-79 403,-79 409,-79 415,-85 415,-91 415,-91 415,-119 415,-119 415,-125 409,-131 403,-131"/>
+<text text-anchor="middle" x="356.5" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">הַקְרֵב Hakrev</text>
+<text text-anchor="middle" x="356.5" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">使之近前來</text>
+</g>
+<!-- A&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>A&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M267.05,-157.79C279.69,-150.47 293.6,-142.42 306.6,-134.89"/>
+<polygon fill="#507d68" stroke="#507d68" points="308.13,-137.04 313.31,-131.01 305.5,-132.49 308.13,-137.04"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M434,-52C434,-52 279,-52 279,-52 273,-52 267,-46 267,-40 267,-40 267,-12 267,-12 267,-6 273,0 279,0 279,0 434,0 434,0 440,0 446,-6 446,-12 446,-12 446,-40 446,-40 446,-46 440,-52 434,-52"/>
+<text text-anchor="middle" x="356.5" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">民數記3:6</text>
+<text text-anchor="middle" x="356.5" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">利未人被帶到祭司面前</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M356.5,-78.79C356.5,-72.74 356.5,-66.2 356.5,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="359.13,-59.51 356.5,-52.01 353.88,-59.51 359.13,-59.51"/>
+</g>
+</g>
+</svg>

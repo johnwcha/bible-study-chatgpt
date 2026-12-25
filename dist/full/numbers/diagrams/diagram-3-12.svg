@@ -1,0 +1,60 @@
+<svg width="193pt" height="333pt"
+ viewBox="0.00 0.00 192.80 332.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 318.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#b7c8d6" stroke="#507d68" d="M121.5,-304C121.5,-304 42.5,-304 42.5,-304 36.5,-304 30.5,-298 30.5,-292 30.5,-292 30.5,-264 30.5,-264 30.5,-258 36.5,-252 42.5,-252 42.5,-252 121.5,-252 121.5,-252 127.5,-252 133.5,-258 133.5,-264 133.5,-264 133.5,-292 133.5,-292 133.5,-298 127.5,-304 121.5,-304"/>
+<text text-anchor="middle" x="82" y="-283" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203447">最外層</text>
+<text text-anchor="middle" x="82" y="-266" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203447">Tachash 皮</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#b86255" stroke="#507d68" d="M129.5,-225C129.5,-225 34.5,-225 34.5,-225 28.5,-225 22.5,-219 22.5,-213 22.5,-213 22.5,-201 22.5,-201 22.5,-195 28.5,-189 34.5,-189 34.5,-189 129.5,-189 129.5,-189 135.5,-189 141.5,-195 141.5,-201 141.5,-201 141.5,-213 141.5,-213 141.5,-219 135.5,-225 129.5,-225"/>
+<text text-anchor="middle" x="82" y="-203.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">染紅的公羊皮</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M82,-251.7C82,-245.67 82,-239.24 82,-233.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-232.83 82,-225.33 79.38,-232.83 84.63,-232.83"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#8d7358" stroke="#507d68" d="M122,-162C122,-162 42,-162 42,-162 36,-162 30,-156 30,-150 30,-150 30,-138 30,-138 30,-132 36,-126 42,-126 42,-126 122,-126 122,-126 128,-126 134,-132 134,-138 134,-138 134,-150 134,-150 134,-156 128,-162 122,-162"/>
+<text text-anchor="middle" x="82" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">山羊毛罩棚</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M82,-188.68C82,-182.84 82,-176.19 82,-169.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-169.65 82,-162.15 79.38,-169.65 84.63,-169.65"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#625887" stroke="#507d68" d="M152,-99C152,-99 12,-99 12,-99 6,-99 0,-93 0,-87 0,-87 0,-75 0,-75 0,-69 6,-63 12,-63 12,-63 152,-63 152,-63 158,-63 164,-69 164,-75 164,-75 164,-87 164,-87 164,-93 158,-99 152,-99"/>
+<text text-anchor="middle" x="82" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">細麻繡基路伯的帳幕</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M82,-125.68C82,-119.84 82,-113.19 82,-106.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-106.65 82,-99.15 79.38,-106.65 84.63,-106.65"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#f3d28b" stroke="#507d68" d="M144.5,-36C144.5,-36 19.5,-36 19.5,-36 13.5,-36 7.5,-30 7.5,-24 7.5,-24 7.5,-12 7.5,-12 7.5,-6 13.5,0 19.5,0 19.5,0 144.5,0 144.5,0 150.5,0 156.5,-6 156.5,-12 156.5,-12 156.5,-24 156.5,-24 156.5,-30 150.5,-36 144.5,-36"/>
+<text text-anchor="middle" x="82" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">聖所與至聖所內部</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M82,-62.68C82,-56.84 82,-50.19 82,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-43.65 82,-36.15 79.38,-43.65 84.63,-43.65"/>
+</g>
+</g>
+</svg>

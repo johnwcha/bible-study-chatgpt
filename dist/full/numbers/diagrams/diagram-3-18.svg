@@ -1,0 +1,84 @@
+<svg width="178pt" height="459pt"
+ viewBox="0.00 0.00 177.80 458.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 444.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122,-430C122,-430 27,-430 27,-430 21,-430 15,-424 15,-418 15,-418 15,-406 15,-406 15,-400 21,-394 27,-394 27,-394 122,-394 122,-394 128,-394 134,-400 134,-406 134,-406 134,-418 134,-418 134,-424 128,-430 122,-430"/>
+<text text-anchor="middle" x="74.5" y="-408.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">東方日出之地</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114.5,-367C114.5,-367 34.5,-367 34.5,-367 28.5,-367 22.5,-361 22.5,-355 22.5,-355 22.5,-327 22.5,-327 22.5,-321 28.5,-315 34.5,-315 34.5,-315 114.5,-315 114.5,-315 120.5,-315 126.5,-321 126.5,-327 126.5,-327 126.5,-355 126.5,-355 126.5,-361 120.5,-367 114.5,-367"/>
+<text text-anchor="middle" x="74.5" y="-346" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">猶大營</text>
+<text text-anchor="middle" x="74.5" y="-329" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">第一隊行軍</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M74.5,-393.94C74.5,-388.15 74.5,-381.46 74.5,-374.86"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-374.7 74.5,-367.2 71.88,-374.7 77.13,-374.7"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#f3d28b" stroke="#507d68" d="M137,-288C137,-288 12,-288 12,-288 6,-288 0,-282 0,-276 0,-276 0,-264 0,-264 0,-258 6,-252 12,-252 12,-252 137,-252 137,-252 143,-252 149,-258 149,-264 149,-264 149,-276 149,-276 149,-282 143,-288 137,-288"/>
+<text text-anchor="middle" x="74.5" y="-266.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">摩西、亞倫及祭司</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M74.5,-314.7C74.5,-308.67 74.5,-302.24 74.5,-296.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-295.83 74.5,-288.33 71.88,-295.83 77.13,-295.83"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122,-225C122,-225 27,-225 27,-225 21,-225 15,-219 15,-213 15,-213 15,-201 15,-201 15,-195 21,-189 27,-189 27,-189 122,-189 122,-189 128,-189 134,-195 134,-201 134,-201 134,-213 134,-213 134,-219 128,-225 122,-225"/>
+<text text-anchor="middle" x="74.5" y="-203.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">會幕院子入口</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M74.5,-251.68C74.5,-245.84 74.5,-239.19 74.5,-232.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-232.65 74.5,-225.15 71.88,-232.65 77.13,-232.65"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M92,-162C92,-162 57,-162 57,-162 51,-162 45,-156 45,-150 45,-150 45,-138 45,-138 45,-132 51,-126 57,-126 57,-126 92,-126 92,-126 98,-126 104,-132 104,-138 104,-138 104,-150 104,-150 104,-156 98,-162 92,-162"/>
+<text text-anchor="middle" x="74.5" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">祭壇</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M74.5,-188.68C74.5,-182.84 74.5,-176.19 74.5,-169.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-169.65 74.5,-162.15 71.88,-169.65 77.13,-169.65"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M92,-99C92,-99 57,-99 57,-99 51,-99 45,-93 45,-87 45,-87 45,-75 45,-75 45,-69 51,-63 57,-63 57,-63 92,-63 92,-63 98,-63 104,-69 104,-75 104,-75 104,-87 104,-87 104,-93 98,-99 92,-99"/>
+<text text-anchor="middle" x="74.5" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">聖所</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M74.5,-125.68C74.5,-119.84 74.5,-113.19 74.5,-106.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-106.65 74.5,-99.15 71.88,-106.65 77.13,-106.65"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#d8ae54" stroke="#507d68" d="M99.5,-36C99.5,-36 49.5,-36 49.5,-36 43.5,-36 37.5,-30 37.5,-24 37.5,-24 37.5,-12 37.5,-12 37.5,-6 43.5,0 49.5,0 49.5,0 99.5,0 99.5,0 105.5,0 111.5,-6 111.5,-12 111.5,-12 111.5,-24 111.5,-24 111.5,-30 105.5,-36 99.5,-36"/>
+<text text-anchor="middle" x="74.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">至聖所</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M74.5,-62.68C74.5,-56.84 74.5,-50.19 74.5,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-43.65 74.5,-36.15 71.88,-43.65 77.13,-43.65"/>
+</g>
+</g>
+</svg>

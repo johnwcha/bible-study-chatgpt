@@ -1,0 +1,83 @@
+<svg width="193pt" height="443pt"
+ viewBox="0.00 0.00 192.80 442.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 428.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122,-414C122,-414 42,-414 42,-414 36,-414 30,-408 30,-402 30,-402 30,-390 30,-390 30,-384 36,-378 42,-378 42,-378 122,-378 122,-378 128,-378 134,-384 134,-390 134,-390 134,-402 134,-402 134,-408 128,-414 122,-414"/>
+<text text-anchor="middle" x="82" y="-392.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神吩咐拔營</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M152,-351C152,-351 12,-351 12,-351 6,-351 0,-345 0,-339 0,-339 0,-327 0,-327 0,-321 6,-315 12,-315 12,-315 152,-315 152,-315 158,-315 164,-321 164,-327 164,-327 164,-339 164,-339 164,-345 158,-351 152,-351"/>
+<text text-anchor="middle" x="82" y="-329.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">亞倫與祭司進入聖所</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M82,-377.68C82,-371.84 82,-365.19 82,-358.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-358.65 82,-351.15 79.38,-358.65 84.63,-358.65"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-288C137,-288 27,-288 27,-288 21,-288 15,-282 15,-276 15,-276 15,-264 15,-264 15,-258 21,-252 27,-252 27,-252 137,-252 137,-252 143,-252 149,-258 149,-264 149,-264 149,-276 149,-276 149,-282 143,-288 137,-288"/>
+<text text-anchor="middle" x="82" y="-266.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">遮蓋及包裹聖物</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M82,-314.68C82,-308.84 82,-302.19 82,-295.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-295.65 82,-288.15 79.38,-295.65 84.63,-295.65"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-225C137,-225 27,-225 27,-225 21,-225 15,-219 15,-213 15,-213 15,-201 15,-201 15,-195 21,-189 27,-189 27,-189 137,-189 137,-189 143,-189 149,-195 149,-201 149,-201 149,-213 149,-213 149,-219 143,-225 137,-225"/>
+<text text-anchor="middle" x="82" y="-203.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">按規定準備搬運</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M82,-251.68C82,-245.84 82,-239.19 82,-232.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-232.65 82,-225.15 79.38,-232.65 84.63,-232.65"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122,-162C122,-162 42,-162 42,-162 36,-162 30,-156 30,-150 30,-150 30,-138 30,-138 30,-132 36,-126 42,-126 42,-126 122,-126 122,-126 128,-126 134,-132 134,-138 134,-138 134,-150 134,-150 134,-156 128,-162 122,-162"/>
+<text text-anchor="middle" x="82" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">哥轄人進來</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M82,-188.68C82,-182.84 82,-176.19 82,-169.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-169.65 82,-162.15 79.38,-169.65 84.63,-169.65"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M129.5,-99C129.5,-99 34.5,-99 34.5,-99 28.5,-99 22.5,-93 22.5,-87 22.5,-87 22.5,-75 22.5,-75 22.5,-69 28.5,-63 34.5,-63 34.5,-63 129.5,-63 129.5,-63 135.5,-63 141.5,-69 141.5,-75 141.5,-75 141.5,-87 141.5,-87 141.5,-93 135.5,-99 129.5,-99"/>
+<text text-anchor="middle" x="82" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">用肩膀抬聖物</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M82,-125.68C82,-119.84 82,-113.19 82,-106.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-106.65 82,-99.15 79.38,-106.65 84.63,-106.65"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf3ed" stroke="#507d68" d="M144.5,-36C144.5,-36 19.5,-36 19.5,-36 13.5,-36 7.5,-30 7.5,-24 7.5,-24 7.5,-12 7.5,-12 7.5,-6 13.5,0 19.5,0 19.5,0 144.5,0 144.5,0 150.5,0 156.5,-6 156.5,-12 156.5,-12 156.5,-24 156.5,-24 156.5,-30 150.5,-36 144.5,-36"/>
+<text text-anchor="middle" x="82" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">不可直接觸摸聖物</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M82,-62.68C82,-56.84 82,-50.19 82,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-43.65 82,-36.15 79.38,-43.65 84.63,-43.65"/>
+</g>
+</g>
+</svg>

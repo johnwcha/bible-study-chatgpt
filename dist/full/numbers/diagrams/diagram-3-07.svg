@@ -1,0 +1,88 @@
+<svg width="178pt" height="523pt"
+ viewBox="0.00 0.00 177.80 522.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 508.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#dce9dc" stroke="#507d68" d="M114.5,-494C114.5,-494 34.5,-494 34.5,-494 28.5,-494 22.5,-488 22.5,-482 22.5,-482 22.5,-454 22.5,-454 22.5,-448 28.5,-442 34.5,-442 34.5,-442 114.5,-442 114.5,-442 120.5,-442 126.5,-448 126.5,-454 126.5,-454 126.5,-482 126.5,-482 126.5,-488 120.5,-494 114.5,-494"/>
+<text text-anchor="middle" x="74.5" y="-473" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">伊甸園</text>
+<text text-anchor="middle" x="74.5" y="-456" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神與人同在</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114.5,-415C114.5,-415 34.5,-415 34.5,-415 28.5,-415 22.5,-409 22.5,-403 22.5,-403 22.5,-375 22.5,-375 22.5,-369 28.5,-363 34.5,-363 34.5,-363 114.5,-363 114.5,-363 120.5,-363 126.5,-369 126.5,-375 126.5,-375 126.5,-403 126.5,-403 126.5,-409 120.5,-415 114.5,-415"/>
+<text text-anchor="middle" x="74.5" y="-394" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">亞當</text>
+<text text-anchor="middle" x="74.5" y="-377" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">服事與看守</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M74.5,-441.79C74.5,-435.74 74.5,-429.2 74.5,-422.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-422.51 74.5,-415.01 71.88,-422.51 77.13,-422.51"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122,-336C122,-336 27,-336 27,-336 21,-336 15,-330 15,-324 15,-324 15,-312 15,-312 15,-306 21,-300 27,-300 27,-300 122,-300 122,-300 128,-300 134,-306 134,-312 134,-312 134,-324 134,-324 134,-330 128,-336 122,-336"/>
+<text text-anchor="middle" x="74.5" y="-314.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">犯罪與被逐出</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M74.5,-362.7C74.5,-356.67 74.5,-350.24 74.5,-344.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-343.83 74.5,-336.33 71.88,-343.83 77.13,-343.83"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#f3d28b" stroke="#507d68" d="M137,-273C137,-273 12,-273 12,-273 6,-273 0,-267 0,-261 0,-261 0,-233 0,-233 0,-227 6,-221 12,-221 12,-221 137,-221 137,-221 143,-221 149,-227 149,-233 149,-233 149,-261 149,-261 149,-267 143,-273 137,-273"/>
+<text text-anchor="middle" x="74.5" y="-252" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">會幕</text>
+<text text-anchor="middle" x="74.5" y="-235" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">神住在以色列中間</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M74.5,-299.94C74.5,-294.15 74.5,-287.46 74.5,-280.86"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-280.7 74.5,-273.2 71.88,-280.7 77.13,-280.7"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114.5,-194C114.5,-194 34.5,-194 34.5,-194 28.5,-194 22.5,-188 22.5,-182 22.5,-182 22.5,-154 22.5,-154 22.5,-148 28.5,-142 34.5,-142 34.5,-142 114.5,-142 114.5,-142 120.5,-142 126.5,-148 126.5,-154 126.5,-154 126.5,-182 126.5,-182 126.5,-188 120.5,-194 114.5,-194"/>
+<text text-anchor="middle" x="74.5" y="-173" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">利未人</text>
+<text text-anchor="middle" x="74.5" y="-156" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">服事與看守</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M74.5,-220.79C74.5,-214.74 74.5,-208.2 74.5,-201.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-201.51 74.5,-194.01 71.88,-201.51 77.13,-201.51"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122,-115C122,-115 27,-115 27,-115 21,-115 15,-109 15,-103 15,-103 15,-91 15,-91 15,-85 21,-79 27,-79 27,-79 122,-79 122,-79 128,-79 134,-85 134,-91 134,-91 134,-103 134,-103 134,-109 128,-115 122,-115"/>
+<text text-anchor="middle" x="74.5" y="-93.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">彌賽亞的救贖</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M74.5,-141.7C74.5,-135.67 74.5,-129.24 74.5,-123.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-122.83 74.5,-115.33 71.88,-122.83 77.13,-122.83"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#dce9dc" stroke="#507d68" d="M137,-52C137,-52 12,-52 12,-52 6,-52 0,-46 0,-40 0,-40 0,-12 0,-12 0,-6 6,0 12,0 12,0 137,0 137,0 143,0 149,-6 149,-12 149,-12 149,-40 149,-40 149,-46 143,-52 137,-52"/>
+<text text-anchor="middle" x="74.5" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">啟示錄21–22章</text>
+<text text-anchor="middle" x="74.5" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神的同在與生命樹</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M74.5,-78.94C74.5,-73.15 74.5,-66.46 74.5,-59.86"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-59.7 74.5,-52.2 71.88,-59.7 77.13,-59.7"/>
+</g>
+</g>
+</svg>
