@@ -1,0 +1,64 @@
+<svg width="148pt" height="397pt"
+ viewBox="0.00 0.00 147.80 396.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 382.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-368C107,-368 12,-368 12,-368 6,-368 0,-362 0,-356 0,-356 0,-328 0,-328 0,-322 6,-316 12,-316 12,-316 107,-316 107,-316 113,-316 119,-322 119,-328 119,-328 119,-356 119,-356 119,-362 113,-368 107,-368"/>
+<text text-anchor="middle" x="59.5" y="-347" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以色列全會眾</text>
+<text text-anchor="middle" x="59.5" y="-330" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">Adat Yisrael</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M83,-289C83,-289 36,-289 36,-289 30,-289 24,-283 24,-277 24,-277 24,-249 24,-249 24,-243 30,-237 36,-237 36,-237 83,-237 83,-237 89,-237 95,-243 95,-249 95,-249 95,-277 95,-277 95,-283 89,-289 83,-289"/>
+<text text-anchor="middle" x="59.5" y="-268" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">支派</text>
+<text text-anchor="middle" x="59.5" y="-251" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">Mateh</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M59.5,-315.79C59.5,-309.74 59.5,-303.2 59.5,-296.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-296.51 59.5,-289.01 56.88,-296.51 62.13,-296.51"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M103.5,-210C103.5,-210 15.5,-210 15.5,-210 9.5,-210 3.5,-204 3.5,-198 3.5,-198 3.5,-170 3.5,-170 3.5,-164 9.5,-158 15.5,-158 15.5,-158 103.5,-158 103.5,-158 109.5,-158 115.5,-164 115.5,-170 115.5,-170 115.5,-198 115.5,-198 115.5,-204 109.5,-210 103.5,-210"/>
+<text text-anchor="middle" x="59.5" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">宗族</text>
+<text text-anchor="middle" x="59.5" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">Mishpachah</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M59.5,-236.79C59.5,-230.74 59.5,-224.2 59.5,-217.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-217.51 59.5,-210.01 56.88,-217.51 62.13,-217.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M86,-131C86,-131 33,-131 33,-131 27,-131 21,-125 21,-119 21,-119 21,-91 21,-91 21,-85 27,-79 33,-79 33,-79 86,-79 86,-79 92,-79 98,-85 98,-91 98,-91 98,-119 98,-119 98,-125 92,-131 86,-131"/>
+<text text-anchor="middle" x="59.5" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">父家</text>
+<text text-anchor="middle" x="59.5" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">Beit Av</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M59.5,-157.79C59.5,-151.74 59.5,-145.2 59.5,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-138.51 59.5,-131.01 56.88,-138.51 62.13,-138.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M77,-52C77,-52 42,-52 42,-52 36,-52 30,-46 30,-40 30,-40 30,-12 30,-12 30,-6 36,0 42,0 42,0 77,0 77,0 83,0 89,-6 89,-12 89,-12 89,-40 89,-40 89,-46 83,-52 77,-52"/>
+<text text-anchor="middle" x="59.5" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">個人</text>
+<text text-anchor="middle" x="59.5" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">Ish</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M59.5,-78.79C59.5,-72.74 59.5,-66.2 59.5,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-59.51 59.5,-52.01 56.88,-59.51 62.13,-59.51"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,62 @@
+<svg width="218pt" height="223pt"
+ viewBox="0.00 0.00 217.80 222.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 208.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M139.5,-194C139.5,-194 64.5,-194 64.5,-194 58.5,-194 52.5,-188 52.5,-182 52.5,-182 52.5,-170 52.5,-170 52.5,-164 58.5,-158 64.5,-158 64.5,-158 139.5,-158 139.5,-158 145.5,-158 151.5,-164 151.5,-170 151.5,-170 151.5,-182 151.5,-182 151.5,-188 145.5,-194 139.5,-194"/>
+<text text-anchor="middle" x="102" y="-172.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">雅各 Israel</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M92,-131C92,-131 12,-131 12,-131 6,-131 0,-125 0,-119 0,-119 0,-91 0,-91 0,-85 6,-79 12,-79 12,-79 92,-79 92,-79 98,-79 104,-85 104,-91 104,-91 104,-119 104,-119 104,-125 98,-131 92,-131"/>
+<text text-anchor="middle" x="52" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">右手</text>
+<text text-anchor="middle" x="52" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">較重的祝福</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M89.64,-157.94C85.17,-151.77 79.96,-144.59 74.88,-137.57"/>
+<polygon fill="#507d68" stroke="#507d68" points="76.79,-135.73 70.26,-131.2 72.54,-138.82 76.79,-135.73"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M169.5,-123C169.5,-123 134.5,-123 134.5,-123 128.5,-123 122.5,-117 122.5,-111 122.5,-111 122.5,-99 122.5,-99 122.5,-93 128.5,-87 134.5,-87 134.5,-87 169.5,-87 169.5,-87 175.5,-87 181.5,-93 181.5,-99 181.5,-99 181.5,-111 181.5,-111 181.5,-117 175.5,-123 169.5,-123"/>
+<text text-anchor="middle" x="152" y="-101.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">左手</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M114.36,-157.94C120.56,-149.38 128.17,-138.88 134.93,-129.56"/>
+<polygon fill="#507d68" stroke="#507d68" points="137.16,-130.95 139.44,-123.34 132.91,-127.87 137.16,-130.95"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#f3d28b" stroke="#507d68" d="M77,-52C77,-52 27,-52 27,-52 21,-52 15,-46 15,-40 15,-40 15,-12 15,-12 15,-6 21,0 27,0 27,0 77,0 77,0 83,0 89,-6 89,-12 89,-12 89,-40 89,-40 89,-46 83,-52 77,-52"/>
+<text text-anchor="middle" x="52" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">以法蓮</text>
+<text text-anchor="middle" x="52" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">次子</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M52,-78.79C52,-72.74 52,-66.2 52,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="54.63,-59.51 52,-52.01 49.38,-59.51 54.63,-59.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M177,-52C177,-52 127,-52 127,-52 121,-52 115,-46 115,-40 115,-40 115,-12 115,-12 115,-6 121,0 127,0 127,0 177,0 177,0 183,0 189,-6 189,-12 189,-12 189,-40 189,-40 189,-46 183,-52 177,-52"/>
+<text text-anchor="middle" x="152" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">瑪拿西</text>
+<text text-anchor="middle" x="152" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">長子</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M152,-86.91C152,-78.95 152,-69.2 152,-59.89"/>
+<polygon fill="#507d68" stroke="#507d68" points="154.63,-59.73 152,-52.23 149.38,-59.73 154.63,-59.73"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,852 @@
+[
+  {
+    "ordinal": 1,
+    "source": "diagrams/diagram-2-01.mmd",
+    "rendered": "diagrams/diagram-2-01.svg",
+    "source_sha256": "494fc336a9474659b6c7a5754c58ce978d79b7c66b45812665689dc5ed6f9c98",
+    "svg_sha256": "c8b07821407b0809412d9415ddf9d042bfc32db1fd29a449b2921b93210ea54e",
+    "type": "flowchart",
+    "alt": "創世記\n神揀選亞伯拉罕；出埃及記\n神救贖以色列；西奈山立約\n神頒布妥拉；建造會幕\n神住在百姓中間；利未記\n聖潔與親近神的原則；民數記第一章\n數點神的百姓；民數記第二章\n以神的同在為中心安營；民數記第十章\n開始向應許之地進發",
+    "nodes": [
+      [
+        "A",
+        "創世記\n神揀選亞伯拉罕"
+      ],
+      [
+        "B",
+        "出埃及記\n神救贖以色列"
+      ],
+      [
+        "C",
+        "西奈山立約\n神頒布妥拉"
+      ],
+      [
+        "D",
+        "建造會幕\n神住在百姓中間"
+      ],
+      [
+        "E",
+        "利未記\n聖潔與親近神的原則"
+      ],
+      [
+        "F",
+        "民數記第一章\n數點神的百姓"
+      ],
+      [
+        "G",
+        "民數記第二章\n以神的同在為中心安營"
+      ],
+      [
+        "H",
+        "民數記第十章\n開始向應許之地進發"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "F",
+        "G"
+      ],
+      [
+        "G",
+        "H"
+      ]
+    ]
+  },
+  {
+    "ordinal": 2,
+    "source": "diagrams/diagram-2-02.mmd",
+    "rendered": "diagrams/diagram-2-02.svg",
+    "source_sha256": "4587765046b5b8ce86e3d0c73f0fc2ffd481f80f899a55846ad704d80e80e544",
+    "svg_sha256": "a6fcfb12eb3be640015f97310e2367041721762ef4c31c6164639e26f3150291",
+    "type": "flowchart",
+    "alt": "1–2節\n神吩咐安營；3–9節\n東邊・猶大營；10–16節\n南邊・流便營；17節\n會幕與利未營；18–24節\n西邊・以法蓮營；25–31節\n北邊・但營；32–34節\n百姓遵照神的吩咐",
+    "nodes": [
+      [
+        "A",
+        "1–2節\n神吩咐安營"
+      ],
+      [
+        "B",
+        "3–9節\n東邊・猶大營"
+      ],
+      [
+        "C",
+        "10–16節\n南邊・流便營"
+      ],
+      [
+        "D",
+        "17節\n會幕與利未營"
+      ],
+      [
+        "E",
+        "18–24節\n西邊・以法蓮營"
+      ],
+      [
+        "F",
+        "25–31節\n北邊・但營"
+      ],
+      [
+        "G",
+        "32–34節\n百姓遵照神的吩咐"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "F",
+        "G"
+      ]
+    ]
+  },
+  {
+    "ordinal": 3,
+    "source": "diagrams/diagram-2-03.mmd",
+    "rendered": "diagrams/diagram-2-03.svg",
+    "source_sha256": "baea797418425cec243bce9941952b17bfb12166cb4379ed3e602478375037d8",
+    "svg_sha256": "b63df62595e0259b64dd9f995c2a0a199b9e38857ddc313245c985ccab6a74d5",
+    "type": "flowchart",
+    "alt": "以色列全會眾\nAdat Yisrael；支派\nMateh；宗族\nMishpachah；父家\nBeit Av；個人\nIsh",
+    "nodes": [
+      [
+        "A",
+        "以色列全會眾\nAdat Yisrael"
+      ],
+      [
+        "B",
+        "支派\nMateh"
+      ],
+      [
+        "C",
+        "宗族\nMishpachah"
+      ],
+      [
+        "D",
+        "父家\nBeit Av"
+      ],
+      [
+        "E",
+        "個人\nIsh"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ]
+    ]
+  },
+  {
+    "ordinal": 4,
+    "source": "diagrams/diagram-2-04.mmd",
+    "rendered": "diagrams/diagram-2-04.svg",
+    "source_sha256": "0b119fbb232f43c99096ad73e318d89f1467aed3b9852a42ebf07e44c1401814",
+    "svg_sha256": "3b875d47dd60a19e4e3c40f30e1e9022d02751c28bdeda4e921b810ca8cda5c2",
+    "type": "flowchart",
+    "alt": "創世記49章\n猶大得著王權的應許；民數記2章\n猶大營首先行軍；士師記1:1–2\n猶大首先上去爭戰；撒母耳記\n大衛出自猶大支派；撒母耳記下7章\n大衛之約；馬太福音1章\n耶穌的家譜；啟示錄5:5\n猶大支派中的獅子",
+    "nodes": [
+      [
+        "A",
+        "創世記49章\n猶大得著王權的應許"
+      ],
+      [
+        "B",
+        "民數記2章\n猶大營首先行軍"
+      ],
+      [
+        "C",
+        "士師記1:1–2\n猶大首先上去爭戰"
+      ],
+      [
+        "D",
+        "撒母耳記\n大衛出自猶大支派"
+      ],
+      [
+        "E",
+        "撒母耳記下7章\n大衛之約"
+      ],
+      [
+        "F",
+        "馬太福音1章\n耶穌的家譜"
+      ],
+      [
+        "G",
+        "啟示錄5:5\n猶大支派中的獅子"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "F",
+        "G"
+      ]
+    ]
+  },
+  {
+    "ordinal": 5,
+    "source": "diagrams/diagram-2-05.mmd",
+    "rendered": "diagrams/diagram-2-05.svg",
+    "source_sha256": "13bdf248196d60fd074e6c10fb16fd944de1dcb54ae00db43b254cf1ca29e73d",
+    "svg_sha256": "0f426cc61f845ce2c285cdfa2b45ae46965136c729ad5b26210a5a3061e3b7b8",
+    "type": "flowchart",
+    "alt": "亞米拿達\nAmminadab；拿順\nNahshon；以利沙巴\nElisheba；嫁給亞倫\nAaron；撒門\nSalmon；波阿斯\nBoaz；俄備得\nObed；耶西\nJesse；大衛\nDavid；後代\n耶穌 Yeshua",
+    "nodes": [
+      [
+        "A",
+        "亞米拿達\nAmminadab"
+      ],
+      [
+        "B",
+        "拿順\nNahshon"
+      ],
+      [
+        "C",
+        "以利沙巴\nElisheba"
+      ],
+      [
+        "D",
+        "嫁給亞倫\nAaron"
+      ],
+      [
+        "E",
+        "撒門\nSalmon"
+      ],
+      [
+        "F",
+        "波阿斯\nBoaz"
+      ],
+      [
+        "G",
+        "俄備得\nObed"
+      ],
+      [
+        "H",
+        "耶西\nJesse"
+      ],
+      [
+        "I",
+        "大衛\nDavid"
+      ],
+      [
+        "J",
+        "後代\n耶穌 Yeshua"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "B",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "F",
+        "G"
+      ],
+      [
+        "G",
+        "H"
+      ],
+      [
+        "H",
+        "I"
+      ],
+      [
+        "I",
+        "J"
+      ]
+    ]
+  },
+  {
+    "ordinal": 6,
+    "source": "diagrams/diagram-2-06.mmd",
+    "rendered": "diagrams/diagram-2-06.svg",
+    "source_sha256": "adc3b969e224a81f93a858daec11e38a4c38f817833add2a221f436ff3997a52",
+    "svg_sha256": "80946250efeefa0dfaea329536e0408256988e538abe896cc6d88c4ca7ab64ed",
+    "type": "flowchart",
+    "alt": "以色列營\n十二支派・日常生活；利未營\n服事與看守聖所；會幕院子\n祭壇與祭司事奉；聖所\n燈臺・陳設餅・香壇；至聖所\n約櫃與施恩座",
+    "nodes": [
+      [
+        "A",
+        "以色列營\n十二支派・日常生活"
+      ],
+      [
+        "B",
+        "利未營\n服事與看守聖所"
+      ],
+      [
+        "C",
+        "會幕院子\n祭壇與祭司事奉"
+      ],
+      [
+        "D",
+        "聖所\n燈臺・陳設餅・香壇"
+      ],
+      [
+        "E",
+        "至聖所\n約櫃與施恩座"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ]
+    ]
+  },
+  {
+    "ordinal": 7,
+    "source": "diagrams/diagram-2-07.mmd",
+    "rendered": "diagrams/diagram-2-07.svg",
+    "source_sha256": "532b5ae2b0f0be9707a5e8a1e6880e5a672771691bc88fdcda690084531853e0",
+    "svg_sha256": "3ef5de9038306c3316d71c0afe24aa167948e4b510f130bf6b549282411e952c",
+    "type": "flowchart",
+    "alt": "出埃及記25:8\n神要住在他們中間；利未記26:11–12\n神在百姓中間行走；民數記2:17\n會幕在諸營中間；約翰福音1:14\n道成肉身住在我們中間；哥林多後書6:16\n神住在祂的百姓中間；啟示錄21:3\n神的帳幕在人間",
+    "nodes": [
+      [
+        "A",
+        "出埃及記25:8\n神要住在他們中間"
+      ],
+      [
+        "B",
+        "利未記26:11–12\n神在百姓中間行走"
+      ],
+      [
+        "C",
+        "民數記2:17\n會幕在諸營中間"
+      ],
+      [
+        "D",
+        "約翰福音1:14\n道成肉身住在我們中間"
+      ],
+      [
+        "E",
+        "哥林多後書6:16\n神住在祂的百姓中間"
+      ],
+      [
+        "F",
+        "啟示錄21:3\n神的帳幕在人間"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ]
+    ]
+  },
+  {
+    "ordinal": 8,
+    "source": "diagrams/diagram-2-08.mmd",
+    "rendered": "diagrams/diagram-2-08.svg",
+    "source_sha256": "36488c24a165b302c872d1d44c91f7d1f5553ba7f8627c31df1a09b01f7c37c7",
+    "svg_sha256": "eac87bc38ce1b5bdc6b16194cd6e8934f7d7ce73a0036b65e73da9b2f50491cc",
+    "type": "flowchart",
+    "alt": "猶大營\n第一隊；流便營\n第二隊；會幕及利未營\n中央；以法蓮營\n第三隊；但營\n殿後",
+    "nodes": [
+      [
+        "A",
+        "猶大營\n第一隊"
+      ],
+      [
+        "B",
+        "流便營\n第二隊"
+      ],
+      [
+        "C",
+        "會幕及利未營\n中央"
+      ],
+      [
+        "D",
+        "以法蓮營\n第三隊"
+      ],
+      [
+        "E",
+        "但營\n殿後"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ]
+    ]
+  },
+  {
+    "ordinal": 9,
+    "source": "diagrams/diagram-2-09.mmd",
+    "rendered": "diagrams/diagram-2-09.svg",
+    "source_sha256": "e2ec4ab5abb88d8674e8b7291b5cb0b3856b423b23af50bce7df73a4ab0152e3",
+    "svg_sha256": "d0e538db65bc9dc941b8018930aec3f17c9b6b1344998bcf95c4c66b75e6f4cd",
+    "type": "flowchart",
+    "alt": "猶大營\n民10:14–16；革順族與米拉利族\n搬運帳幕結構・民10:17；流便營\n民10:18–20；哥轄族\n搬運聖物・民10:21；以法蓮營\n民10:22–24；但營\n全營殿後・民10:25–27",
+    "nodes": [
+      [
+        "A",
+        "猶大營\n民10:14–16"
+      ],
+      [
+        "B",
+        "革順族與米拉利族\n搬運帳幕結構・民10:17"
+      ],
+      [
+        "C",
+        "流便營\n民10:18–20"
+      ],
+      [
+        "D",
+        "哥轄族\n搬運聖物・民10:21"
+      ],
+      [
+        "E",
+        "以法蓮營\n民10:22–24"
+      ],
+      [
+        "F",
+        "但營\n全營殿後・民10:25–27"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ]
+    ]
+  },
+  {
+    "ordinal": 10,
+    "source": "diagrams/diagram-2-10.mmd",
+    "rendered": "diagrams/diagram-2-10.svg",
+    "source_sha256": "c198737dd6f285aa34bfb717a6ffd987fa652b1fede85a59c64281635439e256",
+    "svg_sha256": "dcaee7ce24290859edf26063624daddf632f902cdbbc4afd40bb2e96678305c7",
+    "type": "flowchart",
+    "alt": "雅各 Israel；右手\n較重的祝福；左手；以法蓮\n次子；瑪拿西\n長子",
+    "nodes": [
+      [
+        "A",
+        "雅各 Israel"
+      ],
+      [
+        "B",
+        "右手\n較重的祝福"
+      ],
+      [
+        "C",
+        "左手"
+      ],
+      [
+        "D",
+        "以法蓮\n次子"
+      ],
+      [
+        "E",
+        "瑪拿西\n長子"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ],
+      [
+        "C",
+        "E"
+      ]
+    ]
+  },
+  {
+    "ordinal": 11,
+    "source": "diagrams/diagram-2-11.mmd",
+    "rendered": "diagrams/diagram-2-11.svg",
+    "source_sha256": "50d0c99e56a53f9c5a9b0b8c9398b2f594eaf7bea072a0db9cb48d3681a23785",
+    "svg_sha256": "55c716f5e7d22e4f6c07d8f5f7447fc4673473c9965324037b4d8063b927fd2b",
+    "type": "flowchart",
+    "alt": "拉結 Rachel；約瑟 Joseph；便雅憫 Benjamin；瑪拿西 Manasseh；以法蓮 Ephraim；西營",
+    "nodes": [
+      [
+        "A",
+        "拉結 Rachel"
+      ],
+      [
+        "B",
+        "約瑟 Joseph"
+      ],
+      [
+        "C",
+        "便雅憫 Benjamin"
+      ],
+      [
+        "D",
+        "瑪拿西 Manasseh"
+      ],
+      [
+        "E",
+        "以法蓮 Ephraim"
+      ],
+      [
+        "F",
+        "西營"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ],
+      [
+        "B",
+        "E"
+      ],
+      [
+        "C",
+        "F"
+      ],
+      [
+        "D",
+        "F"
+      ],
+      [
+        "E",
+        "F"
+      ]
+    ]
+  },
+  {
+    "ordinal": 12,
+    "source": "diagrams/diagram-2-12.mmd",
+    "rendered": "diagrams/diagram-2-12.svg",
+    "source_sha256": "786d80f5c205e932e6e6ccd65017d48b49b6abf9e38f9429d0bdf75ad58ddbdc",
+    "svg_sha256": "e6a720ac7d1b87530502efb73645e0b51247a935c6259ba95ec65f823d66bb97",
+    "type": "flowchart",
+    "alt": "民數記1–10章\n按照神的吩咐預備；民數記11章\n百姓發怨言；民數記12章\n米利暗與亞倫毀謗摩西；民數記13–14章\n探子事件與不信；民數記16章\n可拉一黨叛亂；民數記20章\n米利巴水事件；民數記25章\n巴力毗珥事件",
+    "nodes": [
+      [
+        "A",
+        "民數記1–10章\n按照神的吩咐預備"
+      ],
+      [
+        "B",
+        "民數記11章\n百姓發怨言"
+      ],
+      [
+        "C",
+        "民數記12章\n米利暗與亞倫毀謗摩西"
+      ],
+      [
+        "D",
+        "民數記13–14章\n探子事件與不信"
+      ],
+      [
+        "E",
+        "民數記16章\n可拉一黨叛亂"
+      ],
+      [
+        "F",
+        "民數記20章\n米利巴水事件"
+      ],
+      [
+        "G",
+        "民數記25章\n巴力毗珥事件"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ],
+      [
+        "F",
+        "G"
+      ]
+    ]
+  },
+  {
+    "ordinal": 13,
+    "source": "diagrams/diagram-2-13.mmd",
+    "rendered": "diagrams/diagram-2-13.svg",
+    "source_sha256": "253e23832f607de9e3d7fa73be1a7d60b3f83bbaf4a5caae0a42db9861842df3",
+    "svg_sha256": "fdbf79d4e523538400780bc665a73a37f2d8a913353e404b6d4565d6b588d885",
+    "type": "flowchart",
+    "alt": "會幕南面；內圍\n利未支派・哥轄族；外圍\n流便支派；可拉 Korah；大坍 Dathan\n亞比蘭 Abiram\n安 On；民數記16章\n共同挑戰摩西與亞倫",
+    "nodes": [
+      [
+        "A",
+        "會幕南面"
+      ],
+      [
+        "B",
+        "內圍\n利未支派・哥轄族"
+      ],
+      [
+        "C",
+        "外圍\n流便支派"
+      ],
+      [
+        "D",
+        "可拉 Korah"
+      ],
+      [
+        "E",
+        "大坍 Dathan\n亞比蘭 Abiram\n安 On"
+      ],
+      [
+        "F",
+        "民數記16章\n共同挑戰摩西與亞倫"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "B",
+        "D"
+      ],
+      [
+        "C",
+        "E"
+      ],
+      [
+        "D",
+        "F"
+      ],
+      [
+        "E",
+        "F"
+      ]
+    ]
+  },
+  {
+    "ordinal": 14,
+    "source": "diagrams/diagram-2-14.mmd",
+    "rendered": "diagrams/diagram-2-14.svg",
+    "source_sha256": "8e5d048d9e6d385cf52ec5e7ffe1189af230688d23939bcaf89ebcd64f04ddea",
+    "svg_sha256": "65197b0b40faff2d3124ee1d024212430bdac1452ac1c34cfcd4f5de5e3b89f8",
+    "type": "flowchart",
+    "alt": "從埃及為奴之家被救贖；與神立約；領受妥拉；建造會幕；神住在百姓中間；在神的帶領下前往應許之地",
+    "nodes": [
+      [
+        "A",
+        "從埃及為奴之家被救贖"
+      ],
+      [
+        "B",
+        "與神立約"
+      ],
+      [
+        "C",
+        "領受妥拉"
+      ],
+      [
+        "D",
+        "建造會幕"
+      ],
+      [
+        "E",
+        "神住在百姓中間"
+      ],
+      [
+        "F",
+        "在神的帶領下前往應許之地"
+      ]
+    ],
+    "edges": [
+      [
+        "A",
+        "B"
+      ],
+      [
+        "B",
+        "C"
+      ],
+      [
+        "C",
+        "D"
+      ],
+      [
+        "D",
+        "E"
+      ],
+      [
+        "E",
+        "F"
+      ]
+    ]
+  }
+]

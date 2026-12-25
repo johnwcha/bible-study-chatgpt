@@ -1,0 +1,77 @@
+<svg width="208pt" height="476pt"
+ viewBox="0.00 0.00 207.80 475.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 461.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M152,-447C152,-447 27,-447 27,-447 21,-447 15,-441 15,-435 15,-435 15,-407 15,-407 15,-401 21,-395 27,-395 27,-395 152,-395 152,-395 158,-395 164,-401 164,-407 164,-407 164,-435 164,-435 164,-441 158,-447 152,-447"/>
+<text text-anchor="middle" x="89.5" y="-426" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">出埃及記25:8</text>
+<text text-anchor="middle" x="89.5" y="-409" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神要住在他們中間</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M152,-368C152,-368 27,-368 27,-368 21,-368 15,-362 15,-356 15,-356 15,-328 15,-328 15,-322 21,-316 27,-316 27,-316 152,-316 152,-316 158,-316 164,-322 164,-328 164,-328 164,-356 164,-356 164,-362 158,-368 152,-368"/>
+<text text-anchor="middle" x="89.5" y="-347" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">利未記26:11–12</text>
+<text text-anchor="middle" x="89.5" y="-330" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神在百姓中間行走</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M89.5,-394.79C89.5,-388.74 89.5,-382.2 89.5,-375.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="92.13,-375.51 89.5,-368.01 86.88,-375.51 92.13,-375.51"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M144.5,-289C144.5,-289 34.5,-289 34.5,-289 28.5,-289 22.5,-283 22.5,-277 22.5,-277 22.5,-249 22.5,-249 22.5,-243 28.5,-237 34.5,-237 34.5,-237 144.5,-237 144.5,-237 150.5,-237 156.5,-243 156.5,-249 156.5,-249 156.5,-277 156.5,-277 156.5,-283 150.5,-289 144.5,-289"/>
+<text text-anchor="middle" x="89.5" y="-268" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">民數記2:17</text>
+<text text-anchor="middle" x="89.5" y="-251" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">會幕在諸營中間</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M89.5,-315.79C89.5,-309.74 89.5,-303.2 89.5,-296.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="92.13,-296.51 89.5,-289.01 86.88,-296.51 92.13,-296.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M167,-210C167,-210 12,-210 12,-210 6,-210 0,-204 0,-198 0,-198 0,-170 0,-170 0,-164 6,-158 12,-158 12,-158 167,-158 167,-158 173,-158 179,-164 179,-170 179,-170 179,-198 179,-198 179,-204 173,-210 167,-210"/>
+<text text-anchor="middle" x="89.5" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">約翰福音1:14</text>
+<text text-anchor="middle" x="89.5" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">道成肉身住在我們中間</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M89.5,-236.79C89.5,-230.74 89.5,-224.2 89.5,-217.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="92.13,-217.51 89.5,-210.01 86.88,-217.51 92.13,-217.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M159.5,-131C159.5,-131 19.5,-131 19.5,-131 13.5,-131 7.5,-125 7.5,-119 7.5,-119 7.5,-91 7.5,-91 7.5,-85 13.5,-79 19.5,-79 19.5,-79 159.5,-79 159.5,-79 165.5,-79 171.5,-85 171.5,-91 171.5,-91 171.5,-119 171.5,-119 171.5,-125 165.5,-131 159.5,-131"/>
+<text text-anchor="middle" x="89.5" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">哥林多後書6:16</text>
+<text text-anchor="middle" x="89.5" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神住在祂的百姓中間</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M89.5,-157.79C89.5,-151.74 89.5,-145.2 89.5,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="92.13,-138.51 89.5,-131.01 86.88,-138.51 92.13,-138.51"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M144.5,-52C144.5,-52 34.5,-52 34.5,-52 28.5,-52 22.5,-46 22.5,-40 22.5,-40 22.5,-12 22.5,-12 22.5,-6 28.5,0 34.5,0 34.5,0 144.5,0 144.5,0 150.5,0 156.5,-6 156.5,-12 156.5,-12 156.5,-40 156.5,-40 156.5,-46 150.5,-52 144.5,-52"/>
+<text text-anchor="middle" x="89.5" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">啟示錄21:3</text>
+<text text-anchor="middle" x="89.5" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神的帳幕在人間</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M89.5,-78.79C89.5,-72.74 89.5,-66.2 89.5,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="92.13,-59.51 89.5,-52.01 86.88,-59.51 92.13,-59.51"/>
+</g>
+</g>
+</svg>

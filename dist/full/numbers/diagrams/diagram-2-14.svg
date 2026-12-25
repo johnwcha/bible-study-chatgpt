@@ -1,0 +1,71 @@
+<svg width="238pt" height="380pt"
+ viewBox="0.00 0.00 237.80 379.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 365.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M182,-351C182,-351 27,-351 27,-351 21,-351 15,-345 15,-339 15,-339 15,-327 15,-327 15,-321 21,-315 27,-315 27,-315 182,-315 182,-315 188,-315 194,-321 194,-327 194,-327 194,-339 194,-339 194,-345 188,-351 182,-351"/>
+<text text-anchor="middle" x="104.5" y="-329.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">從埃及為奴之家被救贖</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-288C137,-288 72,-288 72,-288 66,-288 60,-282 60,-276 60,-276 60,-264 60,-264 60,-258 66,-252 72,-252 72,-252 137,-252 137,-252 143,-252 149,-258 149,-264 149,-264 149,-276 149,-276 149,-282 143,-288 137,-288"/>
+<text text-anchor="middle" x="104.5" y="-266.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">與神立約</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M104.5,-314.68C104.5,-308.84 104.5,-302.19 104.5,-295.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-295.65 104.5,-288.15 101.88,-295.65 107.13,-295.65"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-225C137,-225 72,-225 72,-225 66,-225 60,-219 60,-213 60,-213 60,-201 60,-201 60,-195 66,-189 72,-189 72,-189 137,-189 137,-189 143,-189 149,-195 149,-201 149,-201 149,-213 149,-213 149,-219 143,-225 137,-225"/>
+<text text-anchor="middle" x="104.5" y="-203.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">領受妥拉</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M104.5,-251.68C104.5,-245.84 104.5,-239.19 104.5,-232.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-232.65 104.5,-225.15 101.88,-232.65 107.13,-232.65"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-162C137,-162 72,-162 72,-162 66,-162 60,-156 60,-150 60,-150 60,-138 60,-138 60,-132 66,-126 72,-126 72,-126 137,-126 137,-126 143,-126 149,-132 149,-138 149,-138 149,-150 149,-150 149,-156 143,-162 137,-162"/>
+<text text-anchor="middle" x="104.5" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">建造會幕</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M104.5,-188.68C104.5,-182.84 104.5,-176.19 104.5,-169.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-169.65 104.5,-162.15 101.88,-169.65 107.13,-169.65"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M159.5,-99C159.5,-99 49.5,-99 49.5,-99 43.5,-99 37.5,-93 37.5,-87 37.5,-87 37.5,-75 37.5,-75 37.5,-69 43.5,-63 49.5,-63 49.5,-63 159.5,-63 159.5,-63 165.5,-63 171.5,-69 171.5,-75 171.5,-75 171.5,-87 171.5,-87 171.5,-93 165.5,-99 159.5,-99"/>
+<text text-anchor="middle" x="104.5" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神住在百姓中間</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M104.5,-125.68C104.5,-119.84 104.5,-113.19 104.5,-106.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-106.65 104.5,-99.15 101.88,-106.65 107.13,-106.65"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M197,-36C197,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 197,0 197,0 203,0 209,-6 209,-12 209,-12 209,-24 209,-24 209,-30 203,-36 197,-36"/>
+<text text-anchor="middle" x="104.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">在神的帶領下前往應許之地</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M104.5,-62.68C104.5,-56.84 104.5,-50.19 104.5,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-43.65 104.5,-36.15 101.88,-43.65 107.13,-43.65"/>
+</g>
+</g>
+</svg>

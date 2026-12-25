@@ -1,0 +1,90 @@
+<svg width="193pt" height="555pt"
+ viewBox="0.00 0.00 192.80 554.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 540.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M152,-526C152,-526 12,-526 12,-526 6,-526 0,-520 0,-514 0,-514 0,-486 0,-486 0,-480 6,-474 12,-474 12,-474 152,-474 152,-474 158,-474 164,-480 164,-486 164,-486 164,-514 164,-514 164,-520 158,-526 152,-526"/>
+<text text-anchor="middle" x="82" y="-505" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">創世記49章</text>
+<text text-anchor="middle" x="82" y="-488" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">猶大得著王權的應許</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-447C137,-447 27,-447 27,-447 21,-447 15,-441 15,-435 15,-435 15,-407 15,-407 15,-401 21,-395 27,-395 27,-395 137,-395 137,-395 143,-395 149,-401 149,-407 149,-407 149,-435 149,-435 149,-441 143,-447 137,-447"/>
+<text text-anchor="middle" x="82" y="-426" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">民數記2章</text>
+<text text-anchor="middle" x="82" y="-409" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">猶大營首先行軍</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M82,-473.79C82,-467.74 82,-461.2 82,-454.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-454.51 82,-447.01 79.38,-454.51 84.63,-454.51"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M144.5,-368C144.5,-368 19.5,-368 19.5,-368 13.5,-368 7.5,-362 7.5,-356 7.5,-356 7.5,-328 7.5,-328 7.5,-322 13.5,-316 19.5,-316 19.5,-316 144.5,-316 144.5,-316 150.5,-316 156.5,-322 156.5,-328 156.5,-328 156.5,-356 156.5,-356 156.5,-362 150.5,-368 144.5,-368"/>
+<text text-anchor="middle" x="82" y="-347" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">士師記1:1–2</text>
+<text text-anchor="middle" x="82" y="-330" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">猶大首先上去爭戰</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M82,-394.79C82,-388.74 82,-382.2 82,-375.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-375.51 82,-368.01 79.38,-375.51 84.63,-375.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M144.5,-289C144.5,-289 19.5,-289 19.5,-289 13.5,-289 7.5,-283 7.5,-277 7.5,-277 7.5,-249 7.5,-249 7.5,-243 13.5,-237 19.5,-237 19.5,-237 144.5,-237 144.5,-237 150.5,-237 156.5,-243 156.5,-249 156.5,-249 156.5,-277 156.5,-277 156.5,-283 150.5,-289 144.5,-289"/>
+<text text-anchor="middle" x="82" y="-268" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">撒母耳記</text>
+<text text-anchor="middle" x="82" y="-251" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">大衛出自猶大支派</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M82,-315.79C82,-309.74 82,-303.2 82,-296.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-296.51 82,-289.01 79.38,-296.51 84.63,-296.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M133.5,-210C133.5,-210 30.5,-210 30.5,-210 24.5,-210 18.5,-204 18.5,-198 18.5,-198 18.5,-170 18.5,-170 18.5,-164 24.5,-158 30.5,-158 30.5,-158 133.5,-158 133.5,-158 139.5,-158 145.5,-164 145.5,-170 145.5,-170 145.5,-198 145.5,-198 145.5,-204 139.5,-210 133.5,-210"/>
+<text text-anchor="middle" x="82" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">撒母耳記下7章</text>
+<text text-anchor="middle" x="82" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">大衛之約</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M82,-236.79C82,-230.74 82,-224.2 82,-217.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-217.51 82,-210.01 79.38,-217.51 84.63,-217.51"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M126,-131C126,-131 38,-131 38,-131 32,-131 26,-125 26,-119 26,-119 26,-91 26,-91 26,-85 32,-79 38,-79 38,-79 126,-79 126,-79 132,-79 138,-85 138,-91 138,-91 138,-119 138,-119 138,-125 132,-131 126,-131"/>
+<text text-anchor="middle" x="82" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">馬太福音1章</text>
+<text text-anchor="middle" x="82" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">耶穌的家譜</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M82,-157.79C82,-151.74 82,-145.2 82,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-138.51 82,-131.01 79.38,-138.51 84.63,-138.51"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf3ed" stroke="#507d68" d="M144.5,-52C144.5,-52 19.5,-52 19.5,-52 13.5,-52 7.5,-46 7.5,-40 7.5,-40 7.5,-12 7.5,-12 7.5,-6 13.5,0 19.5,0 19.5,0 144.5,0 144.5,0 150.5,0 156.5,-6 156.5,-12 156.5,-12 156.5,-40 156.5,-40 156.5,-46 150.5,-52 144.5,-52"/>
+<text text-anchor="middle" x="82" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">啟示錄5:5</text>
+<text text-anchor="middle" x="82" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">猶大支派中的獅子</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M82,-78.79C82,-72.74 82,-66.2 82,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-59.51 82,-52.01 79.38,-59.51 84.63,-59.51"/>
+</g>
+</g>
+</svg>

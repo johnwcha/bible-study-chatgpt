@@ -1,0 +1,90 @@
+<svg width="178pt" height="555pt"
+ viewBox="0.00 0.00 177.80 554.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 540.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114.5,-526C114.5,-526 34.5,-526 34.5,-526 28.5,-526 22.5,-520 22.5,-514 22.5,-514 22.5,-486 22.5,-486 22.5,-480 28.5,-474 34.5,-474 34.5,-474 114.5,-474 114.5,-474 120.5,-474 126.5,-480 126.5,-486 126.5,-486 126.5,-514 126.5,-514 126.5,-520 120.5,-526 114.5,-526"/>
+<text text-anchor="middle" x="74.5" y="-505" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">1–2節</text>
+<text text-anchor="middle" x="74.5" y="-488" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神吩咐安營</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122,-447C122,-447 27,-447 27,-447 21,-447 15,-441 15,-435 15,-435 15,-407 15,-407 15,-401 21,-395 27,-395 27,-395 122,-395 122,-395 128,-395 134,-401 134,-407 134,-407 134,-435 134,-435 134,-441 128,-447 122,-447"/>
+<text text-anchor="middle" x="74.5" y="-426" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">3–9節</text>
+<text text-anchor="middle" x="74.5" y="-409" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">東邊・猶大營</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M74.5,-473.79C74.5,-467.74 74.5,-461.2 74.5,-454.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-454.51 74.5,-447.01 71.88,-454.51 77.13,-454.51"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122,-368C122,-368 27,-368 27,-368 21,-368 15,-362 15,-356 15,-356 15,-328 15,-328 15,-322 21,-316 27,-316 27,-316 122,-316 122,-316 128,-316 134,-322 134,-328 134,-328 134,-356 134,-356 134,-362 128,-368 122,-368"/>
+<text text-anchor="middle" x="74.5" y="-347" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">10–16節</text>
+<text text-anchor="middle" x="74.5" y="-330" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">南邊・流便營</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M74.5,-394.79C74.5,-388.74 74.5,-382.2 74.5,-375.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-375.51 74.5,-368.01 71.88,-375.51 77.13,-375.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#f6d789" stroke="#9a701e" stroke-width="3" d="M122,-289C122,-289 27,-289 27,-289 21,-289 15,-283 15,-277 15,-277 15,-249 15,-249 15,-243 21,-237 27,-237 27,-237 122,-237 122,-237 128,-237 134,-243 134,-249 134,-249 134,-277 134,-277 134,-283 128,-289 122,-289"/>
+<text text-anchor="middle" x="74.5" y="-268" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">17節</text>
+<text text-anchor="middle" x="74.5" y="-251" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">會幕與利未營</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M74.5,-315.79C74.5,-309.74 74.5,-303.2 74.5,-296.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-296.51 74.5,-289.01 71.88,-296.51 77.13,-296.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M129.5,-210C129.5,-210 19.5,-210 19.5,-210 13.5,-210 7.5,-204 7.5,-198 7.5,-198 7.5,-170 7.5,-170 7.5,-164 13.5,-158 19.5,-158 19.5,-158 129.5,-158 129.5,-158 135.5,-158 141.5,-164 141.5,-170 141.5,-170 141.5,-198 141.5,-198 141.5,-204 135.5,-210 129.5,-210"/>
+<text text-anchor="middle" x="74.5" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">18–24節</text>
+<text text-anchor="middle" x="74.5" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">西邊・以法蓮營</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M74.5,-236.79C74.5,-230.74 74.5,-224.2 74.5,-217.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-217.51 74.5,-210.01 71.88,-217.51 77.13,-217.51"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114.5,-131C114.5,-131 34.5,-131 34.5,-131 28.5,-131 22.5,-125 22.5,-119 22.5,-119 22.5,-91 22.5,-91 22.5,-85 28.5,-79 34.5,-79 34.5,-79 114.5,-79 114.5,-79 120.5,-79 126.5,-85 126.5,-91 126.5,-91 126.5,-119 126.5,-119 126.5,-125 120.5,-131 114.5,-131"/>
+<text text-anchor="middle" x="74.5" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">25–31節</text>
+<text text-anchor="middle" x="74.5" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">北邊・但營</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M74.5,-157.79C74.5,-151.74 74.5,-145.2 74.5,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-138.51 74.5,-131.01 71.88,-138.51 77.13,-138.51"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-52C137,-52 12,-52 12,-52 6,-52 0,-46 0,-40 0,-40 0,-12 0,-12 0,-6 6,0 12,0 12,0 137,0 137,0 143,0 149,-6 149,-12 149,-12 149,-40 149,-40 149,-46 143,-52 137,-52"/>
+<text text-anchor="middle" x="74.5" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">32–34節</text>
+<text text-anchor="middle" x="74.5" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">百姓遵照神的吩咐</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M74.5,-78.79C74.5,-72.74 74.5,-66.2 74.5,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-59.51 74.5,-52.01 71.88,-59.51 77.13,-59.51"/>
+</g>
+</g>
+</svg>

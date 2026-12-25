@@ -1,0 +1,64 @@
+<svg width="193pt" height="397pt"
+ viewBox="0.00 0.00 192.80 396.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 382.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#dce9dc" stroke="#507d68" d="M152,-368C152,-368 12,-368 12,-368 6,-368 0,-362 0,-356 0,-356 0,-328 0,-328 0,-322 6,-316 12,-316 12,-316 152,-316 152,-316 158,-316 164,-322 164,-328 164,-328 164,-356 164,-356 164,-362 158,-368 152,-368"/>
+<text text-anchor="middle" x="82" y="-347" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以色列營</text>
+<text text-anchor="middle" x="82" y="-330" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">十二支派・日常生活</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#c9ddeb" stroke="#507d68" d="M137,-289C137,-289 27,-289 27,-289 21,-289 15,-283 15,-277 15,-277 15,-249 15,-249 15,-243 21,-237 27,-237 27,-237 137,-237 137,-237 143,-237 149,-243 149,-249 149,-249 149,-277 149,-277 149,-283 143,-289 137,-289"/>
+<text text-anchor="middle" x="82" y="-268" font-family="Noto Sans CJK TC" font-size="15.00" fill="#18344d">利未營</text>
+<text text-anchor="middle" x="82" y="-251" font-family="Noto Sans CJK TC" font-size="15.00" fill="#18344d">服事與看守聖所</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M82,-315.79C82,-309.74 82,-303.2 82,-296.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-296.51 82,-289.01 79.38,-296.51 84.63,-296.51"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#f6e4bb" stroke="#507d68" d="M137,-210C137,-210 27,-210 27,-210 21,-210 15,-204 15,-198 15,-198 15,-170 15,-170 15,-164 21,-158 27,-158 27,-158 137,-158 137,-158 143,-158 149,-164 149,-170 149,-170 149,-198 149,-198 149,-204 143,-210 137,-210"/>
+<text text-anchor="middle" x="82" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#4d360d">會幕院子</text>
+<text text-anchor="middle" x="82" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#4d360d">祭壇與祭司事奉</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M82,-236.79C82,-230.74 82,-224.2 82,-217.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-217.51 82,-210.01 79.38,-217.51 84.63,-217.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#f3d28b" stroke="#507d68" d="M152,-131C152,-131 12,-131 12,-131 6,-131 0,-125 0,-119 0,-119 0,-91 0,-91 0,-85 6,-79 12,-79 12,-79 152,-79 152,-79 158,-79 164,-85 164,-91 164,-91 164,-119 164,-119 164,-125 158,-131 152,-131"/>
+<text text-anchor="middle" x="82" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#4d360d">聖所</text>
+<text text-anchor="middle" x="82" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#4d360d">燈臺・陳設餅・香壇</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M82,-157.79C82,-151.74 82,-145.2 82,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-138.51 82,-131.01 79.38,-138.51 84.63,-138.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#d8ae54" stroke="#507d68" d="M129.5,-52C129.5,-52 34.5,-52 34.5,-52 28.5,-52 22.5,-46 22.5,-40 22.5,-40 22.5,-12 22.5,-12 22.5,-6 28.5,0 34.5,0 34.5,0 129.5,0 129.5,0 135.5,0 141.5,-6 141.5,-12 141.5,-12 141.5,-40 141.5,-40 141.5,-46 135.5,-52 129.5,-52"/>
+<text text-anchor="middle" x="82" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">至聖所</text>
+<text text-anchor="middle" x="82" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">約櫃與施恩座</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M82,-78.79C82,-72.74 82,-66.2 82,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="84.63,-59.51 82,-52.01 79.38,-59.51 84.63,-59.51"/>
+</g>
+</g>
+</svg>

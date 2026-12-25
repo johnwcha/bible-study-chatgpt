@@ -1,0 +1,77 @@
+<svg width="215pt" height="476pt"
+ viewBox="0.00 0.00 214.80 475.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 461.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M134,-447C134,-447 52,-447 52,-447 46,-447 40,-441 40,-435 40,-435 40,-407 40,-407 40,-401 46,-395 52,-395 52,-395 134,-395 134,-395 140,-395 146,-401 146,-407 146,-407 146,-435 146,-435 146,-441 140,-447 134,-447"/>
+<text text-anchor="middle" x="93" y="-426" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">猶大營</text>
+<text text-anchor="middle" x="93" y="-409" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">民10:14–16</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#f6e4bb" stroke="#507d68" d="M174,-368C174,-368 12,-368 12,-368 6,-368 0,-362 0,-356 0,-356 0,-328 0,-328 0,-322 6,-316 12,-316 12,-316 174,-316 174,-316 180,-316 186,-322 186,-328 186,-328 186,-356 186,-356 186,-362 180,-368 174,-368"/>
+<text text-anchor="middle" x="93" y="-347" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">革順族與米拉利族</text>
+<text text-anchor="middle" x="93" y="-330" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">搬運帳幕結構・民10:17</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M93,-394.79C93,-388.74 93,-382.2 93,-375.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="95.63,-375.51 93,-368.01 90.38,-375.51 95.63,-375.51"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M134,-289C134,-289 52,-289 52,-289 46,-289 40,-283 40,-277 40,-277 40,-249 40,-249 40,-243 46,-237 52,-237 52,-237 134,-237 134,-237 140,-237 146,-243 146,-249 146,-249 146,-277 146,-277 146,-283 140,-289 134,-289"/>
+<text text-anchor="middle" x="93" y="-268" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">流便營</text>
+<text text-anchor="middle" x="93" y="-251" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">民10:18–20</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M93,-315.79C93,-309.74 93,-303.2 93,-296.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="95.63,-296.51 93,-289.01 90.38,-296.51 95.63,-296.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#f2ce77" stroke="#507d68" d="M159,-210C159,-210 27,-210 27,-210 21,-210 15,-204 15,-198 15,-198 15,-170 15,-170 15,-164 21,-158 27,-158 27,-158 159,-158 159,-158 165,-158 171,-164 171,-170 171,-170 171,-198 171,-198 171,-204 165,-210 159,-210"/>
+<text text-anchor="middle" x="93" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">哥轄族</text>
+<text text-anchor="middle" x="93" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">搬運聖物・民10:21</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M93,-236.79C93,-230.74 93,-224.2 93,-217.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="95.63,-217.51 93,-210.01 90.38,-217.51 95.63,-217.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M134,-131C134,-131 52,-131 52,-131 46,-131 40,-125 40,-119 40,-119 40,-91 40,-91 40,-85 46,-79 52,-79 52,-79 134,-79 134,-79 140,-79 146,-85 146,-91 146,-91 146,-119 146,-119 146,-125 140,-131 134,-131"/>
+<text text-anchor="middle" x="93" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以法蓮營</text>
+<text text-anchor="middle" x="93" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">民10:22–24</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M93,-157.79C93,-151.74 93,-145.2 93,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="95.63,-138.51 93,-131.01 90.38,-138.51 95.63,-138.51"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M171.5,-52C171.5,-52 14.5,-52 14.5,-52 8.5,-52 2.5,-46 2.5,-40 2.5,-40 2.5,-12 2.5,-12 2.5,-6 8.5,0 14.5,0 14.5,0 171.5,0 171.5,0 177.5,0 183.5,-6 183.5,-12 183.5,-12 183.5,-40 183.5,-40 183.5,-46 177.5,-52 171.5,-52"/>
+<text text-anchor="middle" x="93" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">但營</text>
+<text text-anchor="middle" x="93" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">全營殿後・民10:25–27</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M93,-78.79C93,-72.74 93,-66.2 93,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="95.63,-59.51 93,-52.01 90.38,-59.51 95.63,-59.51"/>
+</g>
+</g>
+</svg>

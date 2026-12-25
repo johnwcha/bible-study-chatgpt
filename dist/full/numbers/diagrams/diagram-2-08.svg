@@ -1,0 +1,64 @@
+<svg width="148pt" height="397pt"
+ viewBox="0.00 0.00 147.80 396.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 382.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M84.5,-368C84.5,-368 34.5,-368 34.5,-368 28.5,-368 22.5,-362 22.5,-356 22.5,-356 22.5,-328 22.5,-328 22.5,-322 28.5,-316 34.5,-316 34.5,-316 84.5,-316 84.5,-316 90.5,-316 96.5,-322 96.5,-328 96.5,-328 96.5,-356 96.5,-356 96.5,-362 90.5,-368 84.5,-368"/>
+<text text-anchor="middle" x="59.5" y="-347" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">猶大營</text>
+<text text-anchor="middle" x="59.5" y="-330" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">第一隊</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M84.5,-289C84.5,-289 34.5,-289 34.5,-289 28.5,-289 22.5,-283 22.5,-277 22.5,-277 22.5,-249 22.5,-249 22.5,-243 28.5,-237 34.5,-237 34.5,-237 84.5,-237 84.5,-237 90.5,-237 96.5,-243 96.5,-249 96.5,-249 96.5,-277 96.5,-277 96.5,-283 90.5,-289 84.5,-289"/>
+<text text-anchor="middle" x="59.5" y="-268" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">流便營</text>
+<text text-anchor="middle" x="59.5" y="-251" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">第二隊</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M59.5,-315.79C59.5,-309.74 59.5,-303.2 59.5,-296.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-296.51 59.5,-289.01 56.88,-296.51 62.13,-296.51"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#f2ce77" stroke="#507d68" d="M107,-210C107,-210 12,-210 12,-210 6,-210 0,-204 0,-198 0,-198 0,-170 0,-170 0,-164 6,-158 12,-158 12,-158 107,-158 107,-158 113,-158 119,-164 119,-170 119,-170 119,-198 119,-198 119,-204 113,-210 107,-210"/>
+<text text-anchor="middle" x="59.5" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">會幕及利未營</text>
+<text text-anchor="middle" x="59.5" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">中央</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M59.5,-236.79C59.5,-230.74 59.5,-224.2 59.5,-217.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-217.51 59.5,-210.01 56.88,-217.51 62.13,-217.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M92,-131C92,-131 27,-131 27,-131 21,-131 15,-125 15,-119 15,-119 15,-91 15,-91 15,-85 21,-79 27,-79 27,-79 92,-79 92,-79 98,-79 104,-85 104,-91 104,-91 104,-119 104,-119 104,-125 98,-131 92,-131"/>
+<text text-anchor="middle" x="59.5" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以法蓮營</text>
+<text text-anchor="middle" x="59.5" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">第三隊</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M59.5,-157.79C59.5,-151.74 59.5,-145.2 59.5,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-138.51 59.5,-131.01 56.88,-138.51 62.13,-138.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M77,-52C77,-52 42,-52 42,-52 36,-52 30,-46 30,-40 30,-40 30,-12 30,-12 30,-6 36,0 42,0 42,0 77,0 77,0 83,0 89,-6 89,-12 89,-12 89,-40 89,-40 89,-46 83,-52 77,-52"/>
+<text text-anchor="middle" x="59.5" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">但營</text>
+<text text-anchor="middle" x="59.5" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">殿後</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M59.5,-78.79C59.5,-72.74 59.5,-66.2 59.5,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="62.13,-59.51 59.5,-52.01 56.88,-59.51 62.13,-59.51"/>
+</g>
+</g>
+</svg>
