@@ -1,0 +1,73 @@
+<svg width="148pt" height="422pt"
+ viewBox="0.00 0.00 147.60 421.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 410.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114,-400C114,-400 12,-400 12,-400 6,-400 0,-394 0,-388 0,-388 0,-364 0,-364 0,-358 6,-352 12,-352 12,-352 114,-352 114,-352 120,-352 126,-358 126,-364 126,-364 126,-388 126,-388 126,-394 120,-400 114,-400"/>
+<text text-anchor="middle" x="63" y="-379.8" font-family="Noto Sans CJK TC" font-size="14.00">外圍</text>
+<text text-anchor="middle" x="63" y="-364.8" font-family="Noto Sans CJK TC" font-size="14.00">十二支派的營地</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-320C107,-320 19,-320 19,-320 13,-320 7,-314 7,-308 7,-308 7,-284 7,-284 7,-278 13,-272 19,-272 19,-272 107,-272 107,-272 113,-272 119,-278 119,-284 119,-284 119,-308 119,-308 119,-314 113,-320 107,-320"/>
+<text text-anchor="middle" x="63" y="-299.8" font-family="Noto Sans CJK TC" font-size="14.00">內圍</text>
+<text text-anchor="middle" x="63" y="-284.8" font-family="Noto Sans CJK TC" font-size="14.00">利未人與祭司</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M63,-351.6C63,-344.28 63,-336.09 63,-328.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-328.12 63,-320.12 60.2,-328.12 65.8,-328.12"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M93,-240C93,-240 33,-240 33,-240 27,-240 21,-234 21,-228 21,-228 21,-216 21,-216 21,-210 27,-204 33,-204 33,-204 93,-204 93,-204 99,-204 105,-210 105,-216 105,-216 105,-228 105,-228 105,-234 99,-240 93,-240"/>
+<text text-anchor="middle" x="63" y="-218.3" font-family="Noto Sans CJK TC" font-size="14.00">會幕院子</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M63,-271.82C63,-264.49 63,-256.35 63,-248.85"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-248.42 63,-240.42 60.2,-248.42 65.8,-248.42"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M78.5,-172C78.5,-172 47.5,-172 47.5,-172 41.5,-172 35.5,-166 35.5,-160 35.5,-160 35.5,-148 35.5,-148 35.5,-142 41.5,-136 47.5,-136 47.5,-136 78.5,-136 78.5,-136 84.5,-136 90.5,-142 90.5,-148 90.5,-148 90.5,-160 90.5,-160 90.5,-166 84.5,-172 78.5,-172"/>
+<text text-anchor="middle" x="63" y="-150.3" font-family="Noto Sans CJK TC" font-size="14.00">聖所</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M63,-203.66C63,-196.59 63,-188.28 63,-180.54"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-180.45 63,-172.45 60.2,-180.45 65.8,-180.45"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M85.5,-104C85.5,-104 40.5,-104 40.5,-104 34.5,-104 28.5,-98 28.5,-92 28.5,-92 28.5,-80 28.5,-80 28.5,-74 34.5,-68 40.5,-68 40.5,-68 85.5,-68 85.5,-68 91.5,-68 97.5,-74 97.5,-80 97.5,-80 97.5,-92 97.5,-92 97.5,-98 91.5,-104 85.5,-104"/>
+<text text-anchor="middle" x="63" y="-82.3" font-family="Noto Sans CJK TC" font-size="14.00">至聖所</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M63,-135.66C63,-128.59 63,-120.28 63,-112.54"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-112.45 63,-104.45 60.2,-112.45 65.8,-112.45"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-36C107,-36 19,-36 19,-36 13,-36 7,-30 7,-24 7,-24 7,-12 7,-12 7,-6 13,0 19,0 19,0 107,0 107,0 113,0 119,-6 119,-12 119,-12 119,-24 119,-24 119,-30 113,-36 107,-36"/>
+<text text-anchor="middle" x="63" y="-14.3" font-family="Noto Sans CJK TC" font-size="14.00">約櫃及施恩座</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M63,-67.66C63,-60.59 63,-52.28 63,-44.54"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-44.45 63,-36.45 60.2,-44.45 65.8,-44.45"/>
+</g>
+</g>
+</svg>

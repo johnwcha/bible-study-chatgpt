@@ -1,0 +1,49 @@
+<svg width="148pt" height="286pt"
+ viewBox="0.00 0.00 147.60 285.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 274.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M85.5,-264C85.5,-264 40.5,-264 40.5,-264 34.5,-264 28.5,-258 28.5,-252 28.5,-252 28.5,-240 28.5,-240 28.5,-234 34.5,-228 40.5,-228 40.5,-228 85.5,-228 85.5,-228 91.5,-228 97.5,-234 97.5,-240 97.5,-240 97.5,-252 97.5,-252 97.5,-258 91.5,-264 85.5,-264"/>
+<text text-anchor="middle" x="63" y="-242.3" font-family="Noto Sans CJK TC" font-size="14.00">亞米忽</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114,-196C114,-196 12,-196 12,-196 6,-196 0,-190 0,-184 0,-184 0,-160 0,-160 0,-154 6,-148 12,-148 12,-148 114,-148 114,-148 120,-148 126,-154 126,-160 126,-160 126,-184 126,-184 126,-190 120,-196 114,-196"/>
+<text text-anchor="middle" x="63" y="-175.8" font-family="Noto Sans CJK TC" font-size="14.00">以利沙瑪</text>
+<text text-anchor="middle" x="63" y="-160.8" font-family="Noto Sans CJK TC" font-size="14.00">以法蓮支派首領</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M63,-227.94C63,-220.9 63,-212.51 63,-204.44"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-204.21 63,-196.21 60.2,-204.21 65.8,-204.21"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M78,-116C78,-116 48,-116 48,-116 42,-116 36,-110 36,-104 36,-104 36,-92 36,-92 36,-86 42,-80 48,-80 48,-80 78,-80 78,-80 84,-80 90,-86 90,-92 90,-92 90,-104 90,-104 90,-110 84,-116 78,-116"/>
+<text text-anchor="middle" x="63" y="-94.3" font-family="Noto Sans CJK TC" font-size="14.00">嫩</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M63,-147.82C63,-140.49 63,-132.35 63,-124.85"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-124.42 63,-116.42 60.2,-124.42 65.8,-124.42"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-48C107,-48 19,-48 19,-48 13,-48 7,-42 7,-36 7,-36 7,-12 7,-12 7,-6 13,0 19,0 19,0 107,0 107,0 113,0 119,-6 119,-12 119,-12 119,-36 119,-36 119,-42 113,-48 107,-48"/>
+<text text-anchor="middle" x="63" y="-27.8" font-family="Noto Sans CJK TC" font-size="14.00">約書亞</text>
+<text text-anchor="middle" x="63" y="-12.8" font-family="Noto Sans CJK TC" font-size="14.00">摩西的繼承人</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M63,-79.94C63,-72.9 63,-64.51 63,-56.44"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-56.21 63,-48.21 60.2,-56.21 65.8,-56.21"/>
+</g>
+</g>
+</svg>

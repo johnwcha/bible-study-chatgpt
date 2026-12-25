@@ -1,0 +1,77 @@
+<svg width="191pt" height="470pt"
+ viewBox="0.00 0.00 190.60 469.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 458.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M157,-448C157,-448 12,-448 12,-448 6,-448 0,-442 0,-436 0,-436 0,-412 0,-412 0,-406 6,-400 12,-400 12,-400 157,-400 157,-400 163,-400 169,-406 169,-412 169,-412 169,-436 169,-436 169,-442 163,-448 157,-448"/>
+<text text-anchor="middle" x="84.5" y="-427.8" font-family="Noto Sans CJK TC" font-size="14.00">創世記</text>
+<text text-anchor="middle" x="84.5" y="-412.8" font-family="Noto Sans CJK TC" font-size="14.00">神創造並揀選亞伯拉罕</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M157,-368C157,-368 12,-368 12,-368 6,-368 0,-362 0,-356 0,-356 0,-332 0,-332 0,-326 6,-320 12,-320 12,-320 157,-320 157,-320 163,-320 169,-326 169,-332 169,-332 169,-356 169,-356 169,-362 163,-368 157,-368"/>
+<text text-anchor="middle" x="84.5" y="-347.8" font-family="Noto Sans CJK TC" font-size="14.00">出埃及記</text>
+<text text-anchor="middle" x="84.5" y="-332.8" font-family="Noto Sans CJK TC" font-size="14.00">救贖以色列並建立聖約</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M84.5,-399.6C84.5,-392.28 84.5,-384.09 84.5,-376.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="87.3,-376.12 84.5,-368.12 81.7,-376.12 87.3,-376.12"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M143,-288C143,-288 26,-288 26,-288 20,-288 14,-282 14,-276 14,-276 14,-252 14,-252 14,-246 20,-240 26,-240 26,-240 143,-240 143,-240 149,-240 155,-246 155,-252 155,-252 155,-276 155,-276 155,-282 149,-288 143,-288"/>
+<text text-anchor="middle" x="84.5" y="-267.8" font-family="Noto Sans CJK TC" font-size="14.00">利未記</text>
+<text text-anchor="middle" x="84.5" y="-252.8" font-family="Noto Sans CJK TC" font-size="14.00">教導聖潔與親近神</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M84.5,-319.6C84.5,-312.28 84.5,-304.09 84.5,-296.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="87.3,-296.12 84.5,-288.12 81.7,-296.12 87.3,-296.12"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M150,-208C150,-208 19,-208 19,-208 13,-208 7,-202 7,-196 7,-196 7,-172 7,-172 7,-166 13,-160 19,-160 19,-160 150,-160 150,-160 156,-160 162,-166 162,-172 162,-172 162,-196 162,-196 162,-202 156,-208 150,-208"/>
+<text text-anchor="middle" x="84.5" y="-187.8" font-family="Noto Sans CJK TC" font-size="14.00">民數記</text>
+<text text-anchor="middle" x="84.5" y="-172.8" font-family="Noto Sans CJK TC" font-size="14.00">在曠野實踐聖約生活</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M84.5,-239.6C84.5,-232.28 84.5,-224.09 84.5,-216.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="87.3,-216.12 84.5,-208.12 81.7,-216.12 87.3,-216.12"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M143,-128C143,-128 26,-128 26,-128 20,-128 14,-122 14,-116 14,-116 14,-92 14,-92 14,-86 20,-80 26,-80 26,-80 143,-80 143,-80 149,-80 155,-86 155,-92 155,-92 155,-116 155,-116 155,-122 149,-128 143,-128"/>
+<text text-anchor="middle" x="84.5" y="-107.8" font-family="Noto Sans CJK TC" font-size="14.00">申命記</text>
+<text text-anchor="middle" x="84.5" y="-92.8" font-family="Noto Sans CJK TC" font-size="14.00">向新世代重申聖約</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M84.5,-159.6C84.5,-152.28 84.5,-144.09 84.5,-136.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="87.3,-136.12 84.5,-128.12 81.7,-136.12 87.3,-136.12"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M128.5,-48C128.5,-48 40.5,-48 40.5,-48 34.5,-48 28.5,-42 28.5,-36 28.5,-36 28.5,-12 28.5,-12 28.5,-6 34.5,0 40.5,0 40.5,0 128.5,0 128.5,0 134.5,0 140.5,-6 140.5,-12 140.5,-12 140.5,-36 140.5,-36 140.5,-42 134.5,-48 128.5,-48"/>
+<text text-anchor="middle" x="84.5" y="-27.8" font-family="Noto Sans CJK TC" font-size="14.00">約書亞記</text>
+<text text-anchor="middle" x="84.5" y="-12.8" font-family="Noto Sans CJK TC" font-size="14.00">進入應許之地</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M84.5,-79.6C84.5,-72.28 84.5,-64.09 84.5,-56.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="87.3,-56.12 84.5,-48.12 81.7,-56.12 87.3,-56.12"/>
+</g>
+</g>
+</svg>

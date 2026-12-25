@@ -1,0 +1,59 @@
+<svg width="148pt" height="330pt"
+ viewBox="0.00 0.00 147.60 329.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 318.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M85.5,-308C85.5,-308 40.5,-308 40.5,-308 34.5,-308 28.5,-302 28.5,-296 28.5,-296 28.5,-284 28.5,-284 28.5,-278 34.5,-272 40.5,-272 40.5,-272 85.5,-272 85.5,-272 91.5,-272 97.5,-278 97.5,-284 97.5,-284 97.5,-296 97.5,-296 97.5,-302 91.5,-308 85.5,-308"/>
+<text text-anchor="middle" x="63" y="-286.3" font-family="Noto Sans CJK TC" font-size="14.00">耶和華</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M100,-240C100,-240 26,-240 26,-240 20,-240 14,-234 14,-228 14,-228 14,-216 14,-216 14,-210 20,-204 26,-204 26,-204 100,-204 100,-204 106,-204 112,-210 112,-216 112,-216 112,-228 112,-228 112,-234 106,-240 100,-240"/>
+<text text-anchor="middle" x="63" y="-218.3" font-family="Noto Sans CJK TC" font-size="14.00">摩西與亞倫</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M63,-271.66C63,-264.59 63,-256.28 63,-248.54"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-248.45 63,-240.45 60.2,-248.45 65.8,-248.45"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-172C107,-172 19,-172 19,-172 13,-172 7,-166 7,-160 7,-160 7,-148 7,-148 7,-142 13,-136 19,-136 19,-136 107,-136 107,-136 113,-136 119,-142 119,-148 119,-148 119,-160 119,-160 119,-166 113,-172 107,-172"/>
+<text text-anchor="middle" x="63" y="-150.3" font-family="Noto Sans CJK TC" font-size="14.00">十二支派首領</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M63,-203.66C63,-196.59 63,-188.28 63,-180.54"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-180.45 63,-172.45 60.2,-180.45 65.8,-180.45"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M100,-104C100,-104 26,-104 26,-104 20,-104 14,-98 14,-92 14,-92 14,-80 14,-80 14,-74 20,-68 26,-68 26,-68 100,-68 100,-68 106,-68 112,-74 112,-80 112,-80 112,-92 112,-92 112,-98 106,-104 100,-104"/>
+<text text-anchor="middle" x="63" y="-82.3" font-family="Noto Sans CJK TC" font-size="14.00">宗族與父家</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M63,-135.66C63,-128.59 63,-120.28 63,-112.54"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-112.45 63,-104.45 60.2,-112.45 65.8,-112.45"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114,-36C114,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 114,0 114,0 120,0 126,-6 126,-12 126,-12 126,-24 126,-24 126,-30 120,-36 114,-36"/>
+<text text-anchor="middle" x="63" y="-14.3" font-family="Noto Sans CJK TC" font-size="14.00">個別登記的男子</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M63,-67.66C63,-60.59 63,-52.28 63,-44.54"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-44.45 63,-36.45 60.2,-44.45 65.8,-44.45"/>
+</g>
+</g>
+</svg>

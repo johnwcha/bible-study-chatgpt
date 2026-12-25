@@ -1,0 +1,103 @@
+<svg width="335pt" height="354pt"
+ viewBox="0.00 0.00 335.10 353.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 342.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M190,-332C190,-332 102,-332 102,-332 96,-332 90,-326 90,-320 90,-320 90,-308 90,-308 90,-302 96,-296 102,-296 102,-296 190,-296 190,-296 196,-296 202,-302 202,-308 202,-308 202,-320 202,-320 202,-326 196,-332 190,-332"/>
+<text text-anchor="middle" x="146" y="-310.3" font-family="Noto Sans CJK TC" font-size="14.00">耶和華的命令</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M132,-264C132,-264 30,-264 30,-264 24,-264 18,-258 18,-252 18,-252 18,-240 18,-240 18,-234 24,-228 30,-228 30,-228 132,-228 132,-228 138,-228 144,-234 144,-240 144,-240 144,-252 144,-252 144,-258 138,-264 132,-264"/>
+<text text-anchor="middle" x="81" y="-242.3" font-family="Noto Sans CJK TC" font-size="14.00">以色列十二支派</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M128.92,-295.66C121.37,-287.99 112.37,-278.85 104.22,-270.58"/>
+<polygon fill="#507d68" stroke="#507d68" points="105.8,-268.19 98.19,-264.45 101.81,-272.12 105.8,-268.19"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M250,-264C250,-264 190,-264 190,-264 184,-264 178,-258 178,-252 178,-252 178,-240 178,-240 178,-234 184,-228 190,-228 190,-228 250,-228 250,-228 256,-228 262,-234 262,-240 262,-240 262,-252 262,-252 262,-258 256,-264 250,-264"/>
+<text text-anchor="middle" x="220" y="-242.3" font-family="Noto Sans CJK TC" font-size="14.00">利未支派</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M165.44,-295.66C174.37,-287.7 185.06,-278.16 194.61,-269.65"/>
+<polygon fill="#507d68" stroke="#507d68" points="196.58,-271.64 200.69,-264.22 192.85,-267.46 196.58,-271.64"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-196C107,-196 19,-196 19,-196 13,-196 7,-190 7,-184 7,-184 7,-160 7,-160 7,-154 13,-148 19,-148 19,-148 107,-148 107,-148 113,-148 119,-154 119,-160 119,-160 119,-184 119,-184 119,-190 113,-196 107,-196"/>
+<text text-anchor="middle" x="63" y="-175.8" font-family="Noto Sans CJK TC" font-size="14.00">二十歲以上</text>
+<text text-anchor="middle" x="63" y="-160.8" font-family="Noto Sans CJK TC" font-size="14.00">能出戰的男子</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M76.73,-227.94C74.96,-220.83 72.83,-212.34 70.8,-204.18"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.46,-203.29 68.8,-196.21 68.03,-204.65 73.46,-203.29"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M301.5,-190C301.5,-190 156.5,-190 156.5,-190 150.5,-190 144.5,-184 144.5,-178 144.5,-178 144.5,-166 144.5,-166 144.5,-160 150.5,-154 156.5,-154 156.5,-154 301.5,-154 301.5,-154 307.5,-154 313.5,-160 313.5,-166 313.5,-166 313.5,-178 313.5,-178 313.5,-184 307.5,-190 301.5,-190"/>
+<text text-anchor="middle" x="229" y="-168.3" font-family="Noto Sans CJK TC" font-size="14.00">看守、搬運與管理會幕</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge5" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M222.13,-227.94C223.23,-219.19 224.58,-208.35 225.8,-198.63"/>
+<polygon fill="#507d68" stroke="#507d68" points="228.61,-198.73 226.82,-190.44 223.05,-198.03 228.61,-198.73"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114,-116C114,-116 12,-116 12,-116 6,-116 0,-110 0,-104 0,-104 0,-92 0,-92 0,-86 6,-80 12,-80 12,-80 114,-80 114,-80 120,-80 126,-86 126,-92 126,-92 126,-104 126,-104 126,-110 120,-116 114,-116"/>
+<text text-anchor="middle" x="63" y="-94.3" font-family="Noto Sans CJK TC" font-size="14.00">保衛以色列群體</text>
+</g>
+<!-- D&#45;&gt;F -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M63,-147.82C63,-140.49 63,-132.35 63,-124.85"/>
+<polygon fill="#507d68" stroke="#507d68" points="65.8,-124.42 63,-116.42 60.2,-124.42 65.8,-124.42"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf3ed" stroke="#507d68" d="M294.5,-116C294.5,-116 163.5,-116 163.5,-116 157.5,-116 151.5,-110 151.5,-104 151.5,-104 151.5,-92 151.5,-92 151.5,-86 157.5,-80 163.5,-80 163.5,-80 294.5,-80 294.5,-80 300.5,-80 306.5,-86 306.5,-92 306.5,-92 306.5,-104 306.5,-104 306.5,-110 300.5,-116 294.5,-116"/>
+<text text-anchor="middle" x="229" y="-94.3" font-family="Noto Sans CJK TC" font-size="14.00">維護聖所的聖潔界線</text>
+</g>
+<!-- E&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M229,-153.94C229,-145.19 229,-134.35 229,-124.63"/>
+<polygon fill="#507d68" stroke="#507d68" points="231.8,-124.44 229,-116.44 226.2,-124.44 231.8,-124.44"/>
+</g>
+<!-- H -->
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#edf3ed" stroke="#507d68" d="M218.5,-48C218.5,-48 73.5,-48 73.5,-48 67.5,-48 61.5,-42 61.5,-36 61.5,-36 61.5,-12 61.5,-12 61.5,-6 67.5,0 73.5,0 73.5,0 218.5,0 218.5,0 224.5,0 230.5,-6 230.5,-12 230.5,-12 230.5,-36 230.5,-36 230.5,-42 224.5,-48 218.5,-48"/>
+<text text-anchor="middle" x="146" y="-27.8" font-family="Noto Sans CJK TC" font-size="14.00">神住在百姓中間</text>
+<text text-anchor="middle" x="146" y="-12.8" font-family="Noto Sans CJK TC" font-size="14.00">帶領他們前往應許之地</text>
+</g>
+<!-- F&#45;&gt;H -->
+<g id="edge7" class="edge">
+<title>F&#45;&gt;H</title>
+<path fill="none" stroke="#507d68" d="M82.67,-79.94C91.72,-72.09 102.71,-62.55 112.97,-53.65"/>
+<polygon fill="#507d68" stroke="#507d68" points="115.04,-55.56 119.25,-48.21 111.37,-51.33 115.04,-55.56"/>
+</g>
+<!-- G&#45;&gt;H -->
+<g id="edge8" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#507d68" d="M209.33,-79.94C200.28,-72.09 189.29,-62.55 179.03,-53.65"/>
+<polygon fill="#507d68" stroke="#507d68" points="180.63,-51.33 172.75,-48.21 176.96,-55.56 180.63,-51.33"/>
+</g>
+</g>
+</svg>

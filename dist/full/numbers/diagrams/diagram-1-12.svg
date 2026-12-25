@@ -1,0 +1,121 @@
+<svg width="327pt" height="342pt"
+ viewBox="0.00 0.00 327.10 341.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 330.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M127.5,-320C127.5,-320 67.5,-320 67.5,-320 61.5,-320 55.5,-314 55.5,-308 55.5,-308 55.5,-296 55.5,-296 55.5,-290 61.5,-284 67.5,-284 67.5,-284 127.5,-284 127.5,-284 133.5,-284 139.5,-290 139.5,-296 139.5,-296 139.5,-308 139.5,-308 139.5,-314 133.5,-320 127.5,-320"/>
+<text text-anchor="middle" x="97.5" y="-298.3" font-family="Noto Sans CJK TC" font-size="14.00">利未 Levi</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M43,-184C43,-184 12,-184 12,-184 6,-184 0,-178 0,-172 0,-172 0,-160 0,-160 0,-154 6,-148 12,-148 12,-148 43,-148 43,-148 49,-148 55,-154 55,-160 55,-160 55,-172 55,-172 55,-178 49,-184 43,-184"/>
+<text text-anchor="middle" x="27.5" y="-162.3" font-family="Noto Sans CJK TC" font-size="14.00">革順</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M76.74,-283.75C67.51,-275.08 57.23,-263.9 50.5,-252 40.03,-233.47 34.14,-209.96 30.95,-192.36"/>
+<polygon fill="#507d68" stroke="#507d68" points="33.68,-191.67 29.6,-184.24 28.16,-192.6 33.68,-191.67"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M200,-252C200,-252 169,-252 169,-252 163,-252 157,-246 157,-240 157,-240 157,-228 157,-228 157,-222 163,-216 169,-216 169,-216 200,-216 200,-216 206,-216 212,-222 212,-228 212,-228 212,-240 212,-240 212,-246 206,-252 200,-252"/>
+<text text-anchor="middle" x="184.5" y="-230.3" font-family="Noto Sans CJK TC" font-size="14.00">哥轄</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M120.36,-283.66C131.05,-275.55 143.9,-265.8 155.29,-257.16"/>
+<polygon fill="#507d68" stroke="#507d68" points="157.11,-259.29 161.79,-252.22 153.73,-254.83 157.11,-259.29"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M120,-252C120,-252 75,-252 75,-252 69,-252 63,-246 63,-240 63,-240 63,-228 63,-228 63,-222 69,-216 75,-216 75,-216 120,-216 120,-216 126,-216 132,-222 132,-228 132,-228 132,-240 132,-240 132,-246 126,-252 120,-252"/>
+<text text-anchor="middle" x="97.5" y="-230.3" font-family="Noto Sans CJK TC" font-size="14.00">米拉利</text>
+</g>
+<!-- A&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>A&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M97.5,-283.66C97.5,-276.59 97.5,-268.28 97.5,-260.54"/>
+<polygon fill="#507d68" stroke="#507d68" points="100.3,-260.45 97.5,-252.45 94.7,-260.45 100.3,-260.45"/>
+</g>
+<!-- I -->
+<g id="node9" class="node">
+<title>I</title>
+<path fill="#edf3ed" stroke="#507d68" d="M142,-48C142,-48 47,-48 47,-48 41,-48 35,-42 35,-36 35,-36 35,-12 35,-12 35,-6 41,0 47,0 47,0 142,0 142,0 148,0 154,-6 154,-12 154,-12 154,-36 154,-36 154,-42 148,-48 142,-48"/>
+<text text-anchor="middle" x="94.5" y="-27.8" font-family="Noto Sans CJK TC" font-size="14.00">其他利未家族</text>
+<text text-anchor="middle" x="94.5" y="-12.8" font-family="Noto Sans CJK TC" font-size="14.00">利未人 Levi&#39;im</text>
+</g>
+<!-- B&#45;&gt;I -->
+<g id="edge8" class="edge">
+<title>B&#45;&gt;I</title>
+<path fill="none" stroke="#507d68" d="M35.72,-147.83C46.69,-124.91 66.3,-83.92 79.84,-55.63"/>
+<polygon fill="#507d68" stroke="#507d68" points="82.39,-56.8 83.31,-48.37 77.33,-54.38 82.39,-56.8"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M200,-184C200,-184 169,-184 169,-184 163,-184 157,-178 157,-172 157,-172 157,-160 157,-160 157,-154 163,-148 169,-148 169,-148 200,-148 200,-148 206,-148 212,-154 212,-160 212,-160 212,-172 212,-172 212,-178 206,-184 200,-184"/>
+<text text-anchor="middle" x="184.5" y="-162.3" font-family="Noto Sans CJK TC" font-size="14.00">暗蘭</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M184.5,-215.66C184.5,-208.59 184.5,-200.28 184.5,-192.54"/>
+<polygon fill="#507d68" stroke="#507d68" points="187.3,-192.45 184.5,-184.45 181.7,-192.45 187.3,-192.45"/>
+</g>
+<!-- D&#45;&gt;I -->
+<g id="edge9" class="edge">
+<title>D&#45;&gt;I</title>
+<path fill="none" stroke="#507d68" d="M97.25,-215.98C96.75,-181.07 95.59,-100.91 94.95,-56.34"/>
+<polygon fill="#507d68" stroke="#507d68" points="97.75,-56.14 94.83,-48.18 92.15,-56.22 97.75,-56.14"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M258,-116C258,-116 227,-116 227,-116 221,-116 215,-110 215,-104 215,-104 215,-92 215,-92 215,-86 221,-80 227,-80 227,-80 258,-80 258,-80 264,-80 270,-86 270,-92 270,-92 270,-104 270,-104 270,-110 264,-116 258,-116"/>
+<text text-anchor="middle" x="242.5" y="-94.3" font-family="Noto Sans CJK TC" font-size="14.00">亞倫</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M199.74,-147.66C206.48,-139.99 214.51,-130.85 221.78,-122.58"/>
+<polygon fill="#507d68" stroke="#507d68" points="223.98,-124.31 227.16,-116.45 219.78,-120.62 223.98,-124.31"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf3ed" stroke="#507d68" d="M178,-116C178,-116 147,-116 147,-116 141,-116 135,-110 135,-104 135,-104 135,-92 135,-92 135,-86 141,-80 147,-80 147,-80 178,-80 178,-80 184,-80 190,-86 190,-92 190,-92 190,-104 190,-104 190,-110 184,-116 178,-116"/>
+<text text-anchor="middle" x="162.5" y="-94.3" font-family="Noto Sans CJK TC" font-size="14.00">摩西</text>
+</g>
+<!-- E&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M178.72,-147.66C176.31,-140.44 173.47,-131.92 170.85,-124.04"/>
+<polygon fill="#507d68" stroke="#507d68" points="173.5,-123.16 168.32,-116.45 168.19,-124.93 173.5,-123.16"/>
+</g>
+<!-- H -->
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#edf3ed" stroke="#507d68" d="M293.5,-48C293.5,-48 191.5,-48 191.5,-48 185.5,-48 179.5,-42 179.5,-36 179.5,-36 179.5,-12 179.5,-12 179.5,-6 185.5,0 191.5,0 191.5,0 293.5,0 293.5,0 299.5,0 305.5,-6 305.5,-12 305.5,-12 305.5,-36 305.5,-36 305.5,-42 299.5,-48 293.5,-48"/>
+<text text-anchor="middle" x="242.5" y="-27.8" font-family="Noto Sans CJK TC" font-size="14.00">亞倫的男性後裔</text>
+<text text-anchor="middle" x="242.5" y="-12.8" font-family="Noto Sans CJK TC" font-size="14.00">祭司 Kohanim</text>
+</g>
+<!-- F&#45;&gt;H -->
+<g id="edge7" class="edge">
+<title>F&#45;&gt;H</title>
+<path fill="none" stroke="#507d68" d="M242.5,-79.94C242.5,-72.9 242.5,-64.51 242.5,-56.44"/>
+<polygon fill="#507d68" stroke="#507d68" points="245.3,-56.21 242.5,-48.21 239.7,-56.21 245.3,-56.21"/>
+</g>
+<!-- G&#45;&gt;I -->
+<g id="edge10" class="edge">
+<title>G&#45;&gt;I</title>
+<path fill="none" stroke="#507d68" d="M146.38,-79.94C139.11,-72.23 130.31,-62.91 122.03,-54.15"/>
+<polygon fill="#507d68" stroke="#507d68" points="123.94,-52.1 116.42,-48.21 119.87,-55.94 123.94,-52.1"/>
+</g>
+</g>
+</svg>

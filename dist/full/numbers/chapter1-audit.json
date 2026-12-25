@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "source": {
+    "conversation_title": "開始研讀民數記",
+    "method": "All nine contiguous message-text fragments retrieved without omission; joined without alteration. SHA-256 matched the retrieval cursor text hash.",
+    "characters": 51166,
+    "bytes": 104279,
+    "sha256": "cb4b80f7e07a51c0e9e42cbbaf09ba3f1710a635d4f724bb2a8c0ad41d9b3e86",
+    "first": "# 《民數記》第一章逐節研讀",
+    "last": "下一章將進入《民數記》第二章——**以神的同在為中心的十二支派安營制度**，包括四大營隊、東南西北方位、支派旗幟、行軍次序、會幕的位置，以及支派排列是否真的形成十字架形狀等專題。"
+  },
+  "counts": {
+    "verses": 54,
+    "headings": 313,
+    "tables": 93,
+    "diagrams": 15,
+    "flowcharts": 13,
+    "xycharts": 2,
+    "formulas": 4,
+    "citation_widgets": 12,
+    "unique_citation_ids": 9,
+    "matched_bibliography": 6,
+    "unresolved_citation_ids": 3,
+    "original_markdown_images": 0
+  },
+  "limitations": [
+    "Original message text is preserved byte-for-byte. The HTML and SVGs are derived representations, not original ChatGPT screenshots.",
+    "Original citation-card target URLs not returned; six bibliography matches and three unresolved IDs retained.",
+    "No original image references or image attachments appeared in the captured message text. Mermaid diagrams are generated from the original definitions."
+  ],
+  "browser_preview": {
+    "status": "passed",
+    "surface": "local static reader preview",
+    "heading": "《民數記》第一章逐節研讀",
+    "verse_links": 54,
+    "tables": 93,
+    "svg_images_loaded": 15,
+    "search_result": "Numbers 1 — 神在曠野中數點祂的百姓",
+    "direct_anchor": "#/read/numbers/1/v54 scrolled to heading",
+    "markdown_download_href": "full/numbers/chapter1.md"
+  }
+}

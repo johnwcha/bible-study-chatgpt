@@ -1,0 +1,94 @@
+{
+  "note": "The captured message provides original citation IDs, not resolved link-card metadata. Mapped links are matching bibliography entries, not an independent verification of the original citation card URL. Other references are retained as unresolved.",
+  "occurrences": [
+    [
+      "turn695308102search0"
+    ],
+    [
+      "turn360308649view0"
+    ],
+    [
+      "turn191073456search0"
+    ],
+    [
+      "turn342605566view0"
+    ],
+    [
+      "turn224154866view0",
+      "turn695308102search0",
+      "turn368180322search0"
+    ],
+    [
+      "turn963047440search0",
+      "turn716800787search24"
+    ],
+    [
+      "turn342605566view0"
+    ],
+    [
+      "turn342605566view0",
+      "turn360308649view0",
+      "turn191073456search0",
+      "turn208698777search12"
+    ],
+    [
+      "turn342605566view0"
+    ],
+    [
+      "turn360308649view0"
+    ],
+    [
+      "turn208698777search12"
+    ],
+    [
+      "turn963047440search0"
+    ]
+  ],
+  "refs": [
+    {
+      "id": "turn695308102search0",
+      "status": "matched_bibliography",
+      "url": "https://www.sefaria.org/Numbers.1?lang=bi"
+    },
+    {
+      "id": "turn360308649view0",
+      "status": "matched_bibliography",
+      "url": "https://www.umjc.org/commentary/2022/6/2/numbers-shavuot-and-lifting-up-your-head"
+    },
+    {
+      "id": "turn191073456search0",
+      "status": "matched_bibliography",
+      "url": "https://www.chabad.org/library/bible_cdo/aid/9929/jewish/Chapter-1.htm"
+    },
+    {
+      "id": "turn342605566view0",
+      "status": "matched_bibliography",
+      "url": "https://torahresource.com/torah-commentary/097-numbers/"
+    },
+    {
+      "id": "turn224154866view0",
+      "status": "unresolved_original_url",
+      "url": null
+    },
+    {
+      "id": "turn368180322search0",
+      "status": "unresolved_original_url",
+      "url": null
+    },
+    {
+      "id": "turn963047440search0",
+      "status": "matched_bibliography",
+      "url": "https://tidsskrift.dk/hiphilnovum/article/view/152021"
+    },
+    {
+      "id": "turn716800787search24",
+      "status": "unresolved_original_url",
+      "url": null
+    },
+    {
+      "id": "turn208698777search12",
+      "status": "matched_bibliography",
+      "url": "https://cdn.torahclass.com/tclsmedia/transcript/EN/text-numbers-l02-ch1.pdf"
+    }
+  ]
+}

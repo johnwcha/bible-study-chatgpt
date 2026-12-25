@@ -1,0 +1,76 @@
+<svg width="191pt" height="458pt"
+ viewBox="0.00 0.00 190.60 457.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 446.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M135.5,-436C135.5,-436 33.5,-436 33.5,-436 27.5,-436 21.5,-430 21.5,-424 21.5,-424 21.5,-400 21.5,-400 21.5,-394 27.5,-388 33.5,-388 33.5,-388 135.5,-388 135.5,-388 141.5,-388 147.5,-394 147.5,-400 147.5,-400 147.5,-424 147.5,-424 147.5,-430 141.5,-436 135.5,-436"/>
+<text text-anchor="middle" x="84.5" y="-415.8" font-family="Noto Sans CJK TC" font-size="14.00">第二年正月初一</text>
+<text text-anchor="middle" x="84.5" y="-400.8" font-family="Noto Sans CJK TC" font-size="14.00">會幕正式立起</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M128.5,-356C128.5,-356 40.5,-356 40.5,-356 34.5,-356 28.5,-350 28.5,-344 28.5,-344 28.5,-320 28.5,-320 28.5,-314 34.5,-308 40.5,-308 40.5,-308 128.5,-308 128.5,-308 134.5,-308 140.5,-314 140.5,-320 140.5,-320 140.5,-344 140.5,-344 140.5,-350 134.5,-356 128.5,-356"/>
+<text text-anchor="middle" x="84.5" y="-335.8" font-family="Noto Sans CJK TC" font-size="14.00">耶和華的榮耀</text>
+<text text-anchor="middle" x="84.5" y="-320.8" font-family="Noto Sans CJK TC" font-size="14.00">充滿會幕</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M84.5,-387.6C84.5,-380.28 84.5,-372.09 84.5,-364.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="87.3,-364.12 84.5,-356.12 81.7,-364.12 87.3,-364.12"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M157,-276C157,-276 12,-276 12,-276 6,-276 0,-270 0,-264 0,-264 0,-240 0,-240 0,-234 6,-228 12,-228 12,-228 157,-228 157,-228 163,-228 169,-234 169,-240 169,-240 169,-264 169,-264 169,-270 163,-276 157,-276"/>
+<text text-anchor="middle" x="84.5" y="-255.8" font-family="Noto Sans CJK TC" font-size="14.00">利未記</text>
+<text text-anchor="middle" x="84.5" y="-240.8" font-family="Noto Sans CJK TC" font-size="14.00">獻祭、祭司與聖潔條例</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M84.5,-307.6C84.5,-300.28 84.5,-292.09 84.5,-284.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="87.3,-284.12 84.5,-276.12 81.7,-284.12 87.3,-284.12"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M135.5,-196C135.5,-196 33.5,-196 33.5,-196 27.5,-196 21.5,-190 21.5,-184 21.5,-184 21.5,-160 21.5,-160 21.5,-154 27.5,-148 33.5,-148 33.5,-148 135.5,-148 135.5,-148 141.5,-148 147.5,-154 147.5,-160 147.5,-160 147.5,-184 147.5,-184 147.5,-190 141.5,-196 135.5,-196"/>
+<text text-anchor="middle" x="84.5" y="-175.8" font-family="Noto Sans CJK TC" font-size="14.00">第二年二月初一</text>
+<text text-anchor="middle" x="84.5" y="-160.8" font-family="Noto Sans CJK TC" font-size="14.00">數點以色列人</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M84.5,-227.6C84.5,-220.28 84.5,-212.09 84.5,-204.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="87.3,-204.12 84.5,-196.12 81.7,-204.12 87.3,-204.12"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M150,-116C150,-116 19,-116 19,-116 13,-116 7,-110 7,-104 7,-104 7,-92 7,-92 7,-86 13,-80 19,-80 19,-80 150,-80 150,-80 156,-80 162,-86 162,-92 162,-92 162,-104 162,-104 162,-110 156,-116 150,-116"/>
+<text text-anchor="middle" x="84.5" y="-94.3" font-family="Noto Sans CJK TC" font-size="14.00">安排支派與安營次序</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M84.5,-147.82C84.5,-140.49 84.5,-132.35 84.5,-124.85"/>
+<polygon fill="#507d68" stroke="#507d68" points="87.3,-124.42 84.5,-116.42 81.7,-124.42 87.3,-124.42"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M143,-48C143,-48 26,-48 26,-48 20,-48 14,-42 14,-36 14,-36 14,-12 14,-12 14,-6 20,0 26,0 26,0 143,0 143,0 149,0 155,-6 155,-12 155,-12 155,-36 155,-36 155,-42 149,-48 143,-48"/>
+<text text-anchor="middle" x="84.5" y="-27.8" font-family="Noto Sans CJK TC" font-size="14.00">第二年二月二十日</text>
+<text text-anchor="middle" x="84.5" y="-12.8" font-family="Noto Sans CJK TC" font-size="14.00">離開西奈山</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M84.5,-79.94C84.5,-72.9 84.5,-64.51 84.5,-56.44"/>
+<polygon fill="#507d68" stroke="#507d68" points="87.3,-56.21 84.5,-48.21 81.7,-56.21 87.3,-56.21"/>
+</g>
+</g>
+</svg>

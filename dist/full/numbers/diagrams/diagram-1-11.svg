@@ -1,0 +1,77 @@
+<svg width="177pt" height="470pt"
+ viewBox="0.00 0.00 176.60 469.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 458.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M143,-448C143,-448 12,-448 12,-448 6,-448 0,-442 0,-436 0,-436 0,-412 0,-412 0,-406 6,-400 12,-400 12,-400 143,-400 143,-400 149,-400 155,-406 155,-412 155,-412 155,-436 155,-436 155,-442 149,-448 143,-448"/>
+<text text-anchor="middle" x="77.5" y="-427.8" font-family="Noto Sans CJK TC" font-size="14.00">逾越節</text>
+<text text-anchor="middle" x="77.5" y="-412.8" font-family="Noto Sans CJK TC" font-size="14.00">以色列頭生的蒙保守</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M128.5,-368C128.5,-368 26.5,-368 26.5,-368 20.5,-368 14.5,-362 14.5,-356 14.5,-356 14.5,-332 14.5,-332 14.5,-326 20.5,-320 26.5,-320 26.5,-320 128.5,-320 128.5,-320 134.5,-320 140.5,-326 140.5,-332 140.5,-332 140.5,-356 140.5,-356 140.5,-362 134.5,-368 128.5,-368"/>
+<text text-anchor="middle" x="77.5" y="-347.8" font-family="Noto Sans CJK TC" font-size="14.00">頭生的分別歸神</text>
+<text text-anchor="middle" x="77.5" y="-332.8" font-family="Noto Sans CJK TC" font-size="14.00">出埃及記13章</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M77.5,-399.6C77.5,-392.28 77.5,-384.09 77.5,-376.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="80.3,-376.12 77.5,-368.12 74.7,-376.12 80.3,-376.12"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M128.5,-288C128.5,-288 26.5,-288 26.5,-288 20.5,-288 14.5,-282 14.5,-276 14.5,-276 14.5,-252 14.5,-252 14.5,-246 20.5,-240 26.5,-240 26.5,-240 128.5,-240 128.5,-240 134.5,-240 140.5,-246 140.5,-252 140.5,-252 140.5,-276 140.5,-276 140.5,-282 134.5,-288 128.5,-288"/>
+<text text-anchor="middle" x="77.5" y="-267.8" font-family="Noto Sans CJK TC" font-size="14.00">金牛犢事件</text>
+<text text-anchor="middle" x="77.5" y="-252.8" font-family="Noto Sans CJK TC" font-size="14.00">利未人回應摩西</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M77.5,-319.6C77.5,-312.28 77.5,-304.09 77.5,-296.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="80.3,-296.12 77.5,-288.12 74.7,-296.12 80.3,-296.12"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M128.5,-208C128.5,-208 26.5,-208 26.5,-208 20.5,-208 14.5,-202 14.5,-196 14.5,-196 14.5,-172 14.5,-172 14.5,-166 20.5,-160 26.5,-160 26.5,-160 128.5,-160 128.5,-160 134.5,-160 140.5,-166 140.5,-172 140.5,-172 140.5,-196 140.5,-196 140.5,-202 134.5,-208 128.5,-208"/>
+<text text-anchor="middle" x="77.5" y="-187.8" font-family="Noto Sans CJK TC" font-size="14.00">利未人另行分別</text>
+<text text-anchor="middle" x="77.5" y="-172.8" font-family="Noto Sans CJK TC" font-size="14.00">民數記1章</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M77.5,-239.6C77.5,-232.28 77.5,-224.09 77.5,-216.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="80.3,-216.12 77.5,-208.12 74.7,-216.12 80.3,-216.12"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M136,-128C136,-128 19,-128 19,-128 13,-128 7,-122 7,-116 7,-116 7,-92 7,-92 7,-86 13,-80 19,-80 19,-80 136,-80 136,-80 142,-80 148,-86 148,-92 148,-92 148,-116 148,-116 148,-122 142,-128 136,-128"/>
+<text text-anchor="middle" x="77.5" y="-107.8" font-family="Noto Sans CJK TC" font-size="14.00">利未人代替頭生的</text>
+<text text-anchor="middle" x="77.5" y="-92.8" font-family="Noto Sans CJK TC" font-size="14.00">民數記3章</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M77.5,-159.6C77.5,-152.28 77.5,-144.09 77.5,-136.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="80.3,-136.12 77.5,-128.12 74.7,-136.12 80.3,-136.12"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M121.5,-48C121.5,-48 33.5,-48 33.5,-48 27.5,-48 21.5,-42 21.5,-36 21.5,-36 21.5,-12 21.5,-12 21.5,-6 27.5,0 33.5,0 33.5,0 121.5,0 121.5,0 127.5,0 133.5,-6 133.5,-12 133.5,-12 133.5,-36 133.5,-36 133.5,-42 127.5,-48 121.5,-48"/>
+<text text-anchor="middle" x="77.5" y="-27.8" font-family="Noto Sans CJK TC" font-size="14.00">承擔會幕服事</text>
+<text text-anchor="middle" x="77.5" y="-12.8" font-family="Noto Sans CJK TC" font-size="14.00">民數記4章</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M77.5,-79.6C77.5,-72.28 77.5,-64.09 77.5,-56.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="80.3,-56.12 77.5,-48.12 74.7,-56.12 80.3,-56.12"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,77 @@
+<svg width="163pt" height="470pt"
+ viewBox="0.00 0.00 162.60 469.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 458.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M129,-448C129,-448 12,-448 12,-448 6,-448 0,-442 0,-436 0,-436 0,-412 0,-412 0,-406 6,-400 12,-400 12,-400 129,-400 129,-400 135,-400 141,-406 141,-412 141,-412 141,-436 141,-436 141,-442 135,-448 129,-448"/>
+<text text-anchor="middle" x="70.5" y="-427.8" font-family="Noto Sans CJK TC" font-size="14.00">雅各對猶大的祝福</text>
+<text text-anchor="middle" x="70.5" y="-412.8" font-family="Noto Sans CJK TC" font-size="14.00">創世記49章</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M121.5,-368C121.5,-368 19.5,-368 19.5,-368 13.5,-368 7.5,-362 7.5,-356 7.5,-356 7.5,-332 7.5,-332 7.5,-326 13.5,-320 19.5,-320 19.5,-320 121.5,-320 121.5,-320 127.5,-320 133.5,-326 133.5,-332 133.5,-332 133.5,-356 133.5,-356 133.5,-362 127.5,-368 121.5,-368"/>
+<text text-anchor="middle" x="70.5" y="-347.8" font-family="Noto Sans CJK TC" font-size="14.00">人口最多的支派</text>
+<text text-anchor="middle" x="70.5" y="-332.8" font-family="Noto Sans CJK TC" font-size="14.00">民數記1章</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M70.5,-399.6C70.5,-392.28 70.5,-384.09 70.5,-376.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.3,-376.12 70.5,-368.12 67.7,-376.12 73.3,-376.12"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M121.5,-288C121.5,-288 19.5,-288 19.5,-288 13.5,-288 7.5,-282 7.5,-276 7.5,-276 7.5,-252 7.5,-252 7.5,-246 13.5,-240 19.5,-240 19.5,-240 121.5,-240 121.5,-240 127.5,-240 133.5,-246 133.5,-252 133.5,-252 133.5,-276 133.5,-276 133.5,-282 127.5,-288 121.5,-288"/>
+<text text-anchor="middle" x="70.5" y="-267.8" font-family="Noto Sans CJK TC" font-size="14.00">東方營隊的領袖</text>
+<text text-anchor="middle" x="70.5" y="-252.8" font-family="Noto Sans CJK TC" font-size="14.00">民數記2章</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M70.5,-319.6C70.5,-312.28 70.5,-304.09 70.5,-296.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.3,-296.12 70.5,-288.12 67.7,-296.12 73.3,-296.12"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114.5,-208C114.5,-208 26.5,-208 26.5,-208 20.5,-208 14.5,-202 14.5,-196 14.5,-196 14.5,-172 14.5,-172 14.5,-166 20.5,-160 26.5,-160 26.5,-160 114.5,-160 114.5,-160 120.5,-160 126.5,-166 126.5,-172 126.5,-172 126.5,-196 126.5,-196 126.5,-202 120.5,-208 114.5,-208"/>
+<text text-anchor="middle" x="70.5" y="-187.8" font-family="Noto Sans CJK TC" font-size="14.00">行軍首先出發</text>
+<text text-anchor="middle" x="70.5" y="-172.8" font-family="Noto Sans CJK TC" font-size="14.00">民數記10章</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M70.5,-239.6C70.5,-232.28 70.5,-224.09 70.5,-216.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.3,-216.12 70.5,-208.12 67.7,-216.12 73.3,-216.12"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M118.5,-128C118.5,-128 22.5,-128 22.5,-128 16.5,-128 10.5,-122 10.5,-116 10.5,-116 10.5,-92 10.5,-92 10.5,-86 16.5,-80 22.5,-80 22.5,-80 118.5,-80 118.5,-80 124.5,-80 130.5,-86 130.5,-92 130.5,-92 130.5,-116 130.5,-116 130.5,-122 124.5,-128 118.5,-128"/>
+<text text-anchor="middle" x="70.5" y="-107.8" font-family="Noto Sans CJK TC" font-size="14.00">大衛王朝</text>
+<text text-anchor="middle" x="70.5" y="-92.8" font-family="Noto Sans CJK TC" font-size="14.00">撒母耳記下7章</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M70.5,-159.6C70.5,-152.28 70.5,-144.09 70.5,-136.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.3,-136.12 70.5,-128.12 67.7,-136.12 73.3,-136.12"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M117.5,-48C117.5,-48 23.5,-48 23.5,-48 17.5,-48 11.5,-42 11.5,-36 11.5,-36 11.5,-12 11.5,-12 11.5,-6 17.5,0 23.5,0 23.5,0 117.5,0 117.5,0 123.5,0 129.5,-6 129.5,-12 129.5,-12 129.5,-36 129.5,-36 129.5,-42 123.5,-48 117.5,-48"/>
+<text text-anchor="middle" x="70.5" y="-27.8" font-family="Noto Sans CJK TC" font-size="14.00">彌賽亞 Yeshua</text>
+<text text-anchor="middle" x="70.5" y="-12.8" font-family="Noto Sans CJK TC" font-size="14.00">馬太福音1章</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M70.5,-79.6C70.5,-72.28 70.5,-64.09 70.5,-56.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.3,-56.12 70.5,-48.12 67.7,-56.12 73.3,-56.12"/>
+</g>
+</g>
+</svg>

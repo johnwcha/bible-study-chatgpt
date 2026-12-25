@@ -1,0 +1,76 @@
+<svg width="163pt" height="458pt"
+ viewBox="0.00 0.00 162.60 457.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 446.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107.5,-436C107.5,-436 33.5,-436 33.5,-436 27.5,-436 21.5,-430 21.5,-424 21.5,-424 21.5,-400 21.5,-400 21.5,-394 27.5,-388 33.5,-388 33.5,-388 107.5,-388 107.5,-388 113.5,-388 119.5,-394 119.5,-400 119.5,-400 119.5,-424 119.5,-424 119.5,-430 113.5,-436 107.5,-436"/>
+<text text-anchor="middle" x="70.5" y="-415.8" font-family="Noto Sans CJK TC" font-size="14.00">伊甸園</text>
+<text text-anchor="middle" x="70.5" y="-400.8" font-family="Noto Sans CJK TC" font-size="14.00">神與人同在</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114.5,-356C114.5,-356 26.5,-356 26.5,-356 20.5,-356 14.5,-350 14.5,-344 14.5,-344 14.5,-332 14.5,-332 14.5,-326 20.5,-320 26.5,-320 26.5,-320 114.5,-320 114.5,-320 120.5,-320 126.5,-326 126.5,-332 126.5,-332 126.5,-344 126.5,-344 126.5,-350 120.5,-356 114.5,-356"/>
+<text text-anchor="middle" x="70.5" y="-334.3" font-family="Noto Sans CJK TC" font-size="14.00">犯罪與被逐出</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M70.5,-387.82C70.5,-380.49 70.5,-372.35 70.5,-364.85"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.3,-364.42 70.5,-356.42 67.7,-364.42 73.3,-364.42"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M129,-288C129,-288 12,-288 12,-288 6,-288 0,-282 0,-276 0,-276 0,-252 0,-252 0,-246 6,-240 12,-240 12,-240 129,-240 129,-240 135,-240 141,-246 141,-252 141,-252 141,-276 141,-276 141,-282 135,-288 129,-288"/>
+<text text-anchor="middle" x="70.5" y="-267.8" font-family="Noto Sans CJK TC" font-size="14.00">會幕</text>
+<text text-anchor="middle" x="70.5" y="-252.8" font-family="Noto Sans CJK TC" font-size="14.00">神住在以色列中間</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M70.5,-319.94C70.5,-312.9 70.5,-304.51 70.5,-296.44"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.3,-296.21 70.5,-288.21 67.7,-296.21 73.3,-296.21"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M121.5,-208C121.5,-208 19.5,-208 19.5,-208 13.5,-208 7.5,-202 7.5,-196 7.5,-196 7.5,-172 7.5,-172 7.5,-166 13.5,-160 19.5,-160 19.5,-160 121.5,-160 121.5,-160 127.5,-160 133.5,-166 133.5,-172 133.5,-172 133.5,-196 133.5,-196 133.5,-202 127.5,-208 121.5,-208"/>
+<text text-anchor="middle" x="70.5" y="-187.8" font-family="Noto Sans CJK TC" font-size="14.00">聖殿</text>
+<text text-anchor="middle" x="70.5" y="-172.8" font-family="Noto Sans CJK TC" font-size="14.00">神的名所居之處</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M70.5,-239.6C70.5,-232.28 70.5,-224.09 70.5,-216.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.3,-216.12 70.5,-208.12 67.7,-216.12 73.3,-216.12"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M113.5,-128C113.5,-128 27.5,-128 27.5,-128 21.5,-128 15.5,-122 15.5,-116 15.5,-116 15.5,-92 15.5,-92 15.5,-86 21.5,-80 27.5,-80 27.5,-80 113.5,-80 113.5,-80 119.5,-80 125.5,-86 125.5,-92 125.5,-92 125.5,-116 125.5,-116 125.5,-122 119.5,-128 113.5,-128"/>
+<text text-anchor="middle" x="70.5" y="-107.8" font-family="Noto Sans CJK TC" font-size="14.00">道成肉身</text>
+<text text-anchor="middle" x="70.5" y="-92.8" font-family="Noto Sans CJK TC" font-size="14.00">約翰福音1:14</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M70.5,-159.6C70.5,-152.28 70.5,-144.09 70.5,-136.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.3,-136.12 70.5,-128.12 67.7,-136.12 73.3,-136.12"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M121.5,-48C121.5,-48 19.5,-48 19.5,-48 13.5,-48 7.5,-42 7.5,-36 7.5,-36 7.5,-12 7.5,-12 7.5,-6 13.5,0 19.5,0 19.5,0 121.5,0 121.5,0 127.5,0 133.5,-6 133.5,-12 133.5,-12 133.5,-36 133.5,-36 133.5,-42 127.5,-48 121.5,-48"/>
+<text text-anchor="middle" x="70.5" y="-27.8" font-family="Noto Sans CJK TC" font-size="14.00">新天新地</text>
+<text text-anchor="middle" x="70.5" y="-12.8" font-family="Noto Sans CJK TC" font-size="14.00">神的帳幕在人間</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M70.5,-79.6C70.5,-72.28 70.5,-64.09 70.5,-56.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="73.3,-56.12 70.5,-48.12 67.7,-56.12 73.3,-56.12"/>
+</g>
+</g>
+</svg>

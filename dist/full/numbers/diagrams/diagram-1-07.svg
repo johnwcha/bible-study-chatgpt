@@ -1,0 +1,64 @@
+<svg width="134pt" height="390pt"
+ viewBox="0.00 0.00 133.60 389.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 378.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M100,-368C100,-368 12,-368 12,-368 6,-368 0,-362 0,-356 0,-356 0,-332 0,-332 0,-326 6,-320 12,-320 12,-320 100,-320 100,-320 106,-320 112,-326 112,-332 112,-332 112,-356 112,-356 112,-362 106,-368 100,-368"/>
+<text text-anchor="middle" x="56" y="-347.8" font-family="Noto Sans CJK TC" font-size="14.00">以色列全會眾</text>
+<text text-anchor="middle" x="56" y="-332.8" font-family="Noto Sans CJK TC" font-size="14.00">Edah</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M80,-288C80,-288 32,-288 32,-288 26,-288 20,-282 20,-276 20,-276 20,-252 20,-252 20,-246 26,-240 32,-240 32,-240 80,-240 80,-240 86,-240 92,-246 92,-252 92,-252 92,-276 92,-276 92,-282 86,-288 80,-288"/>
+<text text-anchor="middle" x="56" y="-267.8" font-family="Noto Sans CJK TC" font-size="14.00">支派</text>
+<text text-anchor="middle" x="56" y="-252.8" font-family="Noto Sans CJK TC" font-size="14.00">Matteh</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M56,-319.6C56,-312.28 56,-304.09 56,-296.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="58.8,-296.12 56,-288.12 53.2,-296.12 58.8,-296.12"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M96.5,-208C96.5,-208 15.5,-208 15.5,-208 9.5,-208 3.5,-202 3.5,-196 3.5,-196 3.5,-172 3.5,-172 3.5,-166 9.5,-160 15.5,-160 15.5,-160 96.5,-160 96.5,-160 102.5,-160 108.5,-166 108.5,-172 108.5,-172 108.5,-196 108.5,-196 108.5,-202 102.5,-208 96.5,-208"/>
+<text text-anchor="middle" x="56" y="-187.8" font-family="Noto Sans CJK TC" font-size="14.00">宗族、氏族</text>
+<text text-anchor="middle" x="56" y="-172.8" font-family="Noto Sans CJK TC" font-size="14.00">Mishpachah</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M56,-239.6C56,-232.28 56,-224.09 56,-216.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="58.8,-216.12 56,-208.12 53.2,-216.12 58.8,-216.12"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M79.5,-128C79.5,-128 32.5,-128 32.5,-128 26.5,-128 20.5,-122 20.5,-116 20.5,-116 20.5,-92 20.5,-92 20.5,-86 26.5,-80 32.5,-80 32.5,-80 79.5,-80 79.5,-80 85.5,-80 91.5,-86 91.5,-92 91.5,-92 91.5,-116 91.5,-116 91.5,-122 85.5,-128 79.5,-128"/>
+<text text-anchor="middle" x="56" y="-107.8" font-family="Noto Sans CJK TC" font-size="14.00">父家</text>
+<text text-anchor="middle" x="56" y="-92.8" font-family="Noto Sans CJK TC" font-size="14.00">Beit Av</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M56,-159.6C56,-152.28 56,-144.09 56,-136.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="58.8,-136.12 56,-128.12 53.2,-136.12 58.8,-136.12"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M71.5,-48C71.5,-48 40.5,-48 40.5,-48 34.5,-48 28.5,-42 28.5,-36 28.5,-36 28.5,-12 28.5,-12 28.5,-6 34.5,0 40.5,0 40.5,0 71.5,0 71.5,0 77.5,0 83.5,-6 83.5,-12 83.5,-12 83.5,-36 83.5,-36 83.5,-42 77.5,-48 71.5,-48"/>
+<text text-anchor="middle" x="56" y="-27.8" font-family="Noto Sans CJK TC" font-size="14.00">個人</text>
+<text text-anchor="middle" x="56" y="-12.8" font-family="Noto Sans CJK TC" font-size="14.00">Ish</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M56,-79.6C56,-72.28 56,-64.09 56,-56.32"/>
+<polygon fill="#507d68" stroke="#507d68" points="58.8,-56.12 56,-48.12 53.2,-56.12 58.8,-56.12"/>
+</g>
+</g>
+</svg>

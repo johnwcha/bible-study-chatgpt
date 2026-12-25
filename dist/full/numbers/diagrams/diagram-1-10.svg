@@ -1,0 +1,83 @@
+<svg width="258pt" height="262pt"
+ viewBox="0.00 0.00 257.60 261.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(10.8 250.8)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M173,-240C173,-240 142,-240 142,-240 136,-240 130,-234 130,-228 130,-228 130,-216 130,-216 130,-210 136,-204 142,-204 142,-204 173,-204 173,-204 179,-204 185,-210 185,-216 185,-216 185,-228 185,-228 185,-234 179,-240 173,-240"/>
+<text text-anchor="middle" x="157.5" y="-218.3" font-family="Noto Sans CJK TC" font-size="14.00">拉結</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M130,-172C130,-172 99,-172 99,-172 93,-172 87,-166 87,-160 87,-160 87,-148 87,-148 87,-142 93,-136 99,-136 99,-136 130,-136 130,-136 136,-136 142,-142 142,-148 142,-148 142,-160 142,-160 142,-166 136,-172 130,-172"/>
+<text text-anchor="middle" x="114.5" y="-150.3" font-family="Noto Sans CJK TC" font-size="14.00">約瑟</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M146.2,-203.66C141.4,-196.29 135.72,-187.57 130.5,-179.55"/>
+<polygon fill="#507d68" stroke="#507d68" points="132.58,-177.63 125.87,-172.45 127.89,-180.69 132.58,-177.63"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M224,-172C224,-172 179,-172 179,-172 173,-172 167,-166 167,-160 167,-160 167,-148 167,-148 167,-142 173,-136 179,-136 179,-136 224,-136 224,-136 230,-136 236,-142 236,-148 236,-148 236,-160 236,-160 236,-166 230,-172 224,-172"/>
+<text text-anchor="middle" x="201.5" y="-150.3" font-family="Noto Sans CJK TC" font-size="14.00">便雅憫</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M169.06,-203.66C173.97,-196.29 179.79,-187.57 185.13,-179.55"/>
+<polygon fill="#507d68" stroke="#507d68" points="187.76,-180.66 189.86,-172.45 183.1,-177.56 187.76,-180.66"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M57,-104C57,-104 12,-104 12,-104 6,-104 0,-98 0,-92 0,-92 0,-80 0,-80 0,-74 6,-68 12,-68 12,-68 57,-68 57,-68 63,-68 69,-74 69,-80 69,-80 69,-92 69,-92 69,-98 63,-104 57,-104"/>
+<text text-anchor="middle" x="34.5" y="-82.3" font-family="Noto Sans CJK TC" font-size="14.00">以法蓮</text>
+</g>
+<!-- B&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>B&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M93.48,-135.66C83.74,-127.63 72.05,-117.98 61.66,-109.4"/>
+<polygon fill="#507d68" stroke="#507d68" points="63.33,-107.16 55.38,-104.22 59.77,-111.48 63.33,-107.16"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M151,-104C151,-104 106,-104 106,-104 100,-104 94,-98 94,-92 94,-92 94,-80 94,-80 94,-74 100,-68 106,-68 106,-68 151,-68 151,-68 157,-68 163,-74 163,-80 163,-80 163,-92 163,-92 163,-98 157,-104 151,-104"/>
+<text text-anchor="middle" x="128.5" y="-82.3" font-family="Noto Sans CJK TC" font-size="14.00">瑪拿西</text>
+</g>
+<!-- B&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>B&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M118.18,-135.66C119.68,-128.59 121.44,-120.28 123.08,-112.54"/>
+<polygon fill="#507d68" stroke="#507d68" points="125.88,-112.86 124.8,-104.45 120.4,-111.7 125.88,-112.86"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M158.5,-36C158.5,-36 98.5,-36 98.5,-36 92.5,-36 86.5,-30 86.5,-24 86.5,-24 86.5,-12 86.5,-12 86.5,-6 92.5,0 98.5,0 98.5,0 158.5,0 158.5,0 164.5,0 170.5,-6 170.5,-12 170.5,-12 170.5,-24 170.5,-24 170.5,-30 164.5,-36 158.5,-36"/>
+<text text-anchor="middle" x="128.5" y="-14.3" font-family="Noto Sans CJK TC" font-size="14.00">西方營隊</text>
+</g>
+<!-- C&#45;&gt;F -->
+<g id="edge7" class="edge">
+<title>C&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M198.68,-135.76C195.2,-117.87 188.15,-89.56 175.5,-68 170.09,-58.79 162.62,-49.96 155.23,-42.39"/>
+<polygon fill="#507d68" stroke="#507d68" points="156.75,-39.96 149.09,-36.35 152.83,-43.96 156.75,-39.96"/>
+</g>
+<!-- D&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>D&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M59.2,-67.66C70.86,-59.47 84.9,-49.62 97.28,-40.92"/>
+<polygon fill="#507d68" stroke="#507d68" points="99.03,-43.11 103.97,-36.22 95.81,-38.53 99.03,-43.11"/>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge6" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M128.5,-67.66C128.5,-60.59 128.5,-52.28 128.5,-44.54"/>
+<polygon fill="#507d68" stroke="#507d68" points="131.3,-44.45 128.5,-36.45 125.7,-44.45 131.3,-44.45"/>
+</g>
+</g>
+</svg>
