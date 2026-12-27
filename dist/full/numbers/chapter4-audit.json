@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "source": {
+    "conversation": "https://chatgpt.com/c/6b2ee035-5f00-83e8-8c4f-758260330617?messageId=f828596d-ea0f-53d1-97b3-d8144eef66ff",
+    "characters": 50449,
+    "bytes": 101016,
+    "sha256": "62d8b3e2973de348ecffea93e0e184a46f522281deee84defa8bec3f03ff9f8a"
+  },
+  "rendered": {
+    "verseAnchors": 49,
+    "tables": 81,
+    "diagramCount": 26,
+    "formulas": 6,
+    "headingCount": 242,
+    "citationOccurrences": 8
+  },
+  "note": "Original Markdown is unmodified. SVGs render original Mermaid definitions; exact citation card URLs unavailable and marked unresolved."
+}

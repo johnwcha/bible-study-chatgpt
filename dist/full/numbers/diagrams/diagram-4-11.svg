@@ -1,0 +1,60 @@
+<svg width="208pt" height="333pt"
+ viewBox="0.00 0.00 207.80 332.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 318.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#99816b" stroke="#507d68" d="M129,-304C129,-304 50,-304 50,-304 44,-304 38,-298 38,-292 38,-292 38,-264 38,-264 38,-258 44,-252 50,-252 50,-252 129,-252 129,-252 135,-252 141,-258 141,-264 141,-264 141,-292 141,-292 141,-298 135,-304 129,-304"/>
+<text text-anchor="middle" x="89.5" y="-283" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">最外層</text>
+<text text-anchor="middle" x="89.5" y="-266" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">Tachash 皮</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#b7433e" stroke="#507d68" d="M122,-225C122,-225 57,-225 57,-225 51,-225 45,-219 45,-213 45,-213 45,-201 45,-201 45,-195 51,-189 57,-189 57,-189 122,-189 122,-189 128,-189 134,-195 134,-201 134,-201 134,-213 134,-213 134,-219 128,-225 122,-225"/>
+<text text-anchor="middle" x="89.5" y="-203.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">朱紅色布</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M89.5,-251.7C89.5,-245.67 89.5,-239.24 89.5,-233.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="92.13,-232.83 89.5,-225.33 86.88,-232.83 92.13,-232.83"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#f3e4bd" stroke="#507d68" d="M167,-162C167,-162 12,-162 12,-162 6,-162 0,-156 0,-150 0,-150 0,-138 0,-138 0,-132 6,-126 12,-126 12,-126 167,-126 167,-126 173,-126 179,-132 179,-138 179,-138 179,-150 179,-150 179,-156 173,-162 167,-162"/>
+<text text-anchor="middle" x="89.5" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">盤子、器皿及常設的餅</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M89.5,-188.68C89.5,-182.84 89.5,-176.19 89.5,-169.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="92.13,-169.65 89.5,-162.15 86.88,-169.65 92.13,-169.65"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#285fa8" stroke="#507d68" d="M114.5,-99C114.5,-99 64.5,-99 64.5,-99 58.5,-99 52.5,-93 52.5,-87 52.5,-87 52.5,-75 52.5,-75 52.5,-69 58.5,-63 64.5,-63 64.5,-63 114.5,-63 114.5,-63 120.5,-63 126.5,-69 126.5,-75 126.5,-75 126.5,-87 126.5,-87 126.5,-93 120.5,-99 114.5,-99"/>
+<text text-anchor="middle" x="89.5" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">藍色布</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M89.5,-125.68C89.5,-119.84 89.5,-113.19 89.5,-106.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="92.13,-106.65 89.5,-99.15 86.88,-106.65 92.13,-106.65"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#d8ae54" stroke="#507d68" d="M144.5,-36C144.5,-36 34.5,-36 34.5,-36 28.5,-36 22.5,-30 22.5,-24 22.5,-24 22.5,-12 22.5,-12 22.5,-6 28.5,0 34.5,0 34.5,0 144.5,0 144.5,0 150.5,0 156.5,-6 156.5,-12 156.5,-12 156.5,-24 156.5,-24 156.5,-30 150.5,-36 144.5,-36"/>
+<text text-anchor="middle" x="89.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">包金的陳設餅桌</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M89.5,-62.68C89.5,-56.84 89.5,-50.19 89.5,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="92.13,-43.65 89.5,-36.15 86.88,-43.65 92.13,-43.65"/>
+</g>
+</g>
+</svg>

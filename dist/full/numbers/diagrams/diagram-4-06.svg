@@ -1,0 +1,87 @@
+<svg width="238pt" height="507pt"
+ viewBox="0.00 0.00 237.80 506.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 492.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M144.5,-478C144.5,-478 64.5,-478 64.5,-478 58.5,-478 52.5,-472 52.5,-466 52.5,-466 52.5,-454 52.5,-454 52.5,-448 58.5,-442 64.5,-442 64.5,-442 144.5,-442 144.5,-442 150.5,-442 156.5,-448 156.5,-454 156.5,-454 156.5,-466 156.5,-466 156.5,-472 150.5,-478 144.5,-478"/>
+<text text-anchor="middle" x="104.5" y="-456.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以色列營地</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M144.5,-415C144.5,-415 64.5,-415 64.5,-415 58.5,-415 52.5,-409 52.5,-403 52.5,-403 52.5,-391 52.5,-391 52.5,-385 58.5,-379 64.5,-379 64.5,-379 144.5,-379 144.5,-379 150.5,-379 156.5,-385 156.5,-391 156.5,-391 156.5,-403 156.5,-403 156.5,-409 150.5,-415 144.5,-415"/>
+<text text-anchor="middle" x="104.5" y="-393.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">院子入口簾</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M104.5,-441.68C104.5,-435.84 104.5,-429.19 104.5,-422.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-422.65 104.5,-415.15 101.88,-422.65 107.13,-422.65"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M159.5,-352C159.5,-352 49.5,-352 49.5,-352 43.5,-352 37.5,-346 37.5,-340 37.5,-340 37.5,-312 37.5,-312 37.5,-306 43.5,-300 49.5,-300 49.5,-300 159.5,-300 159.5,-300 165.5,-300 171.5,-306 171.5,-312 171.5,-312 171.5,-340 171.5,-340 171.5,-346 165.5,-352 159.5,-352"/>
+<text text-anchor="middle" x="104.5" y="-331" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">院子</text>
+<text text-anchor="middle" x="104.5" y="-314" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">燔祭壇・洗濯盆</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M104.5,-378.94C104.5,-373.15 104.5,-366.46 104.5,-359.86"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-359.7 104.5,-352.2 101.88,-359.7 107.13,-359.7"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-273C137,-273 72,-273 72,-273 66,-273 60,-267 60,-261 60,-261 60,-249 60,-249 60,-243 66,-237 72,-237 72,-237 137,-237 137,-237 143,-237 149,-243 149,-249 149,-249 149,-261 149,-261 149,-267 143,-273 137,-273"/>
+<text text-anchor="middle" x="104.5" y="-251.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">會幕門簾</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M104.5,-299.7C104.5,-293.67 104.5,-287.24 104.5,-281.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-280.83 104.5,-273.33 101.88,-280.83 107.13,-280.83"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M197,-210C197,-210 12,-210 12,-210 6,-210 0,-204 0,-198 0,-198 0,-170 0,-170 0,-164 6,-158 12,-158 12,-158 197,-158 197,-158 203,-158 209,-164 209,-170 209,-170 209,-198 209,-198 209,-204 203,-210 197,-210"/>
+<text text-anchor="middle" x="104.5" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">聖所</text>
+<text text-anchor="middle" x="104.5" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">金燈臺・陳設餅桌・金香壇</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M104.5,-236.94C104.5,-231.15 104.5,-224.46 104.5,-217.86"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-217.7 104.5,-210.2 101.88,-217.7 107.13,-217.7"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#755689" stroke="#507d68" d="M155,-131C155,-131 54,-131 54,-131 48,-131 42,-125 42,-119 42,-119 42,-91 42,-91 42,-85 48,-79 54,-79 54,-79 155,-79 155,-79 161,-79 167,-85 167,-91 167,-91 167,-119 167,-119 167,-125 161,-131 155,-131"/>
+<text text-anchor="middle" x="104.5" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">內幔 Parokhet</text>
+<text text-anchor="middle" x="104.5" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">繡有基路伯</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M104.5,-157.79C104.5,-151.74 104.5,-145.2 104.5,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-138.51 104.5,-131.01 101.88,-138.51 107.13,-138.51"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#d8ae54" stroke="#507d68" d="M152,-52C152,-52 57,-52 57,-52 51,-52 45,-46 45,-40 45,-40 45,-12 45,-12 45,-6 51,0 57,0 57,0 152,0 152,0 158,0 164,-6 164,-12 164,-12 164,-40 164,-40 164,-46 158,-52 152,-52"/>
+<text text-anchor="middle" x="104.5" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">至聖所</text>
+<text text-anchor="middle" x="104.5" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">約櫃與施恩座</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M104.5,-78.79C104.5,-72.74 104.5,-66.2 104.5,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-59.51 104.5,-52.01 101.88,-59.51 107.13,-59.51"/>
+</g>
+</g>
+</svg>

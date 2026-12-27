@@ -1,0 +1,89 @@
+<svg width="178pt" height="539pt"
+ viewBox="0.00 0.00 177.80 538.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 524.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M129.5,-510C129.5,-510 19.5,-510 19.5,-510 13.5,-510 7.5,-504 7.5,-498 7.5,-498 7.5,-486 7.5,-486 7.5,-480 13.5,-474 19.5,-474 19.5,-474 129.5,-474 129.5,-474 135.5,-474 141.5,-480 141.5,-486 141.5,-486 141.5,-498 141.5,-498 141.5,-504 135.5,-510 129.5,-510"/>
+<text text-anchor="middle" x="74.5" y="-488.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">出生於利未支派</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M129.5,-447C129.5,-447 19.5,-447 19.5,-447 13.5,-447 7.5,-441 7.5,-435 7.5,-435 7.5,-407 7.5,-407 7.5,-401 13.5,-395 19.5,-395 19.5,-395 129.5,-395 129.5,-395 135.5,-395 141.5,-401 141.5,-407 141.5,-407 141.5,-435 141.5,-435 141.5,-441 135.5,-447 129.5,-447"/>
+<text text-anchor="middle" x="74.5" y="-426" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">滿一個月</text>
+<text text-anchor="middle" x="74.5" y="-409" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">列入利未人數點</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M74.5,-473.94C74.5,-468.15 74.5,-461.46 74.5,-454.86"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-454.7 74.5,-447.2 71.88,-454.7 77.13,-454.7"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#c9ddeb" stroke="#507d68" d="M137,-368C137,-368 12,-368 12,-368 6,-368 0,-362 0,-356 0,-356 0,-328 0,-328 0,-322 6,-316 12,-316 12,-316 137,-316 137,-316 143,-316 149,-322 149,-328 149,-328 149,-356 149,-356 149,-362 143,-368 137,-368"/>
+<text text-anchor="middle" x="74.5" y="-347" font-family="Noto Sans CJK TC" font-size="15.00" fill="#18344d">二十五歲</text>
+<text text-anchor="middle" x="74.5" y="-330" font-family="Noto Sans CJK TC" font-size="15.00" fill="#18344d">開始接受服事訓練</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M74.5,-394.79C74.5,-388.74 74.5,-382.2 74.5,-375.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-375.51 74.5,-368.01 71.88,-375.51 77.13,-375.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M129.5,-289C129.5,-289 19.5,-289 19.5,-289 13.5,-289 7.5,-283 7.5,-277 7.5,-277 7.5,-249 7.5,-249 7.5,-243 13.5,-237 19.5,-237 19.5,-237 129.5,-237 129.5,-237 135.5,-237 141.5,-243 141.5,-249 141.5,-249 141.5,-277 141.5,-277 141.5,-283 135.5,-289 129.5,-289"/>
+<text text-anchor="middle" x="74.5" y="-268" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">五年學習期</text>
+<text text-anchor="middle" x="74.5" y="-251" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">猶太傳統的解釋</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M74.5,-315.79C74.5,-309.74 74.5,-303.2 74.5,-296.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-296.51 74.5,-289.01 71.88,-296.51 77.13,-296.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#f3d28b" stroke="#507d68" d="M137,-210C137,-210 12,-210 12,-210 6,-210 0,-204 0,-198 0,-198 0,-170 0,-170 0,-164 6,-158 12,-158 12,-158 137,-158 137,-158 143,-158 149,-164 149,-170 149,-170 149,-198 149,-198 149,-204 143,-210 137,-210"/>
+<text text-anchor="middle" x="74.5" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">三十歲</text>
+<text text-anchor="middle" x="74.5" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">正式承擔指定事奉</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M74.5,-236.79C74.5,-230.74 74.5,-224.2 74.5,-217.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-217.51 74.5,-210.01 71.88,-217.51 77.13,-217.51"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-131C137,-131 12,-131 12,-131 6,-131 0,-125 0,-119 0,-119 0,-91 0,-91 0,-85 6,-79 12,-79 12,-79 137,-79 137,-79 143,-79 149,-85 149,-91 149,-91 149,-119 149,-119 149,-125 143,-131 137,-131"/>
+<text text-anchor="middle" x="74.5" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">五十歲</text>
+<text text-anchor="middle" x="74.5" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">退出正式搬運服役</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M74.5,-157.79C74.5,-151.74 74.5,-145.2 74.5,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-138.51 74.5,-131.01 71.88,-138.51 77.13,-138.51"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#dce9dc" stroke="#507d68" d="M122,-52C122,-52 27,-52 27,-52 21,-52 15,-46 15,-40 15,-40 15,-12 15,-12 15,-6 21,0 27,0 27,0 122,0 122,0 128,0 134,-6 134,-12 134,-12 134,-40 134,-40 134,-46 128,-52 122,-52"/>
+<text text-anchor="middle" x="74.5" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">繼續協助弟兄</text>
+<text text-anchor="middle" x="74.5" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">承擔看守職責</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M74.5,-78.79C74.5,-72.74 74.5,-66.2 74.5,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-59.51 74.5,-52.01 71.88,-59.51 77.13,-59.51"/>
+</g>
+</g>
+</svg>

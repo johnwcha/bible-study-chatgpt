@@ -1,0 +1,77 @@
+<svg width="238pt" height="476pt"
+ viewBox="0.00 0.00 237.80 475.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 461.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#dce9dc" stroke="#507d68" d="M174.5,-447C174.5,-447 34.5,-447 34.5,-447 28.5,-447 22.5,-441 22.5,-435 22.5,-435 22.5,-407 22.5,-407 22.5,-401 28.5,-395 34.5,-395 34.5,-395 174.5,-395 174.5,-395 180.5,-395 186.5,-401 186.5,-407 186.5,-407 186.5,-435 186.5,-435 186.5,-441 180.5,-447 174.5,-447"/>
+<text text-anchor="middle" x="104.5" y="-426" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">第一步</text>
+<text text-anchor="middle" x="104.5" y="-409" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">經文直接說了甚麼？</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M197,-368C197,-368 12,-368 12,-368 6,-368 0,-362 0,-356 0,-356 0,-328 0,-328 0,-322 6,-316 12,-316 12,-316 197,-316 197,-316 203,-316 209,-322 209,-328 209,-328 209,-356 209,-356 209,-362 203,-368 197,-368"/>
+<text text-anchor="middle" x="104.5" y="-347" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">第二步</text>
+<text text-anchor="middle" x="104.5" y="-330" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">物件在妥拉中的實際用途？</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M104.5,-394.79C104.5,-388.74 104.5,-382.2 104.5,-375.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-375.51 104.5,-368.01 101.88,-375.51 107.13,-375.51"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M189.5,-289C189.5,-289 19.5,-289 19.5,-289 13.5,-289 7.5,-283 7.5,-277 7.5,-277 7.5,-249 7.5,-249 7.5,-243 13.5,-237 19.5,-237 19.5,-237 189.5,-237 189.5,-237 195.5,-237 201.5,-243 201.5,-249 201.5,-249 201.5,-277 201.5,-277 201.5,-283 195.5,-289 189.5,-289"/>
+<text text-anchor="middle" x="104.5" y="-268" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">第三步</text>
+<text text-anchor="middle" x="104.5" y="-251" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">其他舊約經文如何使用？</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M104.5,-315.79C104.5,-309.74 104.5,-303.2 104.5,-296.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-296.51 104.5,-289.01 101.88,-296.51 107.13,-296.51"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M174.5,-210C174.5,-210 34.5,-210 34.5,-210 28.5,-210 22.5,-204 22.5,-198 22.5,-198 22.5,-170 22.5,-170 22.5,-164 28.5,-158 34.5,-158 34.5,-158 174.5,-158 174.5,-158 180.5,-158 186.5,-164 186.5,-170 186.5,-170 186.5,-198 186.5,-198 186.5,-204 180.5,-210 174.5,-210"/>
+<text text-anchor="middle" x="104.5" y="-189" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">第四步</text>
+<text text-anchor="middle" x="104.5" y="-172" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">猶太傳統如何解釋？</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M104.5,-236.79C104.5,-230.74 104.5,-224.2 104.5,-217.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-217.51 104.5,-210.01 101.88,-217.51 107.13,-217.51"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#f3d28b" stroke="#507d68" d="M197,-131C197,-131 12,-131 12,-131 6,-131 0,-125 0,-119 0,-119 0,-91 0,-91 0,-85 6,-79 12,-79 12,-79 197,-79 197,-79 203,-79 209,-85 209,-91 209,-91 209,-119 209,-119 209,-125 203,-131 197,-131"/>
+<text text-anchor="middle" x="104.5" y="-110" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">第五步</text>
+<text text-anchor="middle" x="104.5" y="-93" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">新約是否明確引用或解釋？</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M104.5,-157.79C104.5,-151.74 104.5,-145.2 104.5,-138.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-138.51 104.5,-131.01 101.88,-138.51 107.13,-138.51"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M189.5,-52C189.5,-52 19.5,-52 19.5,-52 13.5,-52 7.5,-46 7.5,-40 7.5,-40 7.5,-12 7.5,-12 7.5,-6 13.5,0 19.5,0 19.5,0 189.5,0 189.5,0 195.5,0 201.5,-6 201.5,-12 201.5,-12 201.5,-40 201.5,-40 201.5,-46 195.5,-52 189.5,-52"/>
+<text text-anchor="middle" x="104.5" y="-31" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">第六步</text>
+<text text-anchor="middle" x="104.5" y="-14" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">有哪些合適的神學應用？</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M104.5,-78.79C104.5,-72.74 104.5,-66.2 104.5,-59.87"/>
+<polygon fill="#507d68" stroke="#507d68" points="107.13,-59.51 104.5,-52.01 101.88,-59.51 107.13,-59.51"/>
+</g>
+</g>
+</svg>

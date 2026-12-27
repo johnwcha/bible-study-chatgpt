@@ -11,3 +11,11 @@
 - 擷取訊息沒有圖片連結或附件，未虛構圖片或新增來源。
 
 在有 Node.js、marked 和 Graphviz dot 的環境，執行 `node build-numbers1.cjs` 可重新產生衍生資料；不會更動原 Markdown。
+
+## 第四章原始研讀封存
+
+- 原始研讀：<https://chatgpt.com/c/6b2ee035-5f00-83e8-8c4f-758260330617?messageId=f828596d-ea0f-53d1-97b3-d8144eef66ff>。
+- `chapter4.md` 是完整原始回覆，50,449 Unicode 字元、101,016 UTF-8 bytes，SHA-256 `62d8b3e2973de348ecffea93e0e184a46f522281deee84defa8bec3f03ff9f8a`。
+- `chapter4-record.json`、`chapter4.html` 和 `chapters.js` 保留逐節研讀與原始次序，共 49 個經節 anchor、81 個表格、26 個原始 Mermaid 定義及對應 SVG、6 個公式。
+- 原始引用 ID 全部留存於 Markdown 及 `chapter4-citations.json`，缺少原引用卡網址，閱讀版標示「引用待補」。參考資料的原有網址完整保留。
+- 以 `node build-numbers4.cjs` 重建衍生檔案；需 Node.js、marked 与 Graphviz dot。完整性檢查詳見 `chapter4-audit.json`。

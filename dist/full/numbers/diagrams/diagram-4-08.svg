@@ -1,0 +1,84 @@
+<svg width="575pt" height="270pt"
+ viewBox="0.00 0.00 574.80 269.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 255.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#285fa8" stroke="#507d68" d="M279.5,-241C279.5,-241 214.5,-241 214.5,-241 208.5,-241 202.5,-235 202.5,-229 202.5,-229 202.5,-201 202.5,-201 202.5,-195 208.5,-189 214.5,-189 214.5,-189 279.5,-189 279.5,-189 285.5,-189 291.5,-195 291.5,-201 291.5,-201 291.5,-229 291.5,-229 291.5,-235 285.5,-241 279.5,-241"/>
+<text text-anchor="middle" x="247" y="-220" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">Tekhelet</text>
+<text text-anchor="middle" x="247" y="-203" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">藍色</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M92,-162C92,-162 12,-162 12,-162 6,-162 0,-156 0,-150 0,-150 0,-138 0,-138 0,-132 6,-126 12,-126 12,-126 92,-126 92,-126 98,-126 104,-132 104,-138 104,-138 104,-150 104,-150 104,-156 98,-162 92,-162"/>
+<text text-anchor="middle" x="52" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">會幕的幔子</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M202.26,-198.17C174.05,-188.19 137.41,-175.22 107.37,-164.59"/>
+<polygon fill="#507d68" stroke="#507d68" points="108.23,-162.11 100.28,-162.08 106.48,-167.06 108.23,-162.11"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M229.5,-162C229.5,-162 134.5,-162 134.5,-162 128.5,-162 122.5,-156 122.5,-150 122.5,-150 122.5,-138 122.5,-138 122.5,-132 128.5,-126 134.5,-126 134.5,-126 229.5,-126 229.5,-126 235.5,-126 241.5,-132 241.5,-138 241.5,-138 241.5,-150 241.5,-150 241.5,-156 235.5,-162 229.5,-162"/>
+<text text-anchor="middle" x="182" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">大祭司的外袍</text>
+</g>
+<!-- A&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>A&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M223.17,-188.7C216.84,-181.98 210.04,-174.77 203.83,-168.17"/>
+<polygon fill="#507d68" stroke="#507d68" points="205.37,-165.98 198.32,-162.33 201.55,-169.58 205.37,-165.98"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M352,-162C352,-162 272,-162 272,-162 266,-162 260,-156 260,-150 260,-150 260,-138 260,-138 260,-132 266,-126 272,-126 272,-126 352,-126 352,-126 358,-126 364,-132 364,-138 364,-138 364,-150 364,-150 364,-156 358,-162 352,-162"/>
+<text text-anchor="middle" x="312" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">約櫃的遮蓋</text>
+</g>
+<!-- A&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>A&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M270.83,-188.7C277.16,-181.98 283.96,-174.77 290.17,-168.17"/>
+<polygon fill="#507d68" stroke="#507d68" points="292.45,-169.58 295.68,-162.33 288.63,-165.98 292.45,-169.58"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M534,-162C534,-162 394,-162 394,-162 388,-162 382,-156 382,-150 382,-150 382,-138 382,-138 382,-132 388,-126 394,-126 394,-126 534,-126 534,-126 540,-126 546,-132 546,-138 546,-138 546,-150 546,-150 546,-156 540,-162 534,-162"/>
+<text text-anchor="middle" x="464" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">以色列人衣裳的繸子</text>
+</g>
+<!-- A&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>A&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M291.7,-199.79C323.78,-189.58 367.41,-175.71 402.74,-164.48"/>
+<polygon fill="#507d68" stroke="#507d68" points="403.79,-166.9 410.15,-162.12 402.2,-161.9 403.79,-166.9"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M534,-99C534,-99 394,-99 394,-99 388,-99 382,-93 382,-87 382,-87 382,-75 382,-75 382,-69 388,-63 394,-63 394,-63 534,-63 534,-63 540,-63 546,-69 546,-75 546,-75 546,-87 546,-87 546,-93 540,-99 534,-99"/>
+<text text-anchor="middle" x="464" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">看見並記念神的誡命</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M464,-125.68C464,-119.84 464,-113.19 464,-106.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="466.63,-106.65 464,-99.15 461.38,-106.65 466.63,-106.65"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#dce9dc" stroke="#507d68" d="M534,-36C534,-36 394,-36 394,-36 388,-36 382,-30 382,-24 382,-24 382,-12 382,-12 382,-6 388,0 394,0 394,0 534,0 534,0 540,0 546,-6 546,-12 546,-12 546,-24 546,-24 546,-30 540,-36 534,-36"/>
+<text text-anchor="middle" x="464" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">遵行誡命・成為聖潔</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M464,-62.68C464,-56.84 464,-50.19 464,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="466.63,-43.65 464,-36.15 461.38,-43.65 466.63,-43.65"/>
+</g>
+</g>
+</svg>

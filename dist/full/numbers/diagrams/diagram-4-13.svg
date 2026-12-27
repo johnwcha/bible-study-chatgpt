@@ -1,0 +1,83 @@
+<svg width="165pt" height="443pt"
+ viewBox="0.00 0.00 164.80 442.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 428.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#b47a4b" stroke="#507d68" d="M93,-414C93,-414 43,-414 43,-414 37,-414 31,-408 31,-402 31,-402 31,-390 31,-390 31,-384 37,-378 43,-378 43,-378 93,-378 93,-378 99,-378 105,-384 105,-390 105,-390 105,-402 105,-402 105,-408 99,-414 93,-414"/>
+<text text-anchor="middle" x="68" y="-392.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">燔祭壇</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M123,-351C123,-351 13,-351 13,-351 7,-351 1,-345 1,-339 1,-339 1,-327 1,-327 1,-321 7,-315 13,-315 13,-315 123,-315 123,-315 129,-315 135,-321 135,-327 135,-327 135,-339 135,-339 135,-345 129,-351 123,-351"/>
+<text text-anchor="middle" x="68" y="-329.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">清除壇上的灰燼</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M68,-377.68C68,-371.84 68,-365.19 68,-358.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="70.63,-358.65 68,-351.15 65.38,-358.65 70.63,-358.65"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#79538b" stroke="#507d68" d="M108,-288C108,-288 28,-288 28,-288 22,-288 16,-282 16,-276 16,-276 16,-264 16,-264 16,-258 22,-252 28,-252 28,-252 108,-252 108,-252 114,-252 120,-258 120,-264 120,-264 120,-276 120,-276 120,-282 114,-288 108,-288"/>
+<text text-anchor="middle" x="68" y="-266.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">鋪上紫色布</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M68,-314.68C68,-308.84 68,-302.19 68,-295.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="70.63,-295.65 68,-288.15 65.38,-295.65 70.63,-295.65"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M115.5,-225C115.5,-225 20.5,-225 20.5,-225 14.5,-225 8.5,-219 8.5,-213 8.5,-213 8.5,-201 8.5,-201 8.5,-195 14.5,-189 20.5,-189 20.5,-189 115.5,-189 115.5,-189 121.5,-189 127.5,-195 127.5,-201 127.5,-201 127.5,-213 127.5,-213 127.5,-219 121.5,-225 115.5,-225"/>
+<text text-anchor="middle" x="68" y="-203.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">擺放祭壇器具</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M68,-251.68C68,-245.84 68,-239.19 68,-232.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="70.63,-232.65 68,-225.15 65.38,-232.65 70.63,-232.65"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#99816b" stroke="#507d68" d="M124,-162C124,-162 12,-162 12,-162 6,-162 0,-156 0,-150 0,-150 0,-138 0,-138 0,-132 6,-126 12,-126 12,-126 124,-126 124,-126 130,-126 136,-132 136,-138 136,-138 136,-150 136,-150 136,-156 130,-162 124,-162"/>
+<text text-anchor="middle" x="68" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#ffffff">覆蓋 Tachash 皮</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M68,-188.68C68,-182.84 68,-176.19 68,-169.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="70.63,-169.65 68,-162.15 65.38,-169.65 70.63,-169.65"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M100.5,-99C100.5,-99 35.5,-99 35.5,-99 29.5,-99 23.5,-93 23.5,-87 23.5,-87 23.5,-75 23.5,-75 23.5,-69 29.5,-63 35.5,-63 35.5,-63 100.5,-63 100.5,-63 106.5,-63 112.5,-69 112.5,-75 112.5,-75 112.5,-87 112.5,-87 112.5,-93 106.5,-99 100.5,-99"/>
+<text text-anchor="middle" x="68" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">安置抬槓</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M68,-125.68C68,-119.84 68,-113.19 68,-106.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="70.63,-106.65 68,-99.15 65.38,-106.65 70.63,-106.65"/>
+</g>
+<!-- G -->
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#edf3ed" stroke="#507d68" d="M108,-36C108,-36 28,-36 28,-36 22,-36 16,-30 16,-24 16,-24 16,-12 16,-12 16,-6 22,0 28,0 28,0 108,0 108,0 114,0 120,-6 120,-12 120,-12 120,-24 120,-24 120,-30 114,-36 108,-36"/>
+<text text-anchor="middle" x="68" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">哥轄人搬運</text>
+</g>
+<!-- F&#45;&gt;G -->
+<g id="edge6" class="edge">
+<title>F&#45;&gt;G</title>
+<path fill="none" stroke="#507d68" d="M68,-62.68C68,-56.84 68,-50.19 68,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="70.63,-43.65 68,-36.15 65.38,-43.65 70.63,-43.65"/>
+</g>
+</g>
+</svg>

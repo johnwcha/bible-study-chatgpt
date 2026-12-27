@@ -1,0 +1,72 @@
+<svg width="223pt" height="396pt"
+ viewBox="0.00 0.00 222.80 395.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 381.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#c9ddeb" stroke="#507d68" d="M152,-367C152,-367 42,-367 42,-367 36,-367 30,-361 30,-355 30,-355 30,-327 30,-327 30,-321 36,-315 42,-315 42,-315 152,-315 152,-315 158,-315 164,-321 164,-327 164,-327 164,-355 164,-355 164,-361 158,-367 152,-367"/>
+<text text-anchor="middle" x="97" y="-346" font-family="Noto Sans CJK TC" font-size="15.00" fill="#18344d">西奈山</text>
+<text text-anchor="middle" x="97" y="-329" font-family="Noto Sans CJK TC" font-size="15.00" fill="#18344d">神的榮耀與雲彩</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M174.5,-288C174.5,-288 19.5,-288 19.5,-288 13.5,-288 7.5,-282 7.5,-276 7.5,-276 7.5,-264 7.5,-264 7.5,-258 13.5,-252 19.5,-252 19.5,-252 174.5,-252 174.5,-252 180.5,-252 186.5,-258 186.5,-264 186.5,-264 186.5,-276 186.5,-276 186.5,-282 180.5,-288 174.5,-288"/>
+<text text-anchor="middle" x="97" y="-266.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">山上有指定的聖潔界線</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M97,-314.7C97,-308.67 97,-302.24 97,-296.21"/>
+<polygon fill="#507d68" stroke="#507d68" points="99.63,-295.83 97,-288.33 94.38,-295.83 99.63,-295.83"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M144.5,-225C144.5,-225 49.5,-225 49.5,-225 43.5,-225 37.5,-219 37.5,-213 37.5,-213 37.5,-201 37.5,-201 37.5,-195 43.5,-189 49.5,-189 49.5,-189 144.5,-189 144.5,-189 150.5,-189 156.5,-195 156.5,-201 156.5,-201 156.5,-213 156.5,-213 156.5,-219 150.5,-225 144.5,-225"/>
+<text text-anchor="middle" x="97" y="-203.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">會幕建造完成</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M97,-251.68C97,-245.84 97,-239.19 97,-232.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="99.63,-232.65 97,-225.15 94.38,-232.65 99.63,-232.65"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#f3d28b" stroke="#507d68" d="M159.5,-162C159.5,-162 34.5,-162 34.5,-162 28.5,-162 22.5,-156 22.5,-150 22.5,-150 22.5,-138 22.5,-138 22.5,-132 28.5,-126 34.5,-126 34.5,-126 159.5,-126 159.5,-126 165.5,-126 171.5,-132 171.5,-138 171.5,-138 171.5,-150 171.5,-150 171.5,-156 165.5,-162 159.5,-162"/>
+<text text-anchor="middle" x="97" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#332200">神的榮耀充滿會幕</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M97,-188.68C97,-182.84 97,-176.19 97,-169.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="99.63,-169.65 97,-162.15 94.38,-169.65 99.63,-169.65"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M182,-99C182,-99 12,-99 12,-99 6,-99 0,-93 0,-87 0,-87 0,-75 0,-75 0,-69 6,-63 12,-63 12,-63 182,-63 182,-63 188,-63 194,-69 194,-75 194,-75 194,-87 194,-87 194,-93 188,-99 182,-99"/>
+<text text-anchor="middle" x="97" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">會幕具有指定的聖潔界線</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M97,-125.68C97,-119.84 97,-113.19 97,-106.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="99.63,-106.65 97,-99.15 94.38,-106.65 99.63,-106.65"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#dce9dc" stroke="#507d68" d="M167,-36C167,-36 27,-36 27,-36 21,-36 15,-30 15,-24 15,-24 15,-12 15,-12 15,-6 21,0 27,0 27,0 167,0 167,0 173,0 179,-6 179,-12 179,-12 179,-24 179,-24 179,-30 173,-36 167,-36"/>
+<text text-anchor="middle" x="97" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">神的同在隨百姓前進</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M97,-62.68C97,-56.84 97,-50.19 97,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="99.63,-43.65 97,-36.15 94.38,-43.65 99.63,-43.65"/>
+</g>
+</g>
+</svg>

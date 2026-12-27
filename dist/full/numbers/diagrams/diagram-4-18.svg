@@ -1,0 +1,71 @@
+<svg width="178pt" height="380pt"
+ viewBox="0.00 0.00 177.80 379.80" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 365.4)">
+<!-- A -->
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#edf3ed" stroke="#507d68" d="M122,-351C122,-351 27,-351 27,-351 21,-351 15,-345 15,-339 15,-339 15,-327 15,-327 15,-321 21,-315 27,-315 27,-315 122,-315 122,-315 128,-315 134,-321 134,-327 134,-327 134,-339 134,-339 134,-345 128,-351 122,-351"/>
+<text text-anchor="middle" x="74.5" y="-329.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">耶和華的吩咐</text>
+</g>
+<!-- B -->
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#edf3ed" stroke="#507d68" d="M92,-288C92,-288 57,-288 57,-288 51,-288 45,-282 45,-276 45,-276 45,-264 45,-264 45,-258 51,-252 57,-252 57,-252 92,-252 92,-252 98,-252 104,-258 104,-264 104,-264 104,-276 104,-276 104,-282 98,-288 92,-288"/>
+<text text-anchor="middle" x="74.5" y="-266.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">摩西</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#507d68" d="M74.5,-314.68C74.5,-308.84 74.5,-302.19 74.5,-295.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-295.65 74.5,-288.15 71.88,-295.65 77.13,-295.65"/>
+</g>
+<!-- C -->
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#edf3ed" stroke="#507d68" d="M114.5,-225C114.5,-225 34.5,-225 34.5,-225 28.5,-225 22.5,-219 22.5,-213 22.5,-213 22.5,-201 22.5,-201 22.5,-195 28.5,-189 34.5,-189 34.5,-189 114.5,-189 114.5,-189 120.5,-189 126.5,-195 126.5,-201 126.5,-201 126.5,-213 126.5,-213 126.5,-219 120.5,-225 114.5,-225"/>
+<text text-anchor="middle" x="74.5" y="-203.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">亞倫及祭司</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#507d68" d="M74.5,-251.68C74.5,-245.84 74.5,-239.19 74.5,-232.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-232.65 74.5,-225.15 71.88,-232.65 77.13,-232.65"/>
+</g>
+<!-- D -->
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-162C107,-162 42,-162 42,-162 36,-162 30,-156 30,-150 30,-150 30,-138 30,-138 30,-132 36,-126 42,-126 42,-126 107,-126 107,-126 113,-126 119,-132 119,-138 119,-138 119,-150 119,-150 119,-156 113,-162 107,-162"/>
+<text text-anchor="middle" x="74.5" y="-140.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">指定工作</text>
+</g>
+<!-- C&#45;&gt;D -->
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#507d68" d="M74.5,-188.68C74.5,-182.84 74.5,-176.19 74.5,-169.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-169.65 74.5,-162.15 71.88,-169.65 77.13,-169.65"/>
+</g>
+<!-- E -->
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#edf3ed" stroke="#507d68" d="M107,-99C107,-99 42,-99 42,-99 36,-99 30,-93 30,-87 30,-87 30,-75 30,-75 30,-69 36,-63 42,-63 42,-63 107,-63 107,-63 113,-63 119,-69 119,-75 119,-75 119,-87 119,-87 119,-93 113,-99 107,-99"/>
+<text text-anchor="middle" x="74.5" y="-77.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">革順宗族</text>
+</g>
+<!-- D&#45;&gt;E -->
+<g id="edge4" class="edge">
+<title>D&#45;&gt;E</title>
+<path fill="none" stroke="#507d68" d="M74.5,-125.68C74.5,-119.84 74.5,-113.19 74.5,-106.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-106.65 74.5,-99.15 71.88,-106.65 77.13,-106.65"/>
+</g>
+<!-- F -->
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#edf3ed" stroke="#507d68" d="M137,-36C137,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 137,0 137,0 143,0 149,-6 149,-12 149,-12 149,-24 149,-24 149,-30 143,-36 137,-36"/>
+<text text-anchor="middle" x="74.5" y="-14.5" font-family="Noto Sans CJK TC" font-size="15.00" fill="#203c27">各人負責指定物件</text>
+</g>
+<!-- E&#45;&gt;F -->
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#507d68" d="M74.5,-62.68C74.5,-56.84 74.5,-50.19 74.5,-43.88"/>
+<polygon fill="#507d68" stroke="#507d68" points="77.13,-43.65 74.5,-36.15 71.88,-43.65 77.13,-43.65"/>
+</g>
+</g>
+</svg>
